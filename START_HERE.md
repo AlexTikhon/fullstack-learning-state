@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.4`  
+**Snapshot version:** `0.1.5`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** `logs/events.jsonl` initialized and verified  
+**Last verified checkpoint:** `global/CAREER_VECTORS.md` created and verified  
 **Last event applied:** `EVT-BOOTSTRAP-0001` (sequence 1; administrative event, no skill or sprint changes)  
 **Log checkpoint:** line 1; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next setup action:** Create `global/CAREER_VECTORS.md`
+**Next setup action:** Create `global/ROADMAP.md`
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -40,7 +40,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED |
 | Long-term learning roadmap | `global/ROADMAP.md` | NOT CREATED |
-| Career directions | `global/CAREER_VECTORS.md` | NOT CREATED |
+| Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | `interview-lab/reports/` | NOT CREATED |
 | Architecture decisions | `architecture/decisions/` | NOT CREATED |
@@ -64,7 +64,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
 - **Current work:** storage and protocol setup only.
-- **Next action:** create and verify `global/CAREER_VECTORS.md`. Full replay, duplicate-ID and partial-write tests remain pending.
+- **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
+- **Next action:** create and verify `global/ROADMAP.md`. Full replay, duplicate-ID and partial-write tests remain pending.
 
 ## 6. Safety and update rules
 
