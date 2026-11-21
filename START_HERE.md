@@ -1,11 +1,11 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.1`  
+**Snapshot version:** `0.1.2`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** `protocol/OPERATING_RULES.md` created and verified  
+**Last verified checkpoint:** `global/SKILLS_REGISTRY.yaml` created and verified; repository documentation standardized in English  
 **Last event applied:** `NONE` (event log not initialized)  
 **Active sprint:** `NONE`  
-**Next setup action:** Create `global/SKILLS_REGISTRY.yaml`
+**Next setup action:** Create `interview-lab/ACTIVE_SPRINT.yaml`
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -20,7 +20,7 @@ This private repository is the **source of truth for explicitly saved, verified 
 - **Target:** Senior Full-Stack Engineering; broad preparation, not exclusive to DevsData.
 - **Time allocation:** 25% Frontend, 50% Backend, 25% System Design / Cloud / DevOps / QA.
 - **Typical stack:** TypeScript, React/Next.js, Node.js/NestJS, PostgreSQL, Redis, Docker, Kubernetes, CI/CD, AWS; compare with GCP when appropriate.
-- **Interview Lab roles:** A = Architect/Tech Lead; Б = Frontend; В = Backend; Г = Practice/Reviewer.
+- **Interview Lab roles:** A = Architect/Tech Lead; B = Frontend; C = Backend; D = Practice/Reviewer.
 - **Cadence:** Five-day, interview-oriented sprints. One primary vertical-slice deliverable per sprint.
 - **Decision format:** Context → Decision → Risk/Alternatives → Test.
 - **Skill levels:** L1 to L6, from fundamentals to system-level architecture. Exact pass criteria belong in `protocol/OPERATING_RULES.md`.
@@ -37,7 +37,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Repository purpose and overview | [README.md](README.md) | VERIFIED |
 | Session recovery | `START_HERE.md` | THIS FILE |
 | Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
-| Skills and evidence | `global/SKILLS_REGISTRY.yaml` | NOT CREATED |
+| Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED |
 | Long-term learning roadmap | `global/ROADMAP.md` | NOT CREATED |
 | Career directions | `global/CAREER_VECTORS.md` | NOT CREATED |
 | Active sprint | `interview-lab/ACTIVE_SPRINT.yaml` | NOT CREATED |
@@ -58,14 +58,16 @@ These are planning decisions, **not evidence of technical mastery**.
 
 ## 5. Current learning state
 
-- **Skills Registry:** uninitialized. There are **no repository-verified L1–L6 levels** yet.
+- **Skills Registry:** initialized with 26 required skills, provisional weights totaling 100, and UNKNOWN proficiency. There are **no repository-verified L1–L6 levels** yet.
 - **Sprint delivery progress:** not measured.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
 - **Current work:** storage and protocol setup only.
-- **Next action:** write and verify `global/SKILLS_REGISTRY.yaml`, then initialize sprint state and event format.
+- **Next action:** write and verify `interview-lab/ACTIVE_SPRINT.yaml`, then initialize the event log.
 
 ## 6. Safety and update rules
+
+- Repository documentation, state, event summaries and future files must be in English. Chat explanations may follow the learner's preferred language.
 
 - Never claim an update happened before GitHub confirms it; read back important writes.
 - Prefer small, sequential, versioned changes. Avoid concurrent edits to the same file.
