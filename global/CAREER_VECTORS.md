@@ -1,6 +1,6 @@
 # Career Vectors — Global Learning
 
-**Version:** 0.1.1  
+**Version:** 0.1.2  
 **Owner:** Global Learning  
 **Status:** EXPLORATION — no specialization selected  
 **Current preparation target:** Senior Full-Stack Engineer (frontend 25%, backend 50%, architecture/platform/QA 25% of study time).
@@ -83,4 +83,4 @@ A diagnostic exercise tests a bounded competence, not career suitability by itse
 
 Learning trajectory and transition feasibility are also UNKNOWN for every vector. No ranking or market study has been completed during bootstrap.
 
-**Next action:** follow the initialized roadmap and collect baseline evidence after the project instructions are configured. Repository acceptance checks passed (T1–T5). No specialization, new application or active sprint has been selected.
+**Next action:** follow the initialized roadmap and agree availability and collect bounded independent baseline evidence. The learner confirmed the shared project instructions and five-role configuration. Repository acceptance checks passed (T1–T5). No specialization, new application or active sprint has been selected.
