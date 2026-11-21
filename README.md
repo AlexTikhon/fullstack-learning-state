@@ -11,6 +11,8 @@ A unified, version-controlled repository for **learning state**, diagnostic asse
 | **Global Learning** | Skills map, career directions, long-term learning plan, and verified competency levels | Weeks and months |
 | **Interview Lab** | Five-day sprints, practical system design, frontend/backend implementation, and mock interviews | Five-day sprints |
 
+Both tracks operate within one ChatGPT project, `full-stack`, with five role chats: **G — Global Learning**, and the four Interview Lab roles.
+
 **Interview Lab** has four roles/chats: **A — Architect**, **B — Frontend**, **C — Backend**, **D — Practice/Reviewer**. These are learning roles, not automatically synchronized agents.
 
 Initial time allocation: **25% Frontend / 50% Backend / 25% Architecture, Cloud, DevOps and Testing**. Adjust it based on diagnostic results.
@@ -54,4 +56,4 @@ Initial time allocation: **25% Frontend / 50% Backend / 25% Architecture, Cloud,
 - This repository is a private learning-state store.
 - Baseline assessments and readiness percentages have **not been established**.
 - No training application has been selected or created during setup.
-- See [START_HERE.md](START_HERE.md) for the next setup action.
+- See [START_HERE.md](START_HERE.md) for the next learning action.
