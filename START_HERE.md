@@ -1,0 +1,77 @@
+# START HERE — Full-Stack Learning State
+
+**Snapshot version:** `0.1.0`  
+**Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
+**Last verified checkpoint:** `README.md` created and verified  
+**Last event applied:** `NONE` (event log not initialized)  
+**Active sprint:** `NONE`  
+**Next setup action:** Create `protocol/OPERATING_RULES.md`
+
+> This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
+
+## 1. Purpose
+
+Keep **Global Learning** (skills, career directions, long-term development) and **Interview Lab** (5-day interview-oriented engineering sprints) consistent across temporary ChatGPT conversations.
+
+This private repository is the **source of truth for explicitly saved, verified state**. Chat history and model memory are context aids, not substitutes for current saved records.
+
+## 2. Current confirmed agreements
+
+- **Target:** Senior Full-Stack Engineering; broad preparation, not exclusive to DevsData.
+- **Time allocation:** 25% Frontend, 50% Backend, 25% System Design / Cloud / DevOps / QA.
+- **Typical stack:** TypeScript, React/Next.js, Node.js/NestJS, PostgreSQL, Redis, Docker, Kubernetes, CI/CD, AWS; compare with GCP when appropriate.
+- **Interview Lab roles:** A = Architect/Tech Lead; Б = Frontend; В = Backend; Г = Practice/Reviewer.
+- **Cadence:** Five-day, interview-oriented sprints. One primary vertical-slice deliverable per sprint.
+- **Decision format:** Context → Decision → Risk/Alternatives → Test.
+- **Skill levels:** L1 to L6, from fundamentals to system-level architecture. Exact pass criteria belong in `protocol/OPERATING_RULES.md`.
+- **Dual priority:** business/interview importance + verified proficiency. Unknown proficiency must remain `UNKNOWN`.
+- **Learning guardrails:** short diagnosis before teaching, targeted corrections, no automatic full-topic repetition, verify independently.
+- **Existing application:** User already has a project. No new training application is selected or authorized yet.
+
+These are planning decisions, **not evidence of technical mastery**.
+
+## 3. Source-of-truth index
+
+| Scope | File | State |
+| --- | --- | --- |
+| Repository purpose and overview | [README.md](README.md) | VERIFIED |
+| Session recovery | `START_HERE.md` | THIS FILE |
+| Operating protocol | `protocol/OPERATING_RULES.md` | NOT CREATED |
+| Skills and evidence | `global/SKILLS_REGISTRY.yaml` | NOT CREATED |
+| Long-term learning roadmap | `global/ROADMAP.md` | NOT CREATED |
+| Career directions | `global/CAREER_VECTORS.md` | NOT CREATED |
+| Active sprint | `interview-lab/ACTIVE_SPRINT.yaml` | NOT CREATED |
+| Completed sprint reports | `interview-lab/reports/` | NOT CREATED |
+| Architecture decisions | `architecture/decisions/` | NOT CREATED |
+| Event history | `logs/events.jsonl` | NOT CREATED |
+
+**Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
+
+## 4. Recovery steps for any new chat
+
+1. Read this file from repository `AlexTikhon/fullstack-learning-state` on its default branch. Confirm current commit/source rather than guessing.
+2. Identify the active domain (Global Learning, Architecture, FE, BE or Practice).
+3. Read only its relevant VERIFIED files: current skills, sprint state, applicable ADRs. Do **not** ingest the entire historical event log by default.
+4. Confirm `Last event applied` against new events when the event log exists. If there is a mismatch, do not silently overwrite state.
+5. State: **known facts**, **unknown or unverified items**, **next permitted action**. Resume from the last confirmed checkpoint.
+6. When files cannot be accessed, explicitly report the limitation. Do not fabricate recovered scores, levels, sprints, or decisions.
+
+## 5. Current learning state
+
+- **Skills Registry:** uninitialized. There are **no repository-verified L1–L6 levels** yet.
+- **Sprint delivery progress:** not measured.
+- **Interview readiness percentage:** not measured.
+- **Open learning blockers:** not formally registered.
+- **Current work:** storage and protocol setup only.
+- **Next action:** write and verify `protocol/OPERATING_RULES.md`, then build the registry and event format.
+
+## 6. Safety and update rules
+
+- Never claim an update happened before GitHub confirms it; read back important writes.
+- Prefer small, sequential, versioned changes. Avoid concurrent edits to the same file.
+- Give events unique IDs and prevent double application once the event log exists.
+- Preserve source and assessment method for skill evidence; self-report is not independent verification.
+- Do not store credentials, tokens, secrets, or confidential source code in this knowledge store.
+- **Update order after changes:** underlying file(s) → verify → refresh this snapshot/index.
+- If a setup step is incomplete, keep `BOOTSTRAP` rather than inventing a running sprint.
+
