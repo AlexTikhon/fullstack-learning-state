@@ -1,0 +1,122 @@
+# Current Interview Lab sprint snapshot. No sprint has been started.
+schema_version: "1.0.0"
+state_version: "0.1.0"
+owner: INTERVIEW_LAB_ARCHITECT
+status: NOT_STARTED
+last_applied_event_id: null
+applied_event_ids: []
+previous_sprint_id: null
+
+# An active sprint is created only after the learner agrees to the scope
+# and available time. Do not interpret empty fields as completed work.
+active_sprint: null
+
+planning_defaults:
+  cadence_days: 5
+  primary_deliverable_limit: 1
+  # Allocation is a target across multiple sprints, not a daily quota.
+  time_allocation_percent:
+    frontend: 25
+    backend: 50
+    architecture_platform_qa: 25
+  max_targeted_corrections_per_root_cause_per_sprint: 2
+  default_day_focus:
+    - day: 1
+      focus: "Architecture, requirements, baseline and scope"
+    - day: 2
+      focus: "Backend implementation"
+    - day: 3
+      focus: "Backend quality and frontend integration"
+    - day: 4
+      focus: "Frontend, platform and end-to-end validation as needed"
+    - day: 5
+      focus: "Independent interview review and sprint reconciliation"
+
+# Copy this template into active_sprint when a sprint is approved.
+# This template is not an actual sprint and must not contribute to metrics.
+sprint_template:
+  sprint_id: null
+  title: null
+  mode: null # FEATURE or INTERVIEW_EXERCISE
+  status: PLANNED # PLANNED, IN_PROGRESS, BLOCKED, CLOSED, CANCELLED
+  start_date: null
+  planned_end_date: null
+  closed_at: null
+  current_day: null
+  project_ref: null
+  business_context: null
+  objective: null
+  constraints: []
+  assumptions: []
+  non_goals: []
+  primary_deliverable: null
+  target_skills: []
+  # Target skill: skill_id (registry ID), target_level, importance,
+  # proficiency_at_start, verification_method.
+  dependencies: []
+  role_assignments: []
+  # Role assignment: role (A/B/C/D), task_id, expected_output.
+  time_budget:
+    planned_minutes: null
+    actual_logged_minutes: null
+    actual_by_domain_minutes:
+      frontend: null
+      backend: null
+      architecture_platform_qa: null
+    # Each entry: date, domain, minutes, task_id.
+    time_entries: []
+  daily_plan: []
+  # Day: day, planned_minutes, role, task_ids, expected_output, status.
+  tasks: []
+  # Task: task_id, owner_role, description, dependency_ids,
+  # planned_minutes, actual_minutes, status, evidence_refs.
+  acceptance_criteria: []
+  # Criterion: criterion_id, description, critical, test_method,
+  # status (PENDING/PASSED/FAILED/DEFERRED), evidence_refs.
+  risks: []
+  # Risk: risk_id, business_impact, scenario, decision_ref,
+  # alternative, mitigation, verification, status.
+  open_gaps: []
+  # Gap: gap_id, skill_id, root_cause (null if unknown), attempts,
+  # blocking, owner_role, next_action, independent_exit_test, status.
+  deferred_work: []
+  # Debt: task_id or criterion_id, reason, risk, follow_up.
+  architecture_decision_refs: []
+  pending_handoffs: []
+  # Handoff: handoff_id, source_role, destination_role_or_project,
+  # subject_id, reason, requested_action, exit_criteria, status.
+  metrics:
+    acceptance_criteria_total: 0
+    acceptance_criteria_passed: 0
+    delivery_percent: null
+    critical_criteria_failed: 0
+    independent_checks_completed: 0
+    verified_skill_changes: []
+  exit_condition: null
+  review:
+    delivery_outcome: null # COMPLETE, PARTIAL, NOT_DELIVERED
+    independent_mock_result: null
+    unresolved_critical_risks: []
+    next_sprint_recommendation: null
+    report_ref: null
+    sync_to_global:
+      status: NOT_REQUIRED # NOT_REQUIRED, PENDING, APPLIED
+      event_ids: []
+  last_checkpoint:
+    completed_task_id: null
+    evidence_refs: []
+    next_action: null
+    event_id: null
+
+rules:
+  - "Only one active primary deliverable at a time."
+  - "A target skill must reference an existing registry ID."
+  - "Unknown time, score, or progress remains null; do not infer it from chat timestamps."
+  - "Delivery percent is passed criteria divided by total agreed criteria; null when no criteria exist."
+  - "Do not remove initial acceptance criteria to inflate delivery metrics. Record scope changes and deferred criteria explicitly."
+  - "A sprint may close on day five with PARTIAL delivery, but unresolved critical failures must remain visible."
+  - "A coached solution does not establish independent mastery."
+  - "After two targeted corrections for the same root cause, mark the gap BLOCKED and change the learning path."
+  - "Record evidence and event references, then verify writes and refresh START_HERE.md."
+  - "Archive the completed sprint and its results before replacing active_sprint."
+  - "No new practice application is selected or authorized during bootstrap."
