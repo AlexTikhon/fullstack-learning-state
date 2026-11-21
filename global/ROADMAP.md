@@ -1,10 +1,10 @@
 # Global Learning Roadmap
 
-**Version:** 0.1.0  
+**Version:** 0.1.1  
 **Owner:** Global Learning  
 **Status:** PROVISIONAL — baseline and availability not yet assessed  
 **Primary target:** Senior Full-Stack Engineer  
-**Current phase:** P0 — infrastructure bootstrap
+**Current phase:** P1 — baseline preparation (diagnostics not started)
 
 This roadmap determines what to learn and why. It is not the active sprint backlog, a fixed-duration course, or a claim about the learner's current proficiency.
 
@@ -130,7 +130,7 @@ Use the formulas in OPERATING_RULES.md. Never combine setup progress, feature co
 | Item | Current state |
 | --- | --- |
 | Primary goal | Senior Full-Stack interview preparation |
-| Phase | P0 — BOOTSTRAP |
+| Phase | P1 — BASELINE PREPARATION |
 | Registry | 26 skills; provisional weights total 100 |
 | Assessed skills / verified target levels | None recorded in repository |
 | Interview readiness | UNKNOWN |
@@ -139,4 +139,4 @@ Use the formulas in OPERATING_RULES.md. Never combine setup progress, feature co
 | Practice application | Not selected |
 | Career specialization ranking | UNKNOWN |
 
-**Next action:** create and verify sprint-report and ADR templates, then perform the bootstrap acceptance checks. Only after those checks pass, agree the first five-day sprint and its available time. No application creation or project modification is authorized by this document.
+**Next action:** configure the Global Learning and Interview Lab project instructions, then agree availability and conduct a bounded baseline assessment. The repository acceptance checks are complete (T1–T5; event `EVT-BOOTSTRAP-0003`). No application creation or project modification is authorized by this document.
