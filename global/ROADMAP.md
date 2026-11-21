@@ -1,6 +1,6 @@
 # Global Learning Roadmap
 
-**Version:** 0.1.1  
+**Version:** 0.1.2  
 **Owner:** Global Learning  
 **Status:** PROVISIONAL — baseline and availability not yet assessed  
 **Primary target:** Senior Full-Stack Engineer  
@@ -139,4 +139,4 @@ Use the formulas in OPERATING_RULES.md. Never combine setup progress, feature co
 | Practice application | Not selected |
 | Career specialization ranking | UNKNOWN |
 
-**Next action:** configure the Global Learning and Interview Lab project instructions, then agree availability and conduct a bounded baseline assessment. The repository acceptance checks are complete (T1–T5; event `EVT-BOOTSTRAP-0003`). No application creation or project modification is authorized by this document.
+**Next action:** G — Global Learning must agree availability and diagnostic scope, then conduct a bounded independent baseline assessment. The learner confirmed the shared project instructions and five-role configuration (event `EVT-CONFIG-0001`). The repository acceptance checks are complete (T1–T5; event `EVT-BOOTSTRAP-0003`). No application creation or project modification is authorized by this document.
