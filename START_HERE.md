@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.9`  
-**Status:** `READY_FOR_BASELINE` — repository accepted; project instructions pending; no sprint started  
-**Last verified checkpoint:** T1–T5 repository acceptance tests passed  
-**Last event applied:** `EVT-BOOTSTRAP-0003` (sequence 3; administrative acceptance only)  
-**Log checkpoint:** line 3; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.10`  
+**Status:** `READY_FOR_BASELINE` — repository accepted; five role chats configured (learner-confirmed); no sprint started  
+**Last verified checkpoint:** single-project configuration recorded; T1–T5 passed  
+**Last event applied:** `EVT-CONFIG-0001` (sequence 4; administrative configuration only)  
+**Log checkpoint:** line 4; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next action:** Configure Global Learning and Interview Lab project instructions; agree baseline scope and availability
+**Next action:** G — agree baseline scope and availability, then conduct independent diagnostics
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -17,6 +17,8 @@ Keep **Global Learning** (skills, career directions, long-term development) and 
 This private repository is the **source of truth for explicitly saved, verified state**. Chat history and model memory are context aids, not substitutes for current saved records.
 
 ## 2. Current confirmed agreements
+
+- **ChatGPT configuration:** one project (`full-stack`), five role chats G/A/B/C/D, shared Project Instructions v1.1 (learner-confirmed; individual chat settings not independently inspected).
 
 - **Target:** Senior Full-Stack Engineering; broad preparation, not exclusive to DevsData.
 - **Time allocation:** 25% Frontend, 50% Backend, 25% System Design / Cloud / DevOps / QA.
@@ -44,7 +46,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 3 administrative events |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -63,13 +65,13 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Sprint delivery progress:** not measured; sprint state initialized with no active sprint.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** configure project instructions before baseline diagnostics.
+- **Current work:** baseline diagnostics preparation, owned by G.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** provisional architectural blocks, dependency gates and candidate sprints defined; no sprint selected.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** configure both ChatGPT projects; do not start a sprint without agreed scope and availability.
+- **Next action:** G agrees a bounded diagnostic scope and availability, conducts independent checks, and reports evidence and priorities to A. A waits for the baseline report and agreed sprint scope before implementation.
 
 ## 6. Safety and update rules
 
