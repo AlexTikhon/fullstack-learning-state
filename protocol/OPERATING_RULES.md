@@ -20,9 +20,9 @@ Do **not** create a new practice application by default. The learner has an exis
 | --- | --- | --- |
 | **Global Learning** | Canonical skills registry, learning gaps, career directions, long-term roadmap | Individual Interview Lab task execution |
 | **Interview Lab — A / Architect** | Business context, architecture, priority, contracts, sprint scope, decision review | Claiming skill competence without evidence |
-| **Interview Lab — Б / FE engineer** | FE slice, integration, FE debugging, FE quality | Backend database architecture without a handoff |
-| **Interview Lab — В / BE engineer** | BE slice, database, API, asynchronous processing, BE tests | Unilateral changes to cross-layer contracts |
-| **Interview Lab — Г / Practice & reviewer** | Independent checks, live coding, diagnosis, mock review | Long-term canonical skills registry |
+| **Interview Lab — B / FE engineer** | FE slice, integration, FE debugging, FE quality | Backend database architecture without a handoff |
+| **Interview Lab — C / BE engineer** | BE slice, database, API, asynchronous processing, BE tests | Unilateral changes to cross-layer contracts |
+| **Interview Lab — D / Practice & reviewer** | Independent checks, live coding, diagnosis, mock review | Long-term canonical skills registry |
 
 Chats are **temporary work surfaces**, not independently synchronized agents. One learner switches roles. Do not imply that work, reading or cross-chat messaging happened automatically.
 
