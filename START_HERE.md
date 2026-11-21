@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.5`  
+**Snapshot version:** `0.1.6`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** `global/CAREER_VECTORS.md` created and verified  
+**Last verified checkpoint:** `global/ROADMAP.md` created and verified  
 **Last event applied:** `EVT-BOOTSTRAP-0001` (sequence 1; administrative event, no skill or sprint changes)  
 **Log checkpoint:** line 1; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next setup action:** Create `global/ROADMAP.md`
+**Next setup action:** Create ADR and sprint-report templates
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -39,7 +39,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Session recovery | `START_HERE.md` | THIS FILE |
 | Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED |
-| Long-term learning roadmap | `global/ROADMAP.md` | NOT CREATED |
+| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | `interview-lab/reports/` | NOT CREATED |
@@ -65,7 +65,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Open learning blockers:** not formally registered.
 - **Current work:** storage and protocol setup only.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
-- **Next action:** create and verify `global/ROADMAP.md`. Full replay, duplicate-ID and partial-write tests remain pending.
+- **Roadmap:** provisional architectural blocks, dependency gates and candidate sprints defined; no sprint selected.
+- **Next action:** create and verify ADR and sprint-report templates. Full replay, duplicate-ID and partial-write tests remain pending.
 
 ## 6. Safety and update rules
 
