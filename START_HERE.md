@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.6`  
+**Snapshot version:** `0.1.7`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** `global/ROADMAP.md` created and verified  
+**Last verified checkpoint:** ADR and sprint-report templates created and verified  
 **Last event applied:** `EVT-BOOTSTRAP-0001` (sequence 1; administrative event, no skill or sprint changes)  
 **Log checkpoint:** line 1; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next setup action:** Create ADR and sprint-report templates
+**Next setup action:** Run recovery and consistency acceptance tests
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -42,8 +42,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
-| Completed sprint reports | `interview-lab/reports/` | NOT CREATED |
-| Architecture decisions | `architecture/decisions/` | NOT CREATED |
+| Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
+| Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 1 administrative event |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
@@ -66,7 +66,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Current work:** storage and protocol setup only.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** provisional architectural blocks, dependency gates and candidate sprints defined; no sprint selected.
-- **Next action:** create and verify ADR and sprint-report templates. Full replay, duplicate-ID and partial-write tests remain pending.
+- **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
+- **Next action:** run recovery and consistency acceptance tests, including a real fresh-chat recovery, duplicate-ID protection and partial-write recovery.
 
 ## 6. Safety and update rules
 
