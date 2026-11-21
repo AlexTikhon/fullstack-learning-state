@@ -1,11 +1,11 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.0`  
+**Snapshot version:** `0.1.1`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** `README.md` created and verified  
+**Last verified checkpoint:** `protocol/OPERATING_RULES.md` created and verified  
 **Last event applied:** `NONE` (event log not initialized)  
 **Active sprint:** `NONE`  
-**Next setup action:** Create `protocol/OPERATING_RULES.md`
+**Next setup action:** Create `global/SKILLS_REGISTRY.yaml`
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -36,7 +36,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | --- | --- | --- |
 | Repository purpose and overview | [README.md](README.md) | VERIFIED |
 | Session recovery | `START_HERE.md` | THIS FILE |
-| Operating protocol | `protocol/OPERATING_RULES.md` | NOT CREATED |
+| Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
 | Skills and evidence | `global/SKILLS_REGISTRY.yaml` | NOT CREATED |
 | Long-term learning roadmap | `global/ROADMAP.md` | NOT CREATED |
 | Career directions | `global/CAREER_VECTORS.md` | NOT CREATED |
@@ -63,7 +63,7 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
 - **Current work:** storage and protocol setup only.
-- **Next action:** write and verify `protocol/OPERATING_RULES.md`, then build the registry and event format.
+- **Next action:** write and verify `global/SKILLS_REGISTRY.yaml`, then initialize sprint state and event format.
 
 ## 6. Safety and update rules
 
