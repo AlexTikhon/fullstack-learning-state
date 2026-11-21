@@ -1,11 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.3`  
+**Snapshot version:** `0.1.4`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** `interview-lab/ACTIVE_SPRINT.yaml` created and verified  
-**Last event applied:** `NONE` (event log not initialized)  
+**Last verified checkpoint:** `logs/events.jsonl` initialized and verified  
+**Last event applied:** `EVT-BOOTSTRAP-0001` (sequence 1; administrative event, no skill or sprint changes)  
+**Log checkpoint:** line 1; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next setup action:** Create `logs/events.jsonl`
+**Next setup action:** Create `global/CAREER_VECTORS.md`
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,7 +44,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | `interview-lab/reports/` | NOT CREATED |
 | Architecture decisions | `architecture/decisions/` | NOT CREATED |
-| Event history | `logs/events.jsonl` | NOT CREATED |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 1 administrative event |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -63,7 +64,7 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
 - **Current work:** storage and protocol setup only.
-- **Next action:** initialize and verify `logs/events.jsonl`.
+- **Next action:** create and verify `global/CAREER_VECTORS.md`. Full replay, duplicate-ID and partial-write tests remain pending.
 
 ## 6. Safety and update rules
 
