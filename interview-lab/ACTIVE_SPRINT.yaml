@@ -1,10 +1,11 @@
 # Current Interview Lab sprint snapshot. No sprint has been started.
 schema_version: "1.0.0"
-state_version: "0.1.0"
+state_version: "0.1.1"
 owner: INTERVIEW_LAB_ARCHITECT
 status: NOT_STARTED
-last_applied_event_id: null
-applied_event_ids: []
+last_applied_event_id: EVT-BOOTSTRAP-0002
+applied_event_ids:
+  - EVT-BOOTSTRAP-0002
 previous_sprint_id: null
 
 # An active sprint is created only after the learner agrees to the scope
