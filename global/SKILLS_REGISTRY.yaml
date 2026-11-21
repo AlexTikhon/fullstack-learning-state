@@ -1,10 +1,11 @@
 # Canonical competency registry. Planning inventory, not a diagnostic result.
 schema_version: "1.0.0"
 inventory_version: "0.1.0"
-status: BOOTSTRAP
+status: BASELINE_PENDING
 owner: GLOBAL_LEARNING
-last_applied_event_id: null
-applied_event_ids: []
+last_applied_event_id: EVT-BOOTSTRAP-0003
+applied_event_ids:
+  - EVT-BOOTSTRAP-0003
 assessment_policy: "protocol/OPERATING_RULES.md"
 notes:
   - "Initial weights and target levels are provisional planning choices, not measured proficiency."
@@ -12,6 +13,7 @@ notes:
   - "A skill may have multiple evidence records; retain history in the event log."
   - "Assessment weights align provisionally with the 25/50/25 allocation; review separately if interview priorities change."
   - "No project or active sprint has been selected."
+  - "Administrative bootstrap acceptance changes registry lifecycle only, not assessment evidence, levels, weights or metrics."
 metrics:
   required_weight_total: 100
   assessed_weight: 0
