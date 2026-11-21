@@ -1,0 +1,343 @@
+# Canonical competency registry. Planning inventory, not a diagnostic result.
+schema_version: "1.0.0"
+inventory_version: "0.1.0"
+status: BOOTSTRAP
+owner: GLOBAL_LEARNING
+last_applied_event_id: null
+applied_event_ids: []
+assessment_policy: "protocol/OPERATING_RULES.md"
+notes:
+  - "Initial weights and target levels are provisional planning choices, not measured proficiency."
+  - "Do not infer scores or levels from job titles, self-reports, or theory exposure."
+  - "A skill may have multiple evidence records; retain history in the event log."
+  - "Assessment weights align provisionally with the 25/50/25 allocation; review separately if interview priorities change."
+  - "No project or active sprint has been selected."
+metrics:
+  required_weight_total: 100
+  assessed_weight: 0
+  target_verified_weight: 0
+  coverage_percent: 0
+  target_mastery_assessed_percent: null
+  verified_progress_percent: 0
+  interview_readiness_percent: null
+  note: "Zero coverage means no registry assessments yet, not zero ability."
+domain_weights:
+  FE: 25
+  BE: 50
+  PLATFORM: 25
+# Skill fields: id, domain, title, weight, importance, target_level,
+# proficiency, verified_level, status, evidence, gaps, last_applied_event_id.
+# UNKNOWN is distinct from RED. null means not established.
+skills:
+  - id: FE-01
+    domain: FE
+    title: "React rendering, hooks and component architecture"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: FE-02
+    domain: FE
+    title: "Next.js App Router, server/client boundaries and rendering"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: FE-03
+    domain: FE
+    title: "Server state, cache invalidation and REST/GraphQL integration"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: FE-04
+    domain: FE
+    title: "TypeScript, forms and validation"
+    weight: 4
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: FE-05
+    domain: FE
+    title: "Frontend performance, debugging and accessibility"
+    weight: 4
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: FE-06
+    domain: FE
+    title: "Frontend unit and integration testing"
+    weight: 2
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: BE-01
+    domain: BE
+    title: "Node.js runtime, event loop and asynchronous execution"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: BE-02
+    domain: BE
+    title: "NestJS modules, dependency injection and lifecycle"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: BE-03
+    domain: BE
+    title: "Application/domain boundaries, repositories and modular design"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: BE-04
+    domain: BE
+    title: "REST/GraphQL contracts, DTOs and error handling"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: DB-01
+    domain: BE
+    title: "PostgreSQL data modeling, constraints and migrations"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: DB-02
+    domain: BE
+    title: "SQL joins, aggregation, indexes and query plans"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: DB-03
+    domain: BE
+    title: "Transactions, connection scope and rollback"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: DB-04
+    domain: BE
+    title: "Isolation, locking, concurrency and deadlock handling"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: BE-05
+    domain: BE
+    title: "Authentication, authorization and tenant isolation"
+    weight: 4
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: BE-06
+    domain: BE
+    title: "Redis, background jobs, idempotency and retries"
+    weight: 4
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: BE-07
+    domain: BE
+    title: "Backend unit and integration testing"
+    weight: 2
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: ARCH-01
+    domain: PLATFORM
+    title: "Requirements, quality attributes and system decomposition"
+    weight: 5
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: ARCH-02
+    domain: PLATFORM
+    title: "Distributed system trade-offs, reliability and scalability"
+    weight: 4
+    importance: RED
+    target_level: L5
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: OPS-01
+    domain: PLATFORM
+    title: "Docker, Compose and container lifecycle"
+    weight: 3
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: OPS-02
+    domain: PLATFORM
+    title: "CI/CD, deployment and rollback"
+    weight: 3
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: OPS-03
+    domain: PLATFORM
+    title: "AWS cloud foundations and managed services"
+    weight: 3
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: OPS-04
+    domain: PLATFORM
+    title: "Kubernetes workloads, services, probes and configuration"
+    weight: 2
+    importance: YELLOW
+    target_level: L3
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: OPS-05
+    domain: PLATFORM
+    title: "Observability, incident diagnosis and recovery"
+    weight: 2
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: QA-01
+    domain: PLATFORM
+    title: "End-to-end testing and cross-layer failure scenarios"
+    weight: 2
+    importance: YELLOW
+    target_level: L4
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
+  - id: OPS-06
+    domain: PLATFORM
+    title: "GCP service equivalents and deployment trade-offs"
+    weight: 1
+    importance: GREEN
+    target_level: L3
+    proficiency: UNKNOWN
+    verified_level: null
+    status: UNKNOWN
+    evidence: []
+    gaps: []
+    last_applied_event_id: null
