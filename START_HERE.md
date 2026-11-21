@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.7`  
+**Snapshot version:** `0.1.8`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** ADR and sprint-report templates created and verified  
-**Last event applied:** `EVT-BOOTSTRAP-0001` (sequence 1; administrative event, no skill or sprint changes)  
-**Log checkpoint:** line 1; inspect only subsequent lines for pending events during recovery.  
+**Last verified checkpoint:** T1–T4 repository acceptance tests passed; T5 fresh-chat recovery pending  
+**Last event applied:** `EVT-BOOTSTRAP-0002` (sequence 2; administrative sprint bookkeeping only)  
+**Log checkpoint:** line 2; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next setup action:** Run recovery and consistency acceptance tests
+**Next setup action:** T5 — recover state in a real fresh chat (read-only)
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -44,7 +44,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 1 administrative event |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 2 administrative events |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -67,7 +67,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** provisional architectural blocks, dependency gates and candidate sprints defined; no sprint selected.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
-- **Next action:** run recovery and consistency acceptance tests, including a real fresh-chat recovery, duplicate-ID protection and partial-write recovery.
+- **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
+- **Next action:** T5 real fresh-chat read-only recovery. Keep BOOTSTRAP until its observed result is confirmed.
 
 ## 6. Safety and update rules
 
