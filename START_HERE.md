@@ -1,11 +1,11 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.2`  
+**Snapshot version:** `0.1.3`  
 **Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** `global/SKILLS_REGISTRY.yaml` created and verified; repository documentation standardized in English  
+**Last verified checkpoint:** `interview-lab/ACTIVE_SPRINT.yaml` created and verified  
 **Last event applied:** `NONE` (event log not initialized)  
 **Active sprint:** `NONE`  
-**Next setup action:** Create `interview-lab/ACTIVE_SPRINT.yaml`
+**Next setup action:** Create `logs/events.jsonl`
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -40,7 +40,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED |
 | Long-term learning roadmap | `global/ROADMAP.md` | NOT CREATED |
 | Career directions | `global/CAREER_VECTORS.md` | NOT CREATED |
-| Active sprint | `interview-lab/ACTIVE_SPRINT.yaml` | NOT CREATED |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | `interview-lab/reports/` | NOT CREATED |
 | Architecture decisions | `architecture/decisions/` | NOT CREATED |
 | Event history | `logs/events.jsonl` | NOT CREATED |
@@ -59,11 +59,11 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** initialized with 26 required skills, provisional weights totaling 100, and UNKNOWN proficiency. There are **no repository-verified L1–L6 levels** yet.
-- **Sprint delivery progress:** not measured.
+- **Sprint delivery progress:** not measured; sprint state initialized with no active sprint.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
 - **Current work:** storage and protocol setup only.
-- **Next action:** write and verify `interview-lab/ACTIVE_SPRINT.yaml`, then initialize the event log.
+- **Next action:** initialize and verify `logs/events.jsonl`.
 
 ## 6. Safety and update rules
 
