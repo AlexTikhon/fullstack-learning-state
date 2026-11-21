@@ -1,58 +1,57 @@
 # Full-Stack Learning State
 
-Единое версионируемое хранилище **состояния обучения**, диагностики, архитектурных решений и результатов подготовки к Senior Full-Stack Engineer интервью.
+A unified, version-controlled repository for **learning state**, diagnostic assessments, architectural decisions, and Senior Full-Stack Engineer interview preparation results.
 
-> **Назначение:** восстанавливать рабочий контекст независимо от длины и срока жизни чатов ChatGPT. Чаты — интерфейсы работы; этот приватный репозиторий — источник подтверждённого состояния.
+> **Purpose:** recover working context regardless of the length or lifetime of ChatGPT conversations. Chats are working interfaces; this private repository is the source of verified state.
 
-## Два направления
+## Two learning tracks
 
-| Направление | Ответственность | Горизонт |
+| Track | Responsibility | Time horizon |
 | --- | --- | --- |
-| **Global Learning** | Карта навыков, карьерные векторы, долгосрочная программа и подтверждённый уровень компетенций | Недели и месяцы |
-| **Interview Lab** | Пятидневные спринты, практическое проектирование, FE/BE реализация, mock interviews | Спринты по 5 дней |
+| **Global Learning** | Skills map, career directions, long-term learning plan, and verified competency levels | Weeks and months |
+| **Interview Lab** | Five-day sprints, practical system design, frontend/backend implementation, and mock interviews | Five-day sprints |
 
-В **Interview Lab** четыре роли/чата: **A — Architect**, **Б — Frontend**, **В — Backend**, **Г — Practice/Reviewer**. Это учебные роли, а не автоматически синхронизированные агенты.
+**Interview Lab** has four roles/chats: **A — Architect**, **B — Frontend**, **C — Backend**, **D — Practice/Reviewer**. These are learning roles, not automatically synchronized agents.
 
-Стартовое распределение времени: **25% Frontend / 50% Backend / 25% Architecture, Cloud, DevOps и Testing**. Оно может меняться после диагностики.
+Initial time allocation: **25% Frontend / 50% Backend / 25% Architecture, Cloud, DevOps and Testing**. Adjust it based on diagnostic results.
 
-## Принципы
+## Principles
 
-1. **Evidence over claims.** Изучение теории не равно подтверждённому навыку. Фиксировать уровень L1–L6 только после проверяемого результата; самооценку хранить отдельно.
-2. **Risk-driven learning.** Каждое архитектурное решение связывать с контекстом бизнеса, альтернативой, риском и способом проверки.
-3. **Two-color priority.** Первый цвет — критичность навыка для цели; второй — подтверждённое владение. До диагностики второе значение — `UNKNOWN`, не «красный».
-4. **Vertical slices.** Один основной реализуемый результат на пятидневный спринт; избегать бесконечных обзорных курсов.
-5. **Anti-loop.** При повторной ошибке не повторять весь блок: провести адресную диагностику, сменить метод и зафиксировать блокер.
-6. **State ≠ history.** Краткий актуальный snapshot нужен для восстановления; append-only event log — для аудита изменений. Не заставлять новый чат читать весь лог.
-7. **Verified writes.** Изменения считаются сохранёнными только после успешной записи и проверки в GitHub. Каждый импорт событий должен иметь уникальный ID, чтобы не засчитать результат дважды.
-8. **Data minimization.** Не хранить API keys, пароли, персональные секреты, приватные интервью-материалы и конфиденциальный код без отдельного основания.
+1. **Evidence over claims.** Studying theory does not establish mastery. Record L1–L6 levels only after verifiable results; keep self-assessments separate.
+2. **Risk-driven learning.** Connect each architectural decision to its business context, alternatives, risks, and verification method.
+3. **Two-color priority.** The first color represents importance to the goal; the second represents verified proficiency. Before assessment, the second value is `UNKNOWN`, not red.
+4. **Vertical slices.** One primary deliverable per five-day sprint; avoid endless survey courses.
+5. **Anti-loop.** When an error recurs, do not repeat the entire block: diagnose the specific gap, change the teaching method, and record the blocker.
+6. **State ≠ history.** A compact current snapshot supports recovery; an append-only event log supports auditing. A new chat should not have to read the entire log.
+7. **Verified writes.** Changes count as saved only after a successful write and verification in GitHub. Each imported event must have a unique ID to prevent double-counting.
+8. **Data minimization.** Do not store API keys, passwords, personal secrets, private interview materials, or confidential code without an appropriate basis.
 
-## Планируемые документы
+## Planned documents
 
-| Путь | Назначение |
+| Path | Purpose |
 | --- | --- |
-| `START_HERE.md` | Точка входа и актуальные ссылки на состояние |
-| `protocol/OPERATING_RULES.md` | Роли, уровни, приоритеты, спринты, handoff, антициклы |
-| `global/SKILLS_REGISTRY.yaml` | Карта навыков, подтверждения и пробелы |
-| `global/CAREER_VECTORS.md` | Рассматриваемые направления развития |
-| `global/ROADMAP.md` | Стратегические цели и зависимости |
-| `interview-lab/ACTIVE_SPRINT.yaml` | Состояние текущего спринта |
-| `interview-lab/reports/` | Отчёты закрытых спринтов |
+| `START_HERE.md` | Entry point and current state references |
+| `protocol/OPERATING_RULES.md` | Roles, levels, priorities, sprints, handoffs, and anti-loop rules |
+| `global/SKILLS_REGISTRY.yaml` | Skills map, evidence, and gaps |
+| `global/CAREER_VECTORS.md` | Career directions under consideration |
+| `global/ROADMAP.md` | Strategic goals and dependencies |
+| `interview-lab/ACTIVE_SPRINT.yaml` | Current sprint state |
+| `interview-lab/reports/` | Completed sprint reports |
 | `architecture/decisions/` | Architecture Decision Records |
-| `logs/events.jsonl` | Значимые события обучения (JSON Lines) |
+| `logs/events.jsonl` | Significant learning events (JSON Lines) |
 
-**Примечание:** таблица описывает целевую структуру. Наличие файла здесь не означает, что он уже создан. Создаём и проверяем документы последовательно.
+**Note:** This table describes the intended structure, not a guarantee that every file already exists. Documents are created and verified sequentially. See [START_HERE.md](START_HERE.md) for the actual setup status.
 
-## Восстановление контекста
+## Context recovery
 
-1. Открыть `START_HERE.md`.
-2. Прочитать только релевантную текущую запись состояния (спринт, навыки, решения).
-3. Если есть конфликт или пропуск — сверить с event log и историей Git.
-4. Продолжить с последнего **подтверждённого** checkpoint, не придумывая промежуточный прогресс.
+1. Open `START_HERE.md`.
+2. Read only the relevant current state (sprint, skills, decisions).
+3. If a conflict or gap exists, consult the event log and Git history.
+4. Resume from the last **verified** checkpoint without inventing intermediate progress.
 
-## Статус
+## Status
 
-- Репозиторий подготовлен как приватное хранилище.
-- Исходная диагностика и проценты готовности **не установлены**.
-- Учебный проект **не выбран и не создаётся на этапе настройки**.
-- Следующий документ: `START_HERE.md`.
-
+- This repository is a private learning-state store.
+- Baseline assessments and readiness percentages have **not been established**.
+- No training application has been selected or created during setup.
+- See [START_HERE.md](START_HERE.md) for the next setup action.
