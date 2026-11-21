@@ -1,7 +1,7 @@
-# OPERATING RULES v1.0
+# OPERATING RULES v1.1
 
 **Protocol status:** ACTIVE — consult `START_HERE.md` for current operational state.  
-**Applies to:** `Global Learning` and `Interview Lab`.  
+**Applies to:** one ChatGPT project (`full-stack`) with five role chats: G — Global Learning and A/B/C/D — Interview Lab. These are logical responsibility areas, not separate ChatGPT projects.  
 **Authority:** this file defines operating rules; `START_HERE.md` indexes the latest *verified* state. If actual data conflicts with a rule, stop and reconcile rather than inventing a value.
 
 ## 1. Goal and boundaries
@@ -18,7 +18,7 @@ Do **not** create a new practice application by default. The learner has an exis
 
 | Role or project | Owns | Does not own |
 | --- | --- | --- |
-| **Global Learning** | Canonical skills registry, learning gaps, career directions, long-term roadmap | Individual Interview Lab task execution |
+| **G — Global Learning** | Canonical skills registry, learning gaps, career directions, long-term roadmap | Individual Interview Lab task execution |
 | **Interview Lab — A / Architect** | Business context, architecture, priority, contracts, sprint scope, decision review | Claiming skill competence without evidence |
 | **Interview Lab — B / FE engineer** | FE slice, integration, FE debugging, FE quality | Backend database architecture without a handoff |
 | **Interview Lab — C / BE engineer** | BE slice, database, API, asynchronous processing, BE tests | Unilateral changes to cross-layer contracts |
@@ -141,7 +141,7 @@ Event types may include `DIAGNOSTIC_COMPLETED`, `GAP_IDENTIFIED`, `TARGETED_FIX_
 
 Do not write the same path concurrently; use the latest blob SHA for optimistic concurrency on updates. One event ID can be applied **at most once** to the canonical state; a replay must not increment progress again.
 
-**Between-project handoff:** Interview Lab produces a compact evidence package at sprint close; Global Learning validates and applies it using the source event IDs. Do not copy whole chat histories or assume cross-project automation.
+**Between-role handoff:** Interview Lab produces a compact evidence package at sprint close; Global Learning validates and applies it using the source event IDs. Do not copy whole chat histories or assume cross-chat automation.
 
 ## 10. New-chat recovery
 
