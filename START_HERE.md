@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.8`  
-**Status:** `BOOTSTRAP` — configuring storage, not yet running sprints  
-**Last verified checkpoint:** T1–T4 repository acceptance tests passed; T5 fresh-chat recovery pending  
-**Last event applied:** `EVT-BOOTSTRAP-0002` (sequence 2; administrative sprint bookkeeping only)  
-**Log checkpoint:** line 2; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.9`  
+**Status:** `READY_FOR_BASELINE` — repository accepted; project instructions pending; no sprint started  
+**Last verified checkpoint:** T1–T5 repository acceptance tests passed  
+**Last event applied:** `EVT-BOOTSTRAP-0003` (sequence 3; administrative acceptance only)  
+**Log checkpoint:** line 3; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next setup action:** T5 — recover state in a real fresh chat (read-only)
+**Next action:** Configure Global Learning and Interview Lab project instructions; agree baseline scope and availability
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -44,7 +44,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 2 administrative events |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 3 administrative events |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -63,12 +63,13 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Sprint delivery progress:** not measured; sprint state initialized with no active sprint.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** storage and protocol setup only.
+- **Current work:** configure project instructions before baseline diagnostics.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** provisional architectural blocks, dependency gates and candidate sprints defined; no sprint selected.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
-- **Next action:** T5 real fresh-chat read-only recovery. Keep BOOTSTRAP until its observed result is confirmed.
+- **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
+- **Next action:** configure both ChatGPT projects; do not start a sprint without agreed scope and availability.
 
 ## 6. Safety and update rules
 
@@ -80,5 +81,5 @@ These are planning decisions, **not evidence of technical mastery**.
 - Preserve source and assessment method for skill evidence; self-report is not independent verification.
 - Do not store credentials, tokens, secrets, or confidential source code in this knowledge store.
 - **Update order after changes:** underlying file(s) → verify → refresh this snapshot/index.
-- If a setup step is incomplete, keep `BOOTSTRAP` rather than inventing a running sprint.
+- Do not start a sprint automatically; repository readiness is distinct from learning readiness.
 
