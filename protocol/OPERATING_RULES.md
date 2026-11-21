@@ -1,6 +1,6 @@
 # OPERATING RULES v1.0
 
-**Status:** `BOOTSTRAP` — protocol defined; skills, event log and sprint data are not initialized.  
+**Protocol status:** ACTIVE — consult `START_HERE.md` for current operational state.  
 **Applies to:** `Global Learning` and `Interview Lab`.  
 **Authority:** this file defines operating rules; `START_HERE.md` indexes the latest *verified* state. If actual data conflicts with a rule, stop and reconcile rather than inventing a value.
 
@@ -157,14 +157,14 @@ Never commit credentials, API tokens, sensitive personal data, confidential empl
 
 ## 12. Bootstrap acceptance checklist
 
-This document is the operating specification, not evidence that the whole workflow runs. Before declaring the system operational:
+Bootstrap acceptance completed on 2026-11-21 for the tested administrative scenarios. Evidence: event `EVT-BOOTSTRAP-0003` and its referenced fresh-chat report checkpoint. These tests do not imply automatic synchronization or exhaustive failure coverage.
 
-- [ ] `SKILLS_REGISTRY.yaml` exists with honest UNKNOWN initial status and an explicit schema.
-- [ ] `ACTIVE_SPRINT.yaml` exists (no invented sprint).
-- [ ] `events.jsonl` exists and accepts a valid uniquely identified test event.
-- [ ] A test event is written, verified, applied once, and reflected in the snapshot.
-- [ ] A brand-new chat can recover last confirmed state from `START_HERE.md` and referenced files.
-- [ ] A deliberately repeated event ID does **not** double-apply a result.
-- [ ] Failed/partial write handling is explicitly tested.
+- [x] `SKILLS_REGISTRY.yaml` exists with honest UNKNOWN initial status and an explicit schema.
+- [x] `ACTIVE_SPRINT.yaml` exists (no invented sprint).
+- [x] `events.jsonl` exists and accepts a valid uniquely identified test event.
+- [x] A test event is written, verified, applied once, and reflected in the snapshot.
+- [x] A brand-new chat can recover last confirmed state from `START_HERE.md` and referenced files.
+- [x] A deliberately repeated event ID does **not** double-apply a result.
+- [x] Failed/partial write handling is explicitly tested.
 
 **Do not start the first five-day sprint until the necessary recovery and logging paths are working.**
