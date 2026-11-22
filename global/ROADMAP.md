@@ -2,9 +2,9 @@
 
 **Version:** 0.1.2  
 **Owner:** Global Learning  
-**Status:** PROVISIONAL — baseline and availability not yet assessed  
+**Status:** PROVISIONAL — initial baseline recorded; first sprint not yet selected  
 **Primary target:** Senior Full-Stack Engineer  
-**Current phase:** P1 — baseline preparation (diagnostics not started)
+**Current phase:** P1 — initial baseline recorded; awaiting Architect-approved sprint planning
 
 This roadmap determines what to learn and why. It is not the active sprint backlog, a fixed-duration course, or a claim about the learner's current proficiency.
 
@@ -130,13 +130,15 @@ Use the formulas in OPERATING_RULES.md. Never combine setup progress, feature co
 | Item | Current state |
 | --- | --- |
 | Primary goal | Senior Full-Stack interview preparation |
-| Phase | P1 — BASELINE PREPARATION |
+| Phase | P1 — INITIAL BASELINE RECORDED |
 | Registry | 26 skills; provisional weights total 100 |
-| Assessed skills / verified target levels | None recorded in repository |
+| Assessed skills / verified target levels | 17 bounded independently probed; 9 narrow L2 observations; 0 at canonical target L4/L5 |
 | Interview readiness | UNKNOWN |
-| Study availability | Not established for the first sprint |
+| Study availability | 120-minute baseline budget agreed; first-sprint availability NOT established |
 | Active sprint | NONE |
 | Practice application | Not selected |
 | Career specialization ranking | UNKNOWN |
 
-**Next action:** G — Global Learning must agree availability and diagnostic scope, then conduct a bounded independent baseline assessment. The learner confirmed the shared project instructions and five-role configuration (event `EVT-CONFIG-0001`). The repository acceptance checks are complete (T1–T5; event `EVT-BOOTSTRAP-0003`). No application creation or project modification is authorized by this document.
+**P1 diagnostic evidence:** `global/reports/P1_INITIAL_BASELINE_2026-11-22.md`, event `EVT-BASELINE-0001` (sequence 5). Independent breadth: 17 skills / 74 weighted coverage; narrow L2 mechanisms observed in 9 skills, but **zero full target-level verifications**. SQL/DB correctness and backend integration testing are highest recommended priorities. No final elapsed study-time total was verified; the most recent explicit checkpoint was 97/120 minutes.
+
+**Next action:** A — Architect reviews this evidence and proposes (without automatically starting) one five-day bounded data-correctness sprint. Agree actual sprint availability, objective, scope, acceptance criteria, risks and roles before implementation. Suggested prerequisites: DB-01, DB-02 foundations, DB-03, then DB-04 and BE-07 as justified. No new application or active sprint authorized yet.
