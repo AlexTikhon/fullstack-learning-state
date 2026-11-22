@@ -1,11 +1,12 @@
 # Canonical competency registry. Planning inventory, not a diagnostic result.
 schema_version: "1.0.0"
 inventory_version: "0.1.0"
-status: BASELINE_PENDING
+status: BASELINE_RECORDED
 owner: GLOBAL_LEARNING
-last_applied_event_id: EVT-BOOTSTRAP-0003
+last_applied_event_id: EVT-BASELINE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0003
+  - EVT-BASELINE-0001
 assessment_policy: "protocol/OPERATING_RULES.md"
 notes:
   - "Initial weights and target levels are provisional planning choices, not measured proficiency."
@@ -14,15 +15,17 @@ notes:
   - "Assessment weights align provisionally with the 25/50/25 allocation; review separately if interview priorities change."
   - "No project or active sprint has been selected."
   - "Administrative bootstrap acceptance changes registry lifecycle only, not assessment evidence, levels, weights or metrics."
+  - "P1 baseline event EVT-BASELINE-0001 records narrowly scoped independent L2 probes and observed gaps; no canonical target L4/L5 attained."
+  - "The last learner-reported checkpoint was 97 elapsed minutes of a 120-minute budget, not a verified final study duration."
 metrics:
   required_weight_total: 100
-  assessed_weight: 0
+  assessed_weight: 74
   target_verified_weight: 0
-  coverage_percent: 0
-  target_mastery_assessed_percent: null
+  coverage_percent: 74
+  target_mastery_assessed_percent: 0
   verified_progress_percent: 0
   interview_readiness_percent: null
-  note: "Zero coverage means no registry assessments yet, not zero ability."
+  note: "74% is breadth of narrow initial probes, not target-level competency or interview readiness. No skill met its canonical target; DB-02 self-report is excluded from independent coverage."
 domain_weights:
   FE: 25
   BE: 50
@@ -37,36 +40,65 @@ skills:
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-002
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
+    gaps:
+      - "Immutable React state toggle implementation not independently passed at L3; correction supplied."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: FE-02
     domain: FE
     title: "Next.js App Router, server/client boundaries and rendering"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-003
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
     gaps: []
-    last_applied_event_id: null
+    last_applied_event_id: EVT-BASELINE-0001
   - id: FE-03
     domain: FE
     title: "Server state, cache invalidation and REST/GraphQL integration"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-004
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
+    gaps:
+      - "Async useEffect cleanup and error handling: two submitted code attempts; no independent L3 exit task."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: FE-04
     domain: FE
     title: "TypeScript, forms and validation"
@@ -109,60 +141,106 @@ skills:
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-001
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
     gaps: []
-    last_applied_event_id: null
+    last_applied_event_id: EVT-BASELINE-0001
   - id: BE-02
     domain: BE
     title: "NestJS modules, dependency injection and lifecycle"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-010
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "Module providers/exports/imports and DI container boundaries not independently demonstrated."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: BE-03
     domain: BE
     title: "Application/domain boundaries, repositories and modular design"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-005
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
+    gaps:
+      - "Sharing application service between HTTP and queue worker required coaching."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: BE-04
     domain: BE
     title: "REST/GraphQL contracts, DTOs and error handling"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-011
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "Invalid input initially classified as HTTP 500; error categories and DTO validation need independent verification."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: DB-01
     domain: BE
     title: "PostgreSQL data modeling, constraints and migrations"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-012
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "Database-enforced unique constraints and concurrent registration invariant not independently demonstrated."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: DB-02
     domain: BE
     title: "SQL joins, aggregation, indexes and query plans"
@@ -181,84 +259,147 @@ skills:
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-013
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "Transactional connection scope, rowCount and rollback required coaching."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: DB-04
     domain: BE
     title: "Isolation, locking, concurrency and deadlock handling"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-014
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "No independently proposed database mechanism preventing double booking during concurrent requests."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: BE-05
     domain: BE
     title: "Authentication, authorization and tenant isolation"
     weight: 4
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-015
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "Tenant-bound resource authorization and trustworthy tenant context required coaching."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: BE-06
     domain: BE
     title: "Redis, background jobs, idempotency and retries"
     weight: 4
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-006
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
     gaps: []
-    last_applied_event_id: null
+    last_applied_event_id: EVT-BASELINE-0001
   - id: BE-07
     domain: BE
     title: "Backend unit and integration testing"
     weight: 2
     importance: YELLOW
     target_level: L4
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-016
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "Could not specify PostgreSQL-backed concurrent-order integration test assertions."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: ARCH-01
     domain: PLATFORM
     title: "Requirements, quality attributes and system decomposition"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-007
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
     gaps: []
-    last_applied_event_id: null
+    last_applied_event_id: EVT-BASELINE-0001
   - id: ARCH-02
     domain: PLATFORM
     title: "Distributed system trade-offs, reliability and scalability"
     weight: 4
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
+    proficiency: RED
     verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-017
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        method: INDEPENDENT_CHAT_PROBE
+        verified_level: null
+        scope: "Material gap observed in bounded initial probe"
+        assistance: "Subsequent feedback was coached; no independent exit verification"
+        date: "2026-11-22"
+    gaps:
+      - "Durable event publication across DB commit and queue required transactional outbox explanation."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: OPS-01
     domain: PLATFORM
     title: "Docker, Compose and container lifecycle"
@@ -277,12 +418,22 @@ skills:
     weight: 3
     importance: YELLOW
     target_level: L4
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-008
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
+    gaps:
+      - "Backward-compatible schema migration / expand-contract not independently proposed."
+    last_applied_event_id: EVT-BASELINE-0001
   - id: OPS-03
     domain: PLATFORM
     title: "AWS cloud foundations and managed services"
@@ -325,12 +476,21 @@ skills:
     weight: 2
     importance: YELLOW
     target_level: L4
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: OBS-P1-009
+        event_id: EVT-BASELINE-0001
+        source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
+        assessed_level: L2
+        verified_level: L2
+        method: INDEPENDENT_CHAT_PROBE
+        scope: "Narrow concept only; not verified at canonical target level"
+        assistance: "Initial relevant answer uncoached; other probes may have tutoring"
+        date: "2026-11-22"
     gaps: []
-    last_applied_event_id: null
+    last_applied_event_id: EVT-BASELINE-0001
   - id: OPS-06
     domain: PLATFORM
     title: "GCP service equivalents and deployment trade-offs"
