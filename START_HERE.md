@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.10`  
-**Status:** `READY_FOR_BASELINE` — repository accepted; five role chats configured (learner-confirmed); no sprint started  
-**Last verified checkpoint:** single-project configuration recorded; T1–T5 passed  
-**Last event applied:** `EVT-CONFIG-0001` (sequence 4; administrative configuration only)  
-**Log checkpoint:** line 4; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.11`  
+**Status:** `BASELINE_RECORDED` — P1 initial diagnostic saved; awaiting Architect-approved first sprint; no sprint started  
+**Last verified checkpoint:** P1 initial baseline event and evidence materialized; T1–T5 passed  
+**Last event applied:** `EVT-BASELINE-0001` (sequence 5; diagnostic evidence and registry materialization)  
+**Log checkpoint:** line 5; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE`  
-**Next action:** G — agree baseline scope and availability, then conduct independent diagnostics
+**Next action:** A — review G baseline report; agree first sprint scope, actual availability, acceptance criteria and risks before implementation
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -40,13 +40,14 @@ These are planning decisions, **not evidence of technical mastery**.
 | Repository purpose and overview | [README.md](README.md) | VERIFIED |
 | Session recovery | `START_HERE.md` | THIS FILE |
 | Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
-| Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED |
-| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL |
+| Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — BASELINE_RECORDED |
+| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL, P1 RECORDED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events |
+| Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -61,17 +62,17 @@ These are planning decisions, **not evidence of technical mastery**.
 
 ## 5. Current learning state
 
-- **Skills Registry:** initialized with 26 required skills, provisional weights totaling 100, and UNKNOWN proficiency. There are **no repository-verified L1–L6 levels** yet.
+- **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
 - **Sprint delivery progress:** not measured; sprint state initialized with no active sprint.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** baseline diagnostics preparation, owned by G.
+- **Current work:** P1 baseline diagnostic recorded by G in event `EVT-BASELINE-0001`; report `global/reports/P1_INITIAL_BASELINE_2026-11-22.md`. Handoff is ready for A sprint scoping; do not repeat diagnostic probes mechanically.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
-- **Roadmap:** provisional architectural blocks, dependency gates and candidate sprints defined; no sprint selected.
+- **Roadmap:** provisional architectural blocks and sprint candidates remain; G recommends SQL/DB constraints, transaction correctness, and backend integration testing as first priorities. No sprint selected.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** G agrees a bounded diagnostic scope and availability, conducts independent checks, and reports evidence and priorities to A. A waits for the baseline report and agreed sprint scope before implementation.
+- **Next action:** A reviews event `EVT-BASELINE-0001` and the P1 report, then proposes one bounded data-correctness sprint and agrees the learner's actual sprint availability, objective, constraints, risks and acceptance criteria. Start no implementation without agreement. The baseline budget was 120 minutes; the last learner-reported elapsed checkpoint was 97 minutes, not a verified final duration.
 
 ## 6. Safety and update rules
 
