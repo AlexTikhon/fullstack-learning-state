@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.12`  
-**Status:** `SPRINT_ACTIVE` — S01 approved and started; Day 1 guided SQL foundations  
-**Last verified checkpoint:** S01 SQL-first sprint approved, event recorded and sprint state verified; T1–T5 passed  
-**Last event applied:** `EVT-SPRINT-0001` (sequence 6; sprint-state only; registry unchanged)  
-**Log checkpoint:** line 6; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S01` — Day 1; 5 study days × 120 planned minutes; actual time not logged  
-**Next action:** C — teach Day 1 SQL fundamentals using explained examples, then brief independent check
+**Snapshot version:** `0.1.13`  
+**Status:** `SPRINT_ACTIVE` — S01 Day 1 study completed; Day 2 is next (not started)  
+**Last verified checkpoint:** S01 Day 1 (2026-11-23) learner-reported 120 minutes; bounded SQL and transaction conceptual checks, technical acceptance criteria remain pending  
+**Last event applied:** `EVT-S01-DAY1-0001` (sequence 7; Day 1 learning/time snapshot; registry unchanged)  
+**Log checkpoint:** line 7; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S01` — Day 1 completed, Day 2 next; 5 study days × 120 planned minutes; learner-reported actual 120 minutes logged for Day 1  
+**Next action:** C — begin Day 2 with bounded SQL/orders-items practice and a new targeted FK-versus-business-rule case; no repeated Day 1 drills
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,11 +43,11 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — BASELINE_RECORDED |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL, P1 RECORDED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 1 IN_PROGRESS |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 1 COMPLETED (STUDY), DAY 2 NEXT |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event + 1 sprint event |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event + 1 sprint event + 1 learning checkpoint |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -63,16 +63,16 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
-- **Sprint delivery progress:** S01 active, 0/5 acceptance criteria passed so far; no accepted deliverable or independent mastery yet. Planned 600 minutes, actual time UNKNOWN.
+- **Sprint delivery progress:** S01 active, Day 1 teaching completed; 0/5 acceptance criteria passed, no executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; learner-reported 120 minutes logged for Day 1; remaining sessions' actual time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** S01 Day 1, guided SQL foundations. A approved sprint based on `EVT-BASELINE-0001`, learner feedback and 2 hours per study day. C is teaching lead; D independently reviews on Day 5.
+- **Current work:** S01 Day 1 completed by study time. C delivered guided SQL CRUD/constraints/JOIN/aggregation, pg client connection/transaction/rollback basics and conceptual integration-testing examples. Basic query checks passed in narrow chat cases; FK versus business invariant required focused correction; full CREATE TABLE implementation was declined and remains unverified. No PostgreSQL-backed code/test execution. Day 2 is next; C leads and D independently reviews on Day 5.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** S01 selected for DB-01, DB-02, DB-03, BE-07 (SQL, schema constraints, transaction/rollback, PostgreSQL integration tests). DB-04 concurrency deferred.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** C conducts guided Day 1 teaching. Use SQL-first explanations and worked examples before an independent small exercise; do not modify an existing application or create a new one. Handoff `S01-H01` is READY. The baseline's last learner-reported checkpoint was 97 minutes of a 120-minute budget, not a verified final duration.
+- **Next action:** C starts Day 2 with a novel targeted applied check for FK vs minimum-items business rule, then bounded orders/items SQL work; avoid repeating Day 1 questions. Handoff `S01-H01` remains IN_PROGRESS pending independent exit evidence. No application creation/modification. Day 1 actual 120 minutes is learner-reported, distinct from P1 baseline's unconfirmed 97-minute checkpoint.
 
 ## 6. Safety and update rules
 
