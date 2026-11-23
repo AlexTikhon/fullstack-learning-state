@@ -1,12 +1,13 @@
-# Current Interview Lab sprint snapshot. No sprint has been started.
+# Current Interview Lab sprint snapshot. S01 active; Day 1 learning checkpoint saved.
 schema_version: "1.0.0"
-state_version: "0.2.0"
+state_version: "0.2.1"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-SPRINT-0001
+last_applied_event_id: EVT-S01-DAY1-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
+  - EVT-S01-DAY1-0001
 previous_sprint_id: null
 
 # An active sprint is created only after the learner agrees to the scope
@@ -76,19 +77,24 @@ active_sprint:
       expected_output: "Independent verification and risk/failure-case review."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: null
+    actual_logged_minutes: 120 # Learner-reported Day 1 elapsed time.
     actual_by_domain_minutes:
       frontend: null
-      backend: null
+      backend: 120
       architecture_platform_qa: null
-    time_entries: []
+    time_entries:
+      - date: "2026-11-23"
+        domain: backend
+        minutes: 120
+        task_id: S01-T02
+        evidence_event_id: EVT-S01-DAY1-0001
   daily_plan:
     - day: 1
       planned_minutes: 120
       role: C
       task_ids: [S01-T02]
       expected_output: "Understand relational tables, data types, CRUD basics, PK/FK, constraints through SQL examples; small knowledge check."
-      status: IN_PROGRESS
+      status: COMPLETED # Teaching-time checkpoint only; target skill L3 and acceptance still pending.
     - day: 2
       planned_minutes: 120
       role: C
@@ -197,31 +203,31 @@ active_sprint:
   open_gaps:
     - gap_id: GAP-P1-DB01
       skill_id: DB-01
-      root_cause: null
-      attempts: 0
+      root_cause: "Hypothesis: interprets a child-to-parent FK as a bidirectional requirement that every parent must have a child."
+      attempts: 1 # Focused explanation; no independent exit check.
       blocking: true
       owner_role: C
-      next_action: "Teach PK, FK, UNIQUE, NOT NULL, CHECK; test on new SQL case."
-      independent_exit_test: "Correct schema for an equivalent order-like use case."
-      status: DIAGNOSED
+      next_action: "Use a different applied scenario to distinguish referential integrity from minimum-items business invariant; schema-writing L3 remains unverified."
+      independent_exit_test: "Correct constraints and business-rule placement on an unseen, bounded schema case without supplied solution."
+      status: TARGETED_FIX
     - gap_id: GAP-P1-DB03
       skill_id: DB-03
       root_cause: null
       attempts: 0
       blocking: true
       owner_role: C
-      next_action: "Teach transaction scope and rollback after SQL prerequisites."
+      next_action: "Independently implement one pg-client transaction and demonstrate forced rollback after guided conceptual Day 1."
       independent_exit_test: "Implement and explain atomic writes with forced rollback."
-      status: DIAGNOSED
+      status: IN_PROGRESS
     - gap_id: GAP-P1-DB02
       skill_id: DB-02
       root_cause: null
       attempts: 0
       blocking: false
       owner_role: C
-      next_action: "Introduce SQL JOIN and assess independently after examples."
-      independent_exit_test: "New SELECT/JOIN task."
-      status: UNKNOWN
+      next_action: "Use a new mixed SELECT/JOIN/filter/aggregate case; simple JOIN with WHERE was independently written on Day 1."
+      independent_exit_test: "New bounded SELECT/JOIN task on unseen data without a template."
+      status: IN_PROGRESS
   deferred_work:
     - task_id: DB-04
       reason: "Transactions and SQL foundations need to be demonstrated first."
@@ -236,7 +242,7 @@ active_sprint:
       reason: "Start guided SQL learning on approved scope."
       requested_action: "Lead Day 1 with foundations and bounded examples; preserve evidence and time."
       exit_criteria: "Learner can independently explain tables/keys and basic queries on a novel example."
-      status: READY
+      status: IN_PROGRESS # Day 1 delivered; complete handoff exit only after targeted FK/business-invariant recheck.
   metrics:
     acceptance_criteria_total: 5
     acceptance_criteria_passed: 0
@@ -255,10 +261,10 @@ active_sprint:
       status: NOT_REQUIRED
       event_ids: []
   last_checkpoint:
-    completed_task_id: S01-T01
-    evidence_refs: ["EVT-SPRINT-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
-    next_action: "C — conduct Day 1 guided SQL and relational modeling lesson."
-    event_id: EVT-SPRINT-0001
+    completed_task_id: S01-T01 # S01-T02 continues on Day 2; Day 1 learning time finished.
+    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
+    next_action: "C — begin Day 2 SQL/schema and order-item practice; address FK versus business-invariant distinction in a novel applied example, then prepare pg transaction implementation. No repetitive Day 1 drills."
+    event_id: EVT-S01-DAY1-0001
 
 
 planning_defaults:
