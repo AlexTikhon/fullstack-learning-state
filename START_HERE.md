@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.11`  
-**Status:** `BASELINE_RECORDED` — P1 initial diagnostic saved; awaiting Architect-approved first sprint; no sprint started  
-**Last verified checkpoint:** P1 initial baseline event and evidence materialized; T1–T5 passed  
-**Last event applied:** `EVT-BASELINE-0001` (sequence 5; diagnostic evidence and registry materialization)  
-**Log checkpoint:** line 5; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `NONE`  
-**Next action:** A — review G baseline report; agree first sprint scope, actual availability, acceptance criteria and risks before implementation
+**Snapshot version:** `0.1.12`  
+**Status:** `SPRINT_ACTIVE` — S01 approved and started; Day 1 guided SQL foundations  
+**Last verified checkpoint:** S01 SQL-first sprint approved, event recorded and sprint state verified; T1–T5 passed  
+**Last event applied:** `EVT-SPRINT-0001` (sequence 6; sprint-state only; registry unchanged)  
+**Log checkpoint:** line 6; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S01` — Day 1; 5 study days × 120 planned minutes; actual time not logged  
+**Next action:** C — teach Day 1 SQL fundamentals using explained examples, then brief independent check
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,11 +43,11 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — BASELINE_RECORDED |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL, P1 RECORDED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — NOT_STARTED |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 1 IN_PROGRESS |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event + 1 sprint event |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -63,16 +63,16 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
-- **Sprint delivery progress:** not measured; sprint state initialized with no active sprint.
+- **Sprint delivery progress:** S01 active, 0/5 acceptance criteria passed so far; no accepted deliverable or independent mastery yet. Planned 600 minutes, actual time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** P1 baseline diagnostic recorded by G in event `EVT-BASELINE-0001`; report `global/reports/P1_INITIAL_BASELINE_2026-11-22.md`. Handoff is ready for A sprint scoping; do not repeat diagnostic probes mechanically.
+- **Current work:** S01 Day 1, guided SQL foundations. A approved sprint based on `EVT-BASELINE-0001`, learner feedback and 2 hours per study day. C is teaching lead; D independently reviews on Day 5.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
-- **Roadmap:** provisional architectural blocks and sprint candidates remain; G recommends SQL/DB constraints, transaction correctness, and backend integration testing as first priorities. No sprint selected.
+- **Roadmap:** S01 selected for DB-01, DB-02, DB-03, BE-07 (SQL, schema constraints, transaction/rollback, PostgreSQL integration tests). DB-04 concurrency deferred.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** A reviews event `EVT-BASELINE-0001` and the P1 report, then proposes one bounded data-correctness sprint and agrees the learner's actual sprint availability, objective, constraints, risks and acceptance criteria. Start no implementation without agreement. The baseline budget was 120 minutes; the last learner-reported elapsed checkpoint was 97 minutes, not a verified final duration.
+- **Next action:** C conducts guided Day 1 teaching. Use SQL-first explanations and worked examples before an independent small exercise; do not modify an existing application or create a new one. Handoff `S01-H01` is READY. The baseline's last learner-reported checkpoint was 97 minutes of a 120-minute budget, not a verified final duration.
 
 ## 6. Safety and update rules
 
@@ -84,5 +84,5 @@ These are planning decisions, **not evidence of technical mastery**.
 - Preserve source and assessment method for skill evidence; self-report is not independent verification.
 - Do not store credentials, tokens, secrets, or confidential source code in this knowledge store.
 - **Update order after changes:** underlying file(s) → verify → refresh this snapshot/index.
-- Do not start a sprint automatically; repository readiness is distinct from learning readiness.
+- Follow the approved S01 scope. New application development or modifications still require a separate explicit agreement.
 
