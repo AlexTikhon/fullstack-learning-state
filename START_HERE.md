@@ -1,11 +1,11 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.14`  
+**Snapshot version:** `0.1.15`  
 **Status:** `SPRINT_ACTIVE` — S01 Day 2 conceptual study checkpoint recorded; Day 3 backend testing theory is next  
-**Last verified checkpoint:** S01 Day 2 (2026-11-24) learner-reported 60 minutes; conceptual checks N+1 2/3, pagination 3/3, READ COMMITTED 1/1 (6/7 total); technical acceptance criteria still pending  
-**Last event applied:** `EVT-S01-DAY2-0001` (sequence 8; Day 2 learning/time snapshot; registry unchanged)  
-**Log checkpoint:** line 8; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S01` — Day 1 and Day 2 conceptual learning checkpoints recorded; 5 study days × 120 planned minutes; learner-reported actual 180 minutes (Day 1: 120, Day 2: 60)  
+**Last verified checkpoint:** S01 Day 2 (2026-11-24) corrected learner-reported 120 minutes; conceptual checks N+1 2/3, pagination 3/3, READ COMMITTED 1/1 (6/7 total); technical acceptance criteria still pending  
+**Last event applied:** `EVT-S01-DAY2-TIME-CORR-0001` (sequence 9; Day 2 time correction; registry unchanged)  
+**Log checkpoint:** line 9; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S01` — Day 1 and Day 2 conceptual learning checkpoints recorded; 5 study days × 120 planned minutes; learner-reported actual 240 minutes (Day 1: 120, Day 2: 120; Day 2 corrected from earlier 60)  
 **Next action:** C — Day 3 unit/integration/E2E testing and PostgreSQL rollback test walkthrough; no code-writing requested. A must approve changing implementation-based S01 deliverable/acceptance to theory-only.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
@@ -63,10 +63,10 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
-- **Sprint delivery progress:** S01 active, Day 1 and Day 2 conceptual teaching checkpoints recorded; 0/5 acceptance criteria passed, no executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; learner-reported 180 minutes logged (120 Day 1 + 60 Day 2); remaining study time UNKNOWN.
+- **Sprint delivery progress:** S01 active, Day 1 and Day 2 conceptual teaching checkpoints recorded; 0/5 acceptance criteria passed, no executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; learner-reported 240 minutes logged (120 Day 1 + corrected 120 Day 2); remaining study time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** S01 Day 2 learner-confirmed 60 minutes of backend theory and code-reading, in addition to Day 1 120 minutes. Topics: SQL aggregation, transaction/rollback and pg driver, NestJS DI, Repository/Domain/Aggregate/Unit of Work, indexes/EXPLAIN, N+1, pagination, introduction to isolation. Short theory test results: N+1 2/3 (index-versus-batching confusion corrected, not re-verified), pagination 3/3, READ COMMITTED 1/1, total 6/7. A novel campaigns/recipients example correctly distinguished FK from business invariant; independent L3 schema implementation remains unverified. User requests theory, code walkthroughs and brief conceptual quizzes, no code-writing. Original S01 implementation/DB-backed tests acceptance contract unchanged pending A review. No PostgreSQL-backed code/test execution or accepted criteria.
+- **Current work:** S01 Day 2 learner-confirmed corrected 120 minutes of backend theory and code-reading, in addition to Day 1 120 minutes. Topics: SQL aggregation, transaction/rollback and pg driver, NestJS DI, Repository/Domain/Aggregate/Unit of Work, indexes/EXPLAIN, N+1, pagination, introduction to isolation. Short theory test results: N+1 2/3 (index-versus-batching confusion corrected, not re-verified), pagination 3/3, READ COMMITTED 1/1, total 6/7. A novel campaigns/recipients example correctly distinguished FK from business invariant; independent L3 schema implementation remains unverified. User requests theory, code walkthroughs and brief conceptual quizzes, no code-writing. Original S01 implementation/DB-backed tests acceptance contract unchanged pending A review. No PostgreSQL-backed code/test execution or accepted criteria.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** S01 selected for DB-01, DB-02, DB-03, BE-07 (SQL, schema constraints, transaction/rollback, PostgreSQL integration tests). DB-04 concurrency deferred.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
