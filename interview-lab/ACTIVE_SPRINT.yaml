@@ -1,14 +1,15 @@
 # Current Interview Lab sprint snapshot. S01 active; Day 1 learning checkpoint saved.
 schema_version: "1.0.0"
-state_version: "0.2.2"
+state_version: "0.2.3"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S01-DAY2-0001
+last_applied_event_id: EVT-S01-DAY2-TIME-CORR-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
   - EVT-S01-DAY1-0001
   - EVT-S01-DAY2-0001
+  - EVT-S01-DAY2-TIME-CORR-0001
 previous_sprint_id: null
 
 # An active sprint is created only after the learner agrees to the scope
@@ -78,10 +79,10 @@ active_sprint:
       expected_output: "Independent verification and risk/failure-case review."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 180 # Day 1 120 + learner-confirmed Day 2 60; no inferred extra time.
+    actual_logged_minutes: 240 # Day 1 120 + corrected Day 2 120; earlier 60 was inaccurate.
     actual_by_domain_minutes:
       frontend: null
-      backend: 180
+      backend: 240
       architecture_platform_qa: null
     time_entries:
       - date: "2026-11-23"
@@ -91,9 +92,9 @@ active_sprint:
         evidence_event_id: EVT-S01-DAY1-0001
       - date: "2026-11-24"
         domain: backend
-        minutes: 60
+        minutes: 120 # Corrected from 60; see EVT-S01-DAY2-TIME-CORR-0001.
         task_id: S01-T02
-        evidence_event_id: EVT-S01-DAY2-0001
+        evidence_event_id: EVT-S01-DAY2-TIME-CORR-0001
   daily_plan:
     - day: 1
       planned_minutes: 120
@@ -271,9 +272,9 @@ active_sprint:
       event_ids: []
   last_checkpoint:
     completed_task_id: S01-T01 # S01-T02 continues on Day 2; Day 1 learning time finished.
-    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
+    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "EVT-S01-DAY2-TIME-CORR-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
     next_action: "C — Day 3 theory/code walkthrough: unit vs integration vs E2E; mock vs real PostgreSQL; rollback verification. Learner requests no code-writing, only short conceptual tests. A must approve any change to original implementation-based S01 criteria; preserve 0/5 acceptance and unverified target skill levels."
-    event_id: EVT-S01-DAY2-0001
+    event_id: EVT-S01-DAY2-TIME-CORR-0001
 
 
 planning_defaults:
