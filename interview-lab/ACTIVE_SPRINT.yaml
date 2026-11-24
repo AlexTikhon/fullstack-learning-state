@@ -1,13 +1,14 @@
 # Current Interview Lab sprint snapshot. S01 active; Day 1 learning checkpoint saved.
 schema_version: "1.0.0"
-state_version: "0.2.1"
+state_version: "0.2.2"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S01-DAY1-0001
+last_applied_event_id: EVT-S01-DAY2-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
   - EVT-S01-DAY1-0001
+  - EVT-S01-DAY2-0001
 previous_sprint_id: null
 
 # An active sprint is created only after the learner agrees to the scope
@@ -20,7 +21,7 @@ active_sprint:
   start_date: "2026-11-23"
   planned_end_date: null # Five study days; specific future dates not yet agreed.
   closed_at: null
-  current_day: 1
+  current_day: 2
   project_ref: null # Bounded exercises; no existing application is modified or new application repo created.
   business_context: "Create an order with one or more line items; a failure to persist any item must not leave a partial order in PostgreSQL."
   objective: "Learn SQL foundations and implement one atomic order-and-items persistence operation with rollback and database-backed tests."
@@ -77,10 +78,10 @@ active_sprint:
       expected_output: "Independent verification and risk/failure-case review."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 120 # Learner-reported Day 1 elapsed time.
+    actual_logged_minutes: 180 # Day 1 120 + learner-confirmed Day 2 60; no inferred extra time.
     actual_by_domain_minutes:
       frontend: null
-      backend: 120
+      backend: 180
       architecture_platform_qa: null
     time_entries:
       - date: "2026-11-23"
@@ -88,6 +89,11 @@ active_sprint:
         minutes: 120
         task_id: S01-T02
         evidence_event_id: EVT-S01-DAY1-0001
+      - date: "2026-11-24"
+        domain: backend
+        minutes: 60
+        task_id: S01-T02
+        evidence_event_id: EVT-S01-DAY2-0001
   daily_plan:
     - day: 1
       planned_minutes: 120
@@ -100,7 +106,7 @@ active_sprint:
       role: C
       task_ids: [S01-T02]
       expected_output: "Orders/items schema; SELECT, JOIN and valid/invalid DML queries."
-      status: PENDING
+      status: COMPLETED # Day 2 conceptual study checkpoint; no implemented deliverable or accepted DB-backed evidence.
     - day: 3
       planned_minutes: 120
       role: C
@@ -135,7 +141,7 @@ active_sprint:
       planned_minutes: null
       actual_minutes: null
       status: IN_PROGRESS
-      evidence_refs: []
+      evidence_refs: ["EVT-S01-DAY2-0001"]
     - task_id: S01-T03
       owner_role: C
       description: "Implement and test atomic order creation using PostgreSQL transactions."
@@ -207,7 +213,7 @@ active_sprint:
       attempts: 1 # Focused explanation; no independent exit check.
       blocking: true
       owner_role: C
-      next_action: "Use a different applied scenario to distinguish referential integrity from minimum-items business invariant; schema-writing L3 remains unverified."
+      next_action: "Novel campaigns/recipients scenario correctly distinguished FK from minimum-items business rule (Day 2 conceptual L2 evidence). Independent schema-writing L3 exit remains unverified; avoid repeating same conceptual drill."
       independent_exit_test: "Correct constraints and business-rule placement on an unseen, bounded schema case without supplied solution."
       status: TARGETED_FIX
     - gap_id: GAP-P1-DB03
@@ -225,9 +231,12 @@ active_sprint:
       attempts: 0
       blocking: false
       owner_role: C
-      next_action: "Use a new mixed SELECT/JOIN/filter/aggregate case; simple JOIN with WHERE was independently written on Day 1."
+      next_action: "Day 2 concepts and examples covered JOIN/aggregation; only short conceptual checks, no independently run or composed new SQL exit exercise. Preserve L3/DB-backed acceptance as pending."
       independent_exit_test: "New bounded SELECT/JOIN task on unseen data without a template."
       status: IN_PROGRESS
+  # Learner-preferred teaching mode recorded via EVT-S01-DAY2-0001. This is not an approved change to S01 delivery contract.
+  # N+1 theory check: 2/3; pagination: 3/3; READ COMMITTED: 1/1. Combined 6/7, not L3+ proof.
+  # N+1 misconception: index speed and number of SQL queries conflated; explanation given, new independent exit not tested.
   deferred_work:
     - task_id: DB-04
       reason: "Transactions and SQL foundations need to be demonstrated first."
@@ -262,9 +271,9 @@ active_sprint:
       event_ids: []
   last_checkpoint:
     completed_task_id: S01-T01 # S01-T02 continues on Day 2; Day 1 learning time finished.
-    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
-    next_action: "C — begin Day 2 SQL/schema and order-item practice; address FK versus business-invariant distinction in a novel applied example, then prepare pg transaction implementation. No repetitive Day 1 drills."
-    event_id: EVT-S01-DAY1-0001
+    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
+    next_action: "C — Day 3 theory/code walkthrough: unit vs integration vs E2E; mock vs real PostgreSQL; rollback verification. Learner requests no code-writing, only short conceptual tests. A must approve any change to original implementation-based S01 criteria; preserve 0/5 acceptance and unverified target skill levels."
+    event_id: EVT-S01-DAY2-0001
 
 
 planning_defaults:
