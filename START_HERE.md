@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.13`  
-**Status:** `SPRINT_ACTIVE` — S01 Day 1 study completed; Day 2 is next (not started)  
-**Last verified checkpoint:** S01 Day 1 (2026-11-23) learner-reported 120 minutes; bounded SQL and transaction conceptual checks, technical acceptance criteria remain pending  
-**Last event applied:** `EVT-S01-DAY1-0001` (sequence 7; Day 1 learning/time snapshot; registry unchanged)  
-**Log checkpoint:** line 7; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S01` — Day 1 completed, Day 2 next; 5 study days × 120 planned minutes; learner-reported actual 120 minutes logged for Day 1  
-**Next action:** C — begin Day 2 with bounded SQL/orders-items practice and a new targeted FK-versus-business-rule case; no repeated Day 1 drills
+**Snapshot version:** `0.1.14`  
+**Status:** `SPRINT_ACTIVE` — S01 Day 2 conceptual study checkpoint recorded; Day 3 backend testing theory is next  
+**Last verified checkpoint:** S01 Day 2 (2026-11-24) learner-reported 60 minutes; conceptual checks N+1 2/3, pagination 3/3, READ COMMITTED 1/1 (6/7 total); technical acceptance criteria still pending  
+**Last event applied:** `EVT-S01-DAY2-0001` (sequence 8; Day 2 learning/time snapshot; registry unchanged)  
+**Log checkpoint:** line 8; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S01` — Day 1 and Day 2 conceptual learning checkpoints recorded; 5 study days × 120 planned minutes; learner-reported actual 180 minutes (Day 1: 120, Day 2: 60)  
+**Next action:** C — Day 3 unit/integration/E2E testing and PostgreSQL rollback test walkthrough; no code-writing requested. A must approve changing implementation-based S01 deliverable/acceptance to theory-only.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,11 +43,11 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — BASELINE_RECORDED |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL, P1 RECORDED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 1 COMPLETED (STUDY), DAY 2 NEXT |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 2 STUDY CHECKPOINT, DAY 3 NEXT; 0/5 ACCEPTANCE |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event + 1 sprint event + 1 learning checkpoint |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event + 1 sprint event + 2 learning checkpoints |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -63,16 +63,16 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
-- **Sprint delivery progress:** S01 active, Day 1 teaching completed; 0/5 acceptance criteria passed, no executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; learner-reported 120 minutes logged for Day 1; remaining sessions' actual time UNKNOWN.
+- **Sprint delivery progress:** S01 active, Day 1 and Day 2 conceptual teaching checkpoints recorded; 0/5 acceptance criteria passed, no executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; learner-reported 180 minutes logged (120 Day 1 + 60 Day 2); remaining study time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** S01 Day 1 completed by study time. C delivered guided SQL CRUD/constraints/JOIN/aggregation, pg client connection/transaction/rollback basics and conceptual integration-testing examples. Basic query checks passed in narrow chat cases; FK versus business invariant required focused correction; full CREATE TABLE implementation was declined and remains unverified. No PostgreSQL-backed code/test execution. Day 2 is next; C leads and D independently reviews on Day 5.
+- **Current work:** S01 Day 2 learner-confirmed 60 minutes of backend theory and code-reading, in addition to Day 1 120 minutes. Topics: SQL aggregation, transaction/rollback and pg driver, NestJS DI, Repository/Domain/Aggregate/Unit of Work, indexes/EXPLAIN, N+1, pagination, introduction to isolation. Short theory test results: N+1 2/3 (index-versus-batching confusion corrected, not re-verified), pagination 3/3, READ COMMITTED 1/1, total 6/7. A novel campaigns/recipients example correctly distinguished FK from business invariant; independent L3 schema implementation remains unverified. User requests theory, code walkthroughs and brief conceptual quizzes, no code-writing. Original S01 implementation/DB-backed tests acceptance contract unchanged pending A review. No PostgreSQL-backed code/test execution or accepted criteria.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** S01 selected for DB-01, DB-02, DB-03, BE-07 (SQL, schema constraints, transaction/rollback, PostgreSQL integration tests). DB-04 concurrency deferred.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** C starts Day 2 with a novel targeted applied check for FK vs minimum-items business rule, then bounded orders/items SQL work; avoid repeating Day 1 questions. Handoff `S01-H01` remains IN_PROGRESS pending independent exit evidence. No application creation/modification. Day 1 actual 120 minutes is learner-reported, distinct from P1 baseline's unconfirmed 97-minute checkpoint.
+- **Next action:** C continues with Day 3 unit/integration/E2E and PostgreSQL rollback verification as theory and code walkthroughs, followed by brief concept checks. A must approve any change to scope/acceptance because learner explicitly does not want independent code writing. S01 0/5 criteria pending, no skill registry updates; do not treat theory scores as L3+ mastery.
 
 ## 6. Safety and update rules
 
