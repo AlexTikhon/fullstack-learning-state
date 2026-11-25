@@ -1,9 +1,9 @@
 # Current Interview Lab sprint snapshot. S01 active; revised conceptual scope approved after Day 2.
 schema_version: "1.0.0"
-state_version: "0.3.0"
+state_version: "0.3.1"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S01-SCOPE-0001
+last_applied_event_id: EVT-S01-DAY3-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -11,6 +11,7 @@ applied_event_ids:
   - EVT-S01-DAY2-0001
   - EVT-S01-DAY2-TIME-CORR-0001
   - EVT-S01-SCOPE-0001
+  - EVT-S01-DAY3-0001
 previous_sprint_id: null
 
 # An active sprint is created only after the learner agrees to the scope
@@ -23,7 +24,7 @@ active_sprint:
   start_date: "2026-11-23"
   planned_end_date: null # Five study days; specific future dates not yet agreed.
   closed_at: null
-  current_day: 2
+  current_day: 3
   project_ref: null # Bounded exercises; no existing application is modified or new application repo created.
   business_context: "Create an order with one or more line items; a failure to persist any item must not leave a partial order in PostgreSQL."
   objective: "Understand and critically review an atomic order-and-items design, PostgreSQL transaction/rollback flow and test strategy through theory, code reading and independent scenario-based explanations."
@@ -85,10 +86,10 @@ active_sprint:
       expected_output: "Independent conceptual code review on unseen scenario; no implementation required."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 240 # Day 1 120 + corrected Day 2 120; earlier 60 was inaccurate.
+    actual_logged_minutes: 330 # Day 1 120 + Day 2 120 + Day 3 confirmed 90; extra 30 not confirmed.
     actual_by_domain_minutes:
       frontend: null
-      backend: 240
+      backend: 330
       architecture_platform_qa: null
     time_entries:
       - date: "2026-11-23"
@@ -101,6 +102,11 @@ active_sprint:
         minutes: 120 # Corrected from 60; see EVT-S01-DAY2-TIME-CORR-0001.
         task_id: S01-T02
         evidence_event_id: EVT-S01-DAY2-TIME-CORR-0001
+      - date: "2026-11-25"
+        domain: backend
+        minutes: 90
+        task_id: S01-T03
+        evidence_event_id: EVT-S01-DAY3-0001
   daily_plan:
     - day: 1
       planned_minutes: 120
@@ -119,7 +125,7 @@ active_sprint:
       role: C
       task_ids: [S01-T03]
       expected_output: "Unit vs integration vs E2E, mock vs PostgreSQL, rollback-test walkthrough, independent explanations."
-      status: PENDING
+      status: COMPLETED # 90 minutes learner-confirmed; conceptual teaching only, no accepted criterion verified by D.
     - day: 4
       planned_minutes: 120
       role: C
@@ -155,8 +161,8 @@ active_sprint:
       dependency_ids: [S01-T02]
       planned_minutes: null
       actual_minutes: null
-      status: PENDING
-      evidence_refs: []
+      status: IN_PROGRESS # Day 3 concepts reviewed; planned extra targeted review pending.
+      evidence_refs: ["EVT-S01-DAY3-0001"]
     - task_id: S01-T04
       owner_role: D
       description: "Independently assess conceptual understanding and code-reading on an unseen case."
@@ -256,11 +262,11 @@ active_sprint:
       status: TARGETED_FIX
     - gap_id: GAP-P1-DB03
       skill_id: DB-03
-      root_cause: null
-      attempts: 0
+      root_cause: "Day 3 code-reading mistake: chose SAVEPOINT over changing pool.query to transaction-scoped client.query in atomic order flow."
+      attempts: 1
       blocking: true
       owner_role: C
-      next_action: "Independently identify transaction-scope and rollback bugs in unfamiliar code; L3 implementation remains deferred."
+      next_action: "Use one new unfamiliar connection-ownership scenario; follow-up rollback-consequence check passed but independent detection of pool/client error remains unverified."
       independent_exit_test: "Read an unfamiliar transactional snippet and explain a safe corrected flow without writing code."
       status: IN_PROGRESS
     - gap_id: GAP-P1-DB02
@@ -313,9 +319,9 @@ active_sprint:
       event_ids: []
   last_checkpoint:
     completed_task_id: S01-T02 # Day 1/2 conceptual learning complete; no original implementation acceptance passed.
-    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "EVT-S01-DAY2-TIME-CORR-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
-    next_action: "C — Day 3 backend testing theory and code reading: unit vs integration vs E2E, mocks vs real PostgreSQL, rollback-test assertions; independent L2 scenario checks only. A approved scope via EVT-S01-SCOPE-0001."
-    event_id: EVT-S01-SCOPE-0001
+    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "EVT-S01-DAY2-TIME-CORR-0001", "EVT-S01-SCOPE-0001", "EVT-S01-DAY3-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
+    next_action: "C — continue a focused novel pool-vs-client transactional code-reading scenario (one question at a time); 90 minutes of Day 3 confirmed, extra 30 proposed but not logged. Then Day 4 architecture review. CC01–CC05 pending independent D evaluation."
+    event_id: EVT-S01-DAY3-0001
 
 
 planning_defaults:
