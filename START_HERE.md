@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.16`  
-**Status:** `SPRINT_ACTIVE` — S01 conceptual/code-reading scope revised and verified; Day 3 backend testing theory is next  
-**Last verified checkpoint:** A accepted S01 conceptual code-reading scope; 5 original practical ACs deferred unpassed, 5 new conceptual CCs pending
-**Last event applied:** `EVT-S01-SCOPE-0001` (sequence 10; Interview Lab sprint scope only; canonical skills registry unchanged)
-**Log checkpoint:** line 10; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S01` — Day 1/2 complete; 5 study days × 120 planned minutes; learner-reported actual 240 minutes (Day 1: 120, Day 2 corrected to 120); Day 3 next  
-**Next action:** C — Day 3 unit/integration/E2E testing and PostgreSQL rollback test code reading; short unseen conceptual checks, no code writing required.
+**Snapshot version:** `0.1.17`  
+**Status:** `SPRINT_ACTIVE` — S01 Day 3 backend testing conceptual checkpoint completed; targeted Day 3 review underway  
+**Last verified checkpoint:** S01 Day 3 learner-confirmed 90 minutes, theory checks 13/15 (two mistakes with focused corrections); 5 original practical ACs deferred, 5 revised conceptual CCs pending independent review
+**Last event applied:** `EVT-S01-DAY3-0001` (sequence 11; Day 3 conceptual study/time checkpoint; registry unchanged)
+**Log checkpoint:** line 11; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S01` — Day 1/2 and Day 3 teaching checkpoints recorded; planned 600 minutes; learner-reported actual 330 minutes (Day 1: 120, Day 2: 120, Day 3: 90); extra 30 minutes requested but not yet confirmed  
+**Next action:** C — focused new pool.query vs client.query transaction-boundary code-reading scenario; one conceptual question at a time. Day 4 architecture afterward.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -63,16 +63,16 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
-- **Sprint delivery progress:** S01 active; original AC01–AC05 explicitly deferred and unpassed, revised conceptual CC01–CC05 0/5 passed. No executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; 240 learner-confirmed minutes (120 Day 1 + corrected 120 Day 2).
+- **Sprint delivery progress:** S01 active; original AC01–AC05 explicitly deferred and unpassed, revised conceptual CC01–CC05 0/5 passed. No executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; 330 learner-confirmed minutes (120 Day 1 + corrected 120 Day 2 + 90 Day 3); additional requested study time not yet confirmed.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** S01 Day 2 learner-confirmed corrected 120 minutes of backend theory and code-reading, in addition to Day 1 120 minutes. Topics: SQL aggregation, transaction/rollback and pg driver, NestJS DI, Repository/Domain/Aggregate/Unit of Work, indexes/EXPLAIN, N+1, pagination, introduction to isolation. Short theory test results: N+1 2/3 (index-versus-batching confusion corrected, not re-verified), pagination 3/3, READ COMMITTED 1/1, total 6/7. A novel campaigns/recipients example correctly distinguished FK from business invariant; independent L3 schema implementation remains unverified. User requests theory, code walkthroughs and brief conceptual quizzes, no code-writing. Original S01 implementation/DB-backed tests acceptance contract unchanged pending A review. No PostgreSQL-backed code/test execution or accepted criteria.
+- **Current work:** Day 3 (90 learner-confirmed minutes): Jest/NestJS TestingModule, mocks versus real PostgreSQL, unit/integration/E2E, Testcontainers/isolation, async flaky tests, rollback assertions, failure injection and HTTP error mapping. Theory checks 13/15 after two initial errors and focused correct follow-ups. Unresolved narrow gap: independently identify unsafe pool.query outside a transaction-bound PoolClient in a new snippet. No authored or executed database tests, no L3+ skill verification. A-approved revised conceptual CC01–CC05 remain pending D independent review, original practical AC01–AC05 DEFERRED.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** S01 selected for DB-01, DB-02, DB-03, BE-07 (SQL, schema constraints, transaction/rollback, PostgreSQL integration tests). DB-04 concurrency deferred.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** C continues with Day 3 unit/integration/E2E and PostgreSQL rollback verification as theory and code walkthroughs, followed by brief concept checks. A approved scope revision through `EVT-S01-SCOPE-0001`. Original implementation/DB-backed criteria remain DEFERRED, not passed; five new conceptual criteria PENDING. No skill registry updates; do not treat theory scores as L3+ mastery.
+- **Next action:** C continues with one fresh focused code-reading case on transaction client ownership, then Day 4 atomic-order architecture review. Record extra study time only after learner confirms actual duration; D independently assesses CC01–CC05 later. No skill registry updates.
 
 ## 6. Safety and update rules
 
