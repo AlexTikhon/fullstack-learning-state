@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.18`  
-**Status:** `SPRINT_ACTIVE` — S01 Day 3 completed with confirmed extra 30 minutes, Day 4 architecture next  
-**Last verified checkpoint:** S01 Day 3 total 120 minutes (90 + 30), theory checks 13/15 in initial block; follow-up UoW/nested transactions studied with correct subsequent answers; 5 original practical ACs deferred, 5 revised conceptual CCs pending D.
-**Last event applied:** `EVT-S01-DAY3-EXTRA-0001` (sequence 12; confirmed extra Day 3 30-minute block; registry unchanged)
-**Log checkpoint:** line 12; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S01` — Days 1–3 conceptual checkpoints recorded; planned 600 minutes; learner-confirmed actual 360 minutes (Day 1: 120, Day 2: 120, Day 3: 120).  
-**Next action:** C — Day 4 atomic-order architecture, boundaries, risks and alternatives; no repeated pool/client drill. D later independently assesses CC01–CC05.
+**Snapshot version:** `0.1.19`  
+**Status:** `SPRINT_ACTIVE` — S01 Day 4 architecture practice complete, learner requested STOP; D independent assessment next  
+**Last verified checkpoint:** Day 4 completed seven oral design tasks (6 scored: 4,7,8,6,5,6 /10; Redis unscored). Time for Day 4 unconfirmed. Original practical AC01–AC05 deferred, conceptual CC01–CC05 pending D.
+**Last event applied:** `EVT-S01-DAY4-ARCH-0001` (sequence 13; Day 4 conceptual diagnostic only; registry unchanged)
+**Log checkpoint:** line 13; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S01` — Days 1–3 learner-confirmed 360 minutes total; Day 4 seven oral architecture tasks completed but elapsed study time UNKNOWN, not added.  
+**Next action:** STOP additional C practice; when ready, D independent uncoached code-reading review of S01-CC01–CC05; separately obtain actual Day 4 minutes before recording time.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,7 +43,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — BASELINE_RECORDED |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL, P1 RECORDED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 3 COMPLETED, DAY 4 NEXT; 0/5 ACTIVE CONCEPTUAL ACCEPTANCE |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 4 EXERCISES DONE, D REVIEW NEXT; 0/5 ACTIVE CONCEPTUAL ACCEPTANCE |
 | Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
@@ -63,16 +63,16 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
-- **Sprint delivery progress:** S01 active; original AC01–AC05 explicitly deferred and unpassed, revised conceptual CC01–CC05 0/5 passed. No executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; 360 learner-confirmed minutes (120 each Days 1, 2 and 3).
+- **Sprint delivery progress:** S01 active; original AC01–AC05 explicitly deferred and unpassed, revised conceptual CC01–CC05 0/5 passed. No executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; 360 confirmed minutes for Days 1–3; Day 4 duration not yet confirmed.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** Day 3 (120 learner-confirmed minutes): Jest/NestJS TestingModule, mocks versus real PostgreSQL, unit/integration/E2E, Testcontainers/isolation, async flaky tests, rollback assertions, failure injection and HTTP error mapping. Theory checks 13/15 after two initial errors and focused correct follow-ups. Day 3 extra targeted block addressed Pool versus PoolClient, Unit of Work, nested transactions and COMMIT owner. After one wrong new question, learner explained separate connection ownership and correctly predicted nested-transaction outcomes. DB-03 conceptual gap improved but awaits D uncoached exit. No authored or executed database tests, no L3+ skill verification. A-approved revised conceptual CC01–CC05 remain pending D independent review, original practical AC01–AC05 DEFERRED.
+- **Current work:** Day 4 architecture and seven oral scenario tasks completed, with Redis caching unscored and others scored 4/10 Aggregate boundaries, 7/10 API compatibility, 8/10 resilience, 6/10 tenant authorization, 5/10 DB migrations, 6/10 incident response. Gaps: DDD boundaries, Redis source of truth, tenant resource isolation, expand–contract migration, pool-saturation diagnosis. Day 4 elapsed minutes unknown. Prior Day 3 (120 learner-confirmed minutes): Jest/NestJS TestingModule, mocks versus real PostgreSQL, unit/integration/E2E, Testcontainers/isolation, async flaky tests, rollback assertions, failure injection and HTTP error mapping. Theory checks 13/15 after two initial errors and focused correct follow-ups. Day 3 extra targeted block addressed Pool versus PoolClient, Unit of Work, nested transactions and COMMIT owner. After one wrong new question, learner explained separate connection ownership and correctly predicted nested-transaction outcomes. DB-03 conceptual gap improved but awaits D uncoached exit. No authored or executed database tests, no L3+ skill verification. A-approved revised conceptual CC01–CC05 remain pending D independent review, original practical AC01–AC05 DEFERRED.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** S01 selected for DB-01, DB-02, DB-03, BE-07 (SQL, schema constraints, transaction/rollback, PostgreSQL integration tests). DB-04 concurrency deferred.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** C moves to Day 4 atomic-order architecture review, business invariants, transaction boundary and tradeoffs; no more repeated pool/client exercises in C. Day 5 D independently assesses CC01–CC05; no skill registry updates.
+- **Next action:** STOP per learner request after Day 4 seven architecture tasks. D independent unseen assessment of CC01–CC05 next. Record Day 4 minutes only on learner confirmation; no skill registry updates.
 
 ## 6. Safety and update rules
 
