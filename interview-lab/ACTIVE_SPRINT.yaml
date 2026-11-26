@@ -1,9 +1,9 @@
 # Current Interview Lab sprint snapshot. S01 active; revised conceptual scope approved after Day 2.
 schema_version: "1.0.0"
-state_version: "0.3.2"
+state_version: "0.3.3"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S01-DAY3-EXTRA-0001
+last_applied_event_id: EVT-S01-DAY4-ARCH-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -13,6 +13,7 @@ applied_event_ids:
   - EVT-S01-SCOPE-0001
   - EVT-S01-DAY3-0001
   - EVT-S01-DAY3-EXTRA-0001
+  - EVT-S01-DAY4-ARCH-0001
 previous_sprint_id: null
 
 # An active sprint is created only after the learner agrees to the scope
@@ -25,7 +26,7 @@ active_sprint:
   start_date: "2026-11-23"
   planned_end_date: null # Five study days; specific future dates not yet agreed.
   closed_at: null
-  current_day: 3
+  current_day: 4
   project_ref: null # Bounded exercises; no existing application is modified or new application repo created.
   business_context: "Create an order with one or more line items; a failure to persist any item must not leave a partial order in PostgreSQL."
   objective: "Understand and critically review an atomic order-and-items design, PostgreSQL transaction/rollback flow and test strategy through theory, code reading and independent scenario-based explanations."
@@ -137,7 +138,7 @@ active_sprint:
       role: C
       task_ids: [S01-T03]
       expected_output: "Code-reading examples for data constraints, transaction failure and NestJS boundaries; scenario-based checks."
-      status: PENDING
+      status: COMPLETED # Seven oral architecture exercises done; elapsed Day 4 minutes not confirmed.
     - day: 5
       planned_minutes: 120
       role: D
@@ -168,7 +169,7 @@ active_sprint:
       planned_minutes: null
       actual_minutes: null
       status: IN_PROGRESS # Day 3 completed; Day 4 architectural review remains.
-      evidence_refs: ["EVT-S01-DAY3-0001", "EVT-S01-DAY3-EXTRA-0001"]
+      evidence_refs: ["EVT-S01-DAY3-0001", "EVT-S01-DAY3-EXTRA-0001", "EVT-S01-DAY4-ARCH-0001"]
     - task_id: S01-T04
       owner_role: D
       description: "Independently assess conceptual understanding and code-reading on an unseen case."
@@ -325,9 +326,9 @@ active_sprint:
       event_ids: []
   last_checkpoint:
     completed_task_id: S01-T02 # Day 1/2 conceptual learning complete; no original implementation acceptance passed.
-    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "EVT-S01-DAY2-TIME-CORR-0001", "EVT-S01-SCOPE-0001", "EVT-S01-DAY3-0001", "EVT-S01-DAY3-EXTRA-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
-    next_action: "C — Day 4 architecture and risk review of atomic order design; Day 3 total 120 minutes confirmed. Avoid repeating DB-03 client-pool drill; D independently assesses CC01–CC05 later."
-    event_id: EVT-S01-DAY3-EXTRA-0001
+    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "EVT-S01-DAY2-TIME-CORR-0001", "EVT-S01-SCOPE-0001", "EVT-S01-DAY3-0001", "EVT-S01-DAY3-EXTRA-0001", "EVT-S01-DAY4-ARCH-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
+    next_action: "STOP C per learner request after seven Day 4 design tasks. Day 4 elapsed time unknown; do not add minutes until learner confirms. Next D independent unseen CC01–CC05 conceptual assessment, with scores/gaps recorded separately."
+    event_id: EVT-S01-DAY4-ARCH-0001
 
 
 planning_defaults:
