@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.21`  
-**Status:** `SPRINT_CLOSED_PARTIAL` — G accepted scoped DB-02/DB-03 L2; S01 remains PARTIAL; no S02
-**Last verified checkpoint:** S01 closure verified and G scope-limited DB-02/DB-03 evidence validated; practical criteria remain deferred
-**Last event applied:** `EVT-S01-GVALID-0001` (sequence 15; G skill evidence validation)
-**Log checkpoint:** line 15; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.22`  
+**Status:** `SPRINT_CLOSED_PARTIAL` — S01 closed; F01 60-minute retrospective approved, not yet conducted
+**Last verified checkpoint:** learner-approved F01 60-minute S01-wide theory/code-reading review recorded; S01 acceptance and G skill evidence unchanged
+**Last event applied:** `EVT-F01-PLAN-0001` (sequence 16; approved review plan only, no new study time/skill changes)
+**Log checkpoint:** line 16; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE` — S01 closed PARTIAL on 2026-11-27; 360 learner-confirmed minutes (Days 1–3), Days 4–5 time UNKNOWN
-**Next action:** A — agree a single narrow DB-01 constraints follow-up; do not start S02 automatically
+**Next action:** C — run approved F01 60-minute retrospective in new `backend_2` chat; A continues as `arh_2`. Do not reopen S01 or start S02.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -47,7 +47,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 15 events, latest EVT-S01-GVALID-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 16 events, latest EVT-F01-PLAN-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -66,13 +66,13 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Sprint delivery progress:** S01 closed PARTIAL: revised conceptual CC01–CC05 2/5 passed (40%), 1/4 critical criteria passed. Original AC01–AC05 remain DEFERRED and unpassed; no PostgreSQL runtime implementation or integration tests executed. At least 360 learner-confirmed study minutes; Days 4–5 time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** G validated reviewer-reported limited L2 evidence for DB-02/DB-03 through event `EVT-S01-GVALID-0001`. Raw Day-5 questions and answers were not directly re-inspected; retain the provenance limitation. DB-01, BE-07 and architecture decision-defense failures remain. No L3+ mastery.
+- **Current work:** F01 60-minute comprehensive S01 review approved by learner on 2026-11-27 (event `EVT-F01-PLAN-0001`). Theory and code reading only, prioritize DB-01 constraints, BE-07 DB-backed test assertions, architecture Risk/Alternative/Test; review already-passed DB-02/DB-03 briefly without reassessment. Proposed fresh chats: `backend_2` (C) and `arh_2` (A). F01 actual elapsed time unknown until confirmed. S01 remains CLOSED PARTIAL; previous time 360 confirmed minutes.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
 - **Roadmap:** S01 closed PARTIAL. First focused follow-up recommendation: DB-01 constraint/FK ownership on a novel schema with an independent exit. BE-07 and architecture defense remain separately unresolved; no S02 approved.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** A agrees one bounded DB-01 constraint-ownership remediation task and its available time, method and independent exit criteria. No repeat of S01 or automatic S02. Day 4–5 elapsed time remains UNKNOWN.
+- **Next action:** C performs F01 in new `backend_2` chat and records results only when evidenced; A resumes in new `arh_2` chat, reviews any follow-up report, and agrees any future S02 separately. Retain the previous DB-01 correction chain; do not reinterpret coached examples as mastery.
 
 ## 6. Safety and update rules
 
