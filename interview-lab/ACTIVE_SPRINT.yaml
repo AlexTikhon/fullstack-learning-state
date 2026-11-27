@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S01 active; revised conceptual scope approved after Day 2.
+# Current Interview Lab sprint snapshot. S01 closed PARTIAL; G review pending.
 schema_version: "1.0.0"
-state_version: "0.3.3"
+state_version: "0.4.0"
 owner: INTERVIEW_LAB_ARCHITECT
-status: IN_PROGRESS
-last_applied_event_id: EVT-S01-DAY4-ARCH-0001
+status: CLOSED
+last_applied_event_id: EVT-S01-CLOSE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -14,6 +14,7 @@ applied_event_ids:
   - EVT-S01-DAY3-0001
   - EVT-S01-DAY3-EXTRA-0001
   - EVT-S01-DAY4-ARCH-0001
+  - EVT-S01-CLOSE-0001
 previous_sprint_id: null
 
 # An active sprint is created only after the learner agrees to the scope
@@ -22,11 +23,11 @@ active_sprint:
   sprint_id: S01
   title: "Atomic Order Creation — Conceptual SQL, PostgreSQL and NestJS"
   mode: INTERVIEW_EXERCISE
-  status: IN_PROGRESS
+  status: CLOSED
   start_date: "2026-11-23"
   planned_end_date: null # Five study days; specific future dates not yet agreed.
-  closed_at: null
-  current_day: 4
+  closed_at: "2026-11-27"
+  current_day: 5
   project_ref: null # Bounded exercises; no existing application is modified or new application repo created.
   business_context: "Create an order with one or more line items; a failure to persist any item must not leave a partial order in PostgreSQL."
   objective: "Understand and critically review an atomic order-and-items design, PostgreSQL transaction/rollback flow and test strategy through theory, code reading and independent scenario-based explanations."
@@ -144,7 +145,7 @@ active_sprint:
       role: D
       task_ids: [S01-T04]
       expected_output: "D reviews unfamiliar SQL/NestJS snippets, failure scenarios and conceptual L1/L2 understanding; report to G."
-      status: PENDING
+      status: COMPLETED # Reviewer D submitted unseen conceptual assessment; elapsed minutes unknown.
   tasks:
     - task_id: S01-T01
       owner_role: A
@@ -160,15 +161,15 @@ active_sprint:
       dependency_ids: [S01-T01]
       planned_minutes: null
       actual_minutes: null
-      status: IN_PROGRESS
-      evidence_refs: ["EVT-S01-DAY2-0001"]
+      status: COMPLETED # Teaching finished, not equivalent to implementation acceptance.
+      evidence_refs: ["EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001"]
     - task_id: S01-T03
       owner_role: C
       description: "Teach transaction/test design and review guided PostgreSQL/NestJS code examples."
       dependency_ids: [S01-T02]
       planned_minutes: null
       actual_minutes: null
-      status: IN_PROGRESS # Day 3 completed; Day 4 architectural review remains.
+      status: COMPLETED # Guided theory/code-reading Day 3 and architecture scenarios Day 4.
       evidence_refs: ["EVT-S01-DAY3-0001", "EVT-S01-DAY3-EXTRA-0001", "EVT-S01-DAY4-ARCH-0001"]
     - task_id: S01-T04
       owner_role: D
@@ -176,8 +177,8 @@ active_sprint:
       dependency_ids: [S01-T03]
       planned_minutes: null
       actual_minutes: null
-      status: PENDING
-      evidence_refs: []
+      status: COMPLETED # Five unseen conceptual checks completed; 2/5 passed.
+      evidence_refs: ["EVT-S01-CLOSE-0001", "interview-lab/reports/S01.md"]
   original_acceptance_criteria_deferred:
     - criterion_id: S01-AC01
       description: "orders and order_items schemas enforce required constraints."
@@ -214,32 +215,37 @@ active_sprint:
       description: "Explain relational schema, keys, constraints and the difference between FK and a business invariant in an unseen scenario."
       critical: true
       test_method: "D asks learner to inspect a new SQL DDL example without hints and identify missing guarantees."
-      status: PENDING
-      evidence_refs: []
+      status: FAILED
+      score_out_of_10: 5
+      evidence_refs: ["EVT-S01-CLOSE-0001", "interview-lab/reports/S01.md"]
     - criterion_id: S01-CC02
       description: "Interpret SELECT, JOIN, aggregation and typical N+1/pagination code from a new short snippet."
       critical: false
       test_method: "Predict query behavior; identify an inefficient pattern and an appropriate correction in a new example."
-      status: PENDING
-      evidence_refs: []
+      status: PASSED
+      score_out_of_10: 8
+      evidence_refs: ["EVT-S01-CLOSE-0001", "interview-lab/reports/S01.md"]
     - criterion_id: S01-CC03
       description: "Identify transactional client ownership, COMMIT/ROLLBACK and partial-write failure behavior in unfamiliar Node.js/PostgreSQL code."
       critical: true
       test_method: "Uncoached code reading: explain the failure and correction without implementing the code."
-      status: PENDING
-      evidence_refs: []
+      status: PASSED
+      score_out_of_10: 9
+      evidence_refs: ["EVT-S01-CLOSE-0001", "interview-lab/reports/S01.md"]
     - criterion_id: S01-CC04
       description: "Distinguish unit, integration and E2E tests; explain real PostgreSQL rollback and success assertions."
       critical: true
       test_method: "Read an unseen NestJS test scenario and identify what mock tests cannot prove."
-      status: PENDING
-      evidence_refs: []
+      status: FAILED
+      score_out_of_10: 6
+      evidence_refs: ["EVT-S01-CLOSE-0001", "interview-lab/reports/S01.md"]
     - criterion_id: S01-CC05
       description: "Independently defend Atomic Order Creation architecture with one risk, alternative and verification approach."
       critical: true
       test_method: "D conducts a brief scenario-based technical defense; record any hints and remaining gaps."
-      status: PENDING
-      evidence_refs: []
+      status: FAILED
+      score_out_of_10: 5
+      evidence_refs: ["EVT-S01-CLOSE-0001", "interview-lab/reports/S01.md"]
   risks:
     - risk_id: S01-R01
       business_impact: "Partial orders corrupt operational state."
@@ -264,27 +270,45 @@ active_sprint:
       attempts: 1 # Focused explanation; no independent exit check.
       blocking: true
       owner_role: C
-      next_action: "Novel campaigns/recipients scenario correctly distinguished FK from minimum-items business rule (Day 2 conceptual L2 evidence). Independent schema-writing L3 exit remains unverified; avoid repeating same conceptual drill."
+      next_action: "D CC01 failed a novel FK/constraints test. Preserve previous correction attempt; use a different code-reading scenario for FK ownership, NULLability, UNIQUE and business invariant."
       independent_exit_test: "Correct constraints and business-rule placement on an unseen, bounded schema case without supplied solution."
-      status: TARGETED_FIX
+      status: BLOCKED # Conceptual L2 exit failed after earlier targeted correction; change method instead of repeating same examples.
     - gap_id: GAP-P1-DB03
       skill_id: DB-03
       root_cause: "Day 3 code-reading mistake: chose SAVEPOINT over changing pool.query to transaction-scoped client.query in atomic order flow."
       attempts: 1
-      blocking: true
+      blocking: false # L2 conceptual check passed; L3 implementation gap remains.
       owner_role: C
-      next_action: "Two targeted corrections completed; learner independently predicted nested UoW partial-commit risk and described transaction owner. Do not repeat same-case drill. Seek novel uncoached D assessment of pool/client ownership at CC03."
+      next_action: "D CC03 independently passed transaction client-ownership and rollback code reading (9/10); implementation remains deferred."
       independent_exit_test: "Read an unfamiliar transactional snippet and explain a safe corrected flow without writing code."
-      status: TARGETED_FIX
+      status: VERIFIED # Scoped L2 only; canonical L3 not established, G to validate.
     - gap_id: GAP-P1-DB02
       skill_id: DB-02
       root_cause: null
       attempts: 0
       blocking: false
       owner_role: C
-      next_action: "Use a new query-reading task at L2; original executed-SQL acceptance is deferred, not passed."
+      next_action: "D CC02 independently passed L2 SQL/N+1 code reading (8/10); LEFT JOIN nuance remains, executed-SQL acceptance deferred."
       independent_exit_test: "Explain/predict a novel SELECT/JOIN query without hints."
-      status: IN_PROGRESS
+      status: VERIFIED # Scoped L2 only; G validates canonical evidence.
+    - gap_id: GAP-S01-BE07
+      skill_id: BE-07
+      root_cause: null
+      attempts: 0
+      blocking: true
+      owner_role: G
+      next_action: "D CC04 failed; review an example real-PostgreSQL test and independently identify exact successful-commit and rollback assertions on a new scenario."
+      independent_exit_test: "Explain assertions for both success and forced-failure paths without hints."
+      status: DIAGNOSED
+    - gap_id: GAP-S01-ARCH
+      skill_id: ARCH-01
+      root_cause: null
+      attempts: 0
+      blocking: true
+      owner_role: G
+      next_action: "D CC05 failed architecture defense: apply Context, Decision, Risk, Alternative, Test to a new bounded case."
+      independent_exit_test: "Independently explain one meaningful failure risk, alternative, and verification method."
+      status: DIAGNOSED
   # Learner-preferred teaching mode accepted by A via EVT-S01-SCOPE-0001; preserves original AC01–AC05 in deferred history.
   # N+1 theory check: 2/3; pagination: 3/3; READ COMMITTED: 1/1. Combined 6/7, not L3+ proof.
   # N+1 misconception: index speed and number of SQL queries conflated; explanation given, new independent exit not tested.
@@ -306,29 +330,29 @@ active_sprint:
       reason: "Start guided SQL learning on approved scope."
       requested_action: "Lead Day 1 with foundations and bounded examples; preserve evidence and time."
       exit_criteria: "Learner can independently explain tables/keys and basic queries on a novel example."
-      status: IN_PROGRESS # Day 1 delivered; complete handoff exit only after targeted FK/business-invariant recheck.
+      status: CLOSED_PARTIAL # Day 1 teaching delivered; DB-01 independent conceptual exit failed.
   metrics:
-    acceptance_criteria_total: 5 # Five revised active conceptual criteria; original five remain recorded as DEFERRED, not passed.
-    acceptance_criteria_passed: 0
-    delivery_percent: 0
-    critical_criteria_failed: 0
-    independent_checks_completed: 0
+    acceptance_criteria_total: 5 # Revised conceptual criteria only; original five remain DEFERRED and unpassed.
+    acceptance_criteria_passed: 2
+    delivery_percent: 40
+    critical_criteria_failed: 3
+    independent_checks_completed: 5
     verified_skill_changes: []
   exit_condition: "D independently reviews unseen code and failure scenarios against CC01–CC05; record bounded L1/L2 evidence, assistance and unresolved implementation risks. Close PARTIAL if needed."
   review:
-    delivery_outcome: null
-    independent_mock_result: null
-    unresolved_critical_risks: []
-    next_sprint_recommendation: null
-    report_ref: null
+    delivery_outcome: PARTIAL
+    independent_mock_result: "D assessed 5 unseen scenarios: CC01 5/10 FAIL, CC02 8/10 PASS, CC03 9/10 PASS, CC04 6/10 FAIL, CC05 5/10 FAIL; no L3+ implementation proof."
+    unresolved_critical_risks: ["DB constraints/FK nullability and cross-row invariant reasoning", "Real PostgreSQL integration-test rollback assertions", "Architecture Risk/Alternative/Test defense", "No executed PostgreSQL implementation or concurrency verification"]
+    next_sprint_recommendation: "Short targeted remediation on DB-01/BE-07/architecture defense; scope must be separately agreed, not restart all of S01."
+    report_ref: "interview-lab/reports/S01.md"
     sync_to_global:
       status: PENDING
-      event_ids: []
+      event_ids: ["EVT-S01-CLOSE-0001"]
   last_checkpoint:
-    completed_task_id: S01-T02 # Day 1/2 conceptual learning complete; no original implementation acceptance passed.
-    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "EVT-S01-DAY2-TIME-CORR-0001", "EVT-S01-SCOPE-0001", "EVT-S01-DAY3-0001", "EVT-S01-DAY3-EXTRA-0001", "EVT-S01-DAY4-ARCH-0001", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
-    next_action: "STOP C per learner request after seven Day 4 design tasks. Day 4 elapsed time unknown; do not add minutes until learner confirms. Next D independent unseen CC01–CC05 conceptual assessment, with scores/gaps recorded separately."
-    event_id: EVT-S01-DAY4-ARCH-0001
+    completed_task_id: S01-T04 # Day 5 D conceptual review completed; sprint closed PARTIAL.
+    evidence_refs: ["EVT-SPRINT-0001", "EVT-S01-DAY1-0001", "EVT-S01-DAY2-0001", "EVT-S01-DAY2-TIME-CORR-0001", "EVT-S01-SCOPE-0001", "EVT-S01-DAY3-0001", "EVT-S01-DAY3-EXTRA-0001", "EVT-S01-DAY4-ARCH-0001", "EVT-S01-CLOSE-0001", "interview-lab/reports/S01.md", "global/reports/P1_INITIAL_BASELINE_2026-11-22.md"]
+    next_action: "G — verify S01 reviewer evidence and assess proposed scoped L2 DB-02/DB-03; keep DB-01/BE-07/architecture failures open. A only plans follow-up after agreed scope. Days 4–5 elapsed time unknown."
+    event_id: EVT-S01-CLOSE-0001
 
 
 planning_defaults:
