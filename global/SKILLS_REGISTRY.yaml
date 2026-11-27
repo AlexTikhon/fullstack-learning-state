@@ -1,12 +1,13 @@
 # Canonical competency registry. Planning inventory, not a diagnostic result.
 schema_version: "1.0.0"
 inventory_version: "0.1.0"
-status: BASELINE_RECORDED
+status: S01_EVIDENCE_VALIDATED
 owner: GLOBAL_LEARNING
-last_applied_event_id: EVT-BASELINE-0001
+last_applied_event_id: EVT-S01-GVALID-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0003
   - EVT-BASELINE-0001
+  - EVT-S01-GVALID-0001
 assessment_policy: "protocol/OPERATING_RULES.md"
 notes:
   - "Initial weights and target levels are provisional planning choices, not measured proficiency."
@@ -17,15 +18,16 @@ notes:
   - "Administrative bootstrap acceptance changes registry lifecycle only, not assessment evidence, levels, weights or metrics."
   - "P1 baseline event EVT-BASELINE-0001 records narrowly scoped independent L2 probes and observed gaps; no canonical target L4/L5 attained."
   - "The last learner-reported checkpoint was 97 elapsed minutes of a 120-minute budget, not a verified final study duration."
+  - "S01 independent D review is documented in A closure report; raw Day-5 prompts and learner answers were not re-inspected by G. Scope-limited L2 in DB-02/DB-03; no target-level skill passes."
 metrics:
   required_weight_total: 100
-  assessed_weight: 74
+  assessed_weight: 79
   target_verified_weight: 0
-  coverage_percent: 74
+  coverage_percent: 79
   target_mastery_assessed_percent: 0
   verified_progress_percent: 0
   interview_readiness_percent: null
-  note: "74% is breadth of narrow initial probes, not target-level competency or interview readiness. No skill met its canonical target; DB-02 self-report is excluded from independent coverage."
+  note: "79% is breadth of narrow initial probes, not target-level competency or interview readiness. No skill met its canonical target; DB-02 self-report is excluded from independent coverage."
 domain_weights:
   FE: 25
   BE: 50
@@ -230,6 +232,17 @@ skills:
     verified_level: null
     status: DIAGNOSED
     evidence:
+      - evidence_id: S01-DB-01-CC01
+        event_id: EVT-S01-GVALID-0001
+        source_event_id: EVT-S01-CLOSE-0001
+        source_ref: interview-lab/reports/S01.md
+        method: REVIEWER_REPORTED_INDEPENDENT_UNSEEN_SCENARIO
+        assessed_level: L2
+        score: 5
+        result: FAILED
+        assistance: "D reports uncoached initial answer; original raw Q&A not directly re-inspected by G"
+        scope: "Bounded conceptual criterion; retain previous narrow L2 evidence if any, target not verified"
+        date: "2026-11-27"
       - evidence_id: OBS-P1-012
         event_id: EVT-BASELINE-0001
         source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
@@ -239,30 +252,54 @@ skills:
         assistance: "Subsequent feedback was coached; no independent exit verification"
         date: "2026-11-22"
     gaps:
+      - "S01 CC01 (5/10): missed UNIQUE, required FK nullability and FK direction. FK/business-invariant root-cause correction already attempted; change method rather than restarting SQL."
       - "Database-enforced unique constraints and concurrent registration invariant not independently demonstrated."
-    last_applied_event_id: EVT-BASELINE-0001
+    last_applied_event_id: EVT-S01-GVALID-0001
   - id: DB-02
     domain: BE
     title: "SQL joins, aggregation, indexes and query plans"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: UNKNOWN
-    verified_level: null
-    status: UNKNOWN
-    evidence: []
-    gaps: []
-    last_applied_event_id: null
+    proficiency: YELLOW
+    verified_level: L2
+    status: DIAGNOSED
+    evidence:
+      - evidence_id: S01-DB-02-CC02
+        event_id: EVT-S01-GVALID-0001
+        source_ref: interview-lab/reports/S01.md
+        source_event_id: EVT-S01-CLOSE-0001
+        method: REVIEWER_REPORTED_INDEPENDENT_UNSEEN_SCENARIO
+        assessed_level: L2
+        verified_level: L2
+        score: 8
+        assistance: "D reports uncoached initial answer; original raw Q&A not directly re-inspected by G"
+        scope: "SQL interpretation, N+1 recognition and batching; LEFT JOIN nuance incomplete"
+        date: "2026-11-27"
+    gaps:
+      - "LEFT JOIN null-row behavior and actual SQL execution remain unverified; no independent L3 implementation."
+    last_applied_event_id: EVT-S01-GVALID-0001
   - id: DB-03
     domain: BE
     title: "Transactions, connection scope and rollback"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: RED
-    verified_level: null
+    proficiency: YELLOW
+    verified_level: L2
     status: DIAGNOSED
     evidence:
+      - evidence_id: S01-DB-03-CC03
+        event_id: EVT-S01-GVALID-0001
+        source_ref: interview-lab/reports/S01.md
+        source_event_id: EVT-S01-CLOSE-0001
+        method: REVIEWER_REPORTED_INDEPENDENT_UNSEEN_SCENARIO
+        assessed_level: L2
+        verified_level: L2
+        score: 9
+        assistance: "D reports uncoached initial answer; original raw Q&A not directly re-inspected by G"
+        scope: "Transaction client ownership, partial commit and rollback reasoning; no executed code"
+        date: "2026-11-27"
       - evidence_id: OBS-P1-013
         event_id: EVT-BASELINE-0001
         source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
@@ -272,8 +309,9 @@ skills:
         assistance: "Subsequent feedback was coached; no independent exit verification"
         date: "2026-11-22"
     gaps:
+      - "L2 transaction reasoning passed on unfamiliar snippet; independent L3 transaction implementation and PostgreSQL rollback tests remain deferred."
       - "Transactional connection scope, rowCount and rollback required coaching."
-    last_applied_event_id: EVT-BASELINE-0001
+    last_applied_event_id: EVT-S01-GVALID-0001
   - id: DB-04
     domain: BE
     title: "Isolation, locking, concurrency and deadlock handling"
@@ -347,6 +385,17 @@ skills:
     verified_level: null
     status: DIAGNOSED
     evidence:
+      - evidence_id: S01-BE-07-CC04
+        event_id: EVT-S01-GVALID-0001
+        source_event_id: EVT-S01-CLOSE-0001
+        source_ref: interview-lab/reports/S01.md
+        method: REVIEWER_REPORTED_INDEPENDENT_UNSEEN_SCENARIO
+        assessed_level: L2
+        score: 6
+        result: FAILED
+        assistance: "D reports uncoached initial answer; original raw Q&A not directly re-inspected by G"
+        scope: "Bounded conceptual criterion; retain previous narrow L2 evidence if any, target not verified"
+        date: "2026-11-27"
       - evidence_id: OBS-P1-016
         event_id: EVT-BASELINE-0001
         source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
@@ -356,18 +405,30 @@ skills:
         assistance: "Subsequent feedback was coached; no independent exit verification"
         date: "2026-11-22"
     gaps:
+      - "S01 CC04 (6/10): real PostgreSQL success and forced rollback assertions incomplete; target L4 unverified."
       - "Could not specify PostgreSQL-backed concurrent-order integration test assertions."
-    last_applied_event_id: EVT-BASELINE-0001
+    last_applied_event_id: EVT-S01-GVALID-0001
   - id: ARCH-01
     domain: PLATFORM
     title: "Requirements, quality attributes and system decomposition"
     weight: 5
     importance: RED
     target_level: L5
-    proficiency: YELLOW
+    proficiency: RED
     verified_level: L2
     status: DIAGNOSED
     evidence:
+      - evidence_id: S01-ARCH-01-CC05
+        event_id: EVT-S01-GVALID-0001
+        source_event_id: EVT-S01-CLOSE-0001
+        source_ref: interview-lab/reports/S01.md
+        method: REVIEWER_REPORTED_INDEPENDENT_UNSEEN_SCENARIO
+        assessed_level: L2
+        score: 5
+        result: FAILED
+        assistance: "D reports uncoached initial answer; original raw Q&A not directly re-inspected by G"
+        scope: "Bounded conceptual criterion; retain previous narrow L2 evidence if any, target not verified"
+        date: "2026-11-27"
       - evidence_id: OBS-P1-007
         event_id: EVT-BASELINE-0001
         source_ref: global/reports/P1_INITIAL_BASELINE_2026-11-22.md
@@ -378,7 +439,7 @@ skills:
         assistance: "Initial relevant answer uncoached; other probes may have tutoring"
         date: "2026-11-22"
     gaps: []
-    last_applied_event_id: EVT-BASELINE-0001
+    last_applied_event_id: EVT-S01-GVALID-0001
   - id: ARCH-02
     domain: PLATFORM
     title: "Distributed system trade-offs, reliability and scalability"
