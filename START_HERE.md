@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.19`  
-**Status:** `SPRINT_ACTIVE` — S01 Day 4 architecture practice complete, learner requested STOP; D independent assessment next  
-**Last verified checkpoint:** Day 4 completed seven oral design tasks (6 scored: 4,7,8,6,5,6 /10; Redis unscored). Time for Day 4 unconfirmed. Original practical AC01–AC05 deferred, conceptual CC01–CC05 pending D.
-**Last event applied:** `EVT-S01-DAY4-ARCH-0001` (sequence 13; Day 4 conceptual diagnostic only; registry unchanged)
-**Log checkpoint:** line 13; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S01` — Days 1–3 learner-confirmed 360 minutes total; Day 4 seven oral architecture tasks completed but elapsed study time UNKNOWN, not added.  
-**Next action:** STOP additional C practice; when ready, D independent uncoached code-reading review of S01-CC01–CC05; separately obtain actual Day 4 minutes before recording time.
+**Snapshot version:** `0.1.20`  
+**Status:** `SPRINT_CLOSED_PARTIAL` — S01 conceptual assessment 2/5 passed; Global Learning evidence validation pending
+**Last verified checkpoint:** S01 closure event and report verified; 2/5 conceptual criteria passed, 3/5 failed, original five practical criteria deferred
+**Last event applied:** `EVT-S01-CLOSE-0001` (sequence 14; sprint/report state only; canonical skills unchanged)
+**Log checkpoint:** line 14; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `NONE` — S01 closed PARTIAL on 2026-11-27; 360 learner-confirmed minutes (Days 1–3), Days 4–5 time UNKNOWN
+**Next action:** G — review S01 closure evidence and validate any scoped L2 updates; A to agree separate bounded follow-up scope
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,11 +43,11 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — BASELINE_RECORDED |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL, P1 RECORDED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 DAY 4 EXERCISES DONE, D REVIEW NEXT; 0/5 ACTIVE CONCEPTUAL ACCEPTANCE |
-| Completed sprint reports | [interview-lab/reports/SPRINT_REPORT_TEMPLATE.md](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) | VERIFIED TEMPLATE — no completed sprints |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 CLOSED PARTIAL, 2/5 CONCEPTUAL ACCEPTANCE |
+| Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 4 administrative events + 1 diagnostic event + 1 sprint event + 2 learning checkpoints + 1 time correction + 1 scope revision |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 14 events, latest EVT-S01-CLOSE-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -63,16 +63,16 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 5. Current learning state
 
 - **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
-- **Sprint delivery progress:** S01 active; original AC01–AC05 explicitly deferred and unpassed, revised conceptual CC01–CC05 0/5 passed. No executable PostgreSQL evidence or accepted deliverable. Planned 600 minutes; 360 confirmed minutes for Days 1–3; Day 4 duration not yet confirmed.
+- **Sprint delivery progress:** S01 closed PARTIAL: revised conceptual CC01–CC05 2/5 passed (40%), 1/4 critical criteria passed. Original AC01–AC05 remain DEFERRED and unpassed; no PostgreSQL runtime implementation or integration tests executed. At least 360 learner-confirmed study minutes; Days 4–5 time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** Day 4 architecture and seven oral scenario tasks completed, with Redis caching unscored and others scored 4/10 Aggregate boundaries, 7/10 API compatibility, 8/10 resilience, 6/10 tenant authorization, 5/10 DB migrations, 6/10 incident response. Gaps: DDD boundaries, Redis source of truth, tenant resource isolation, expand–contract migration, pool-saturation diagnosis. Day 4 elapsed minutes unknown. Prior Day 3 (120 learner-confirmed minutes): Jest/NestJS TestingModule, mocks versus real PostgreSQL, unit/integration/E2E, Testcontainers/isolation, async flaky tests, rollback assertions, failure injection and HTTP error mapping. Theory checks 13/15 after two initial errors and focused correct follow-ups. Day 3 extra targeted block addressed Pool versus PoolClient, Unit of Work, nested transactions and COMMIT owner. After one wrong new question, learner explained separate connection ownership and correctly predicted nested-transaction outcomes. DB-03 conceptual gap improved but awaits D uncoached exit. No authored or executed database tests, no L3+ skill verification. A-approved revised conceptual CC01–CC05 remain pending D independent review, original practical AC01–AC05 DEFERRED.
+- **Current work:** Day 5 D conceptual review received through A: CC01 5/10 FAIL, CC02 8/10 PASS, CC03 9/10 PASS, CC04 6/10 FAIL, CC05 5/10 FAIL. Independent limited L2 evidence proposed for DB-02 and DB-03; DB-01, BE-07 and architecture defense gaps remain. Source: `interview-lab/reports/S01.md` and `EVT-S01-CLOSE-0001`. Reviewer raw Q&A not independently re-inspected by A. No L3+ target-level proof.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
-- **Roadmap:** S01 selected for DB-01, DB-02, DB-03, BE-07 (SQL, schema constraints, transaction/rollback, PostgreSQL integration tests). DB-04 concurrency deferred.
+- **Roadmap:** S01 closed PARTIAL. No second sprint approved; prioritize narrow follow-up on DB-01 constraints, BE-07 real-database test assertions, and Context → Decision → Risk → Test, pending G validation.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** STOP per learner request after Day 4 seven architecture tasks. D independent unseen assessment of CC01–CC05 next. Record Day 4 minutes only on learner confirmation; no skill registry updates.
+- **Next action:** G validates report/evidence and updates canonical registry only through its authorized protocol. A may then propose a separately approved focused follow-up. Do not repeat the full S01 or infer missing Day 4–5 study time.
 
 ## 6. Safety and update rules
 
