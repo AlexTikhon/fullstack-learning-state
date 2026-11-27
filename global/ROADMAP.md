@@ -130,15 +130,17 @@ Use the formulas in OPERATING_RULES.md. Never combine setup progress, feature co
 | Item | Current state |
 | --- | --- |
 | Primary goal | Senior Full-Stack interview preparation |
-| Phase | P1 — INITIAL BASELINE RECORDED |
-| Registry | 26 skills; provisional weights total 100 |
-| Assessed skills / verified target levels | 17 bounded independently probed; 9 narrow L2 observations; 0 at canonical target L4/L5 |
+| Phase | S01 CLOSED PARTIAL; G VALIDATED S01 L2 EVIDENCE |
+| Registry | 26 skills; 79% breadth of initial independent assessment; 0 target-level verifications |
+| Newly scoped L2 verified | DB-02 (CC02 8/10) and DB-03 (CC03 9/10); reviewer-reported, raw Q&A unavailable for G reinspection |
+| Unresolved | DB-01 constraints/FK direction, BE-07 real-DB success/rollback assertions, ARCH-01 decision-defense risk/alternative/test |
+| Sprint S01 conceptual acceptance | 2/5 = 40%; critical 1/4; S01 closed PARTIAL |
+| Original practical acceptance | 0/5; all five explicitly DEFERRED, not passed |
+| Actual study time | 360 learner-confirmed minutes (Days 1–3); Days 4–5 unknown |
 | Interview readiness | UNKNOWN |
-| Study availability | 120-minute baseline budget agreed; first-sprint availability NOT established |
-| Active sprint | NONE |
+| Active sprint | NONE; S02 not approved |
 | Practice application | Not selected |
-| Career specialization ranking | UNKNOWN |
 
-**P1 diagnostic evidence:** `global/reports/P1_INITIAL_BASELINE_2026-11-22.md`, event `EVT-BASELINE-0001` (sequence 5). Independent breadth: 17 skills / 74 weighted coverage; narrow L2 mechanisms observed in 9 skills, but **zero full target-level verifications**. SQL/DB correctness and backend integration testing are highest recommended priorities. No final elapsed study-time total was verified; the most recent explicit checkpoint was 97/120 minutes.
+**Source:** `EVT-S01-CLOSE-0001`, `EVT-S01-GVALID-0001`, `interview-lab/reports/S01.md`. G accepted only limited reviewer-reported L2 results for DB-02/DB-03; no independent executable SQL or PostgreSQL-backed integration tests and no full target L4/L5 evidence. G verified report consistency, not raw Day-5 questions and answers. Do not inflate mastery or transfer planned 600 minutes into actual learning time.
 
-**Next action:** A — Architect reviews this evidence and proposes (without automatically starting) one five-day bounded data-correctness sprint. Agree actual sprint availability, objective, scope, acceptance criteria, risks and roles before implementation. Suggested prerequisites: DB-01, DB-02 foundations, DB-03, then DB-04 and BE-07 as justified. No new application or active sprint authorized yet.
+**One narrow follow-up recommendation to A:** Start with the **DB-01 constraint-ownership blocker** using an unfamiliar, small schema code-reading case (FK direction, NOT NULL, UNIQUE and what an FK does not guarantee), changing the method after previous correction attempts. Require one uncoached exit scenario that identifies both database constraints and the remaining business invariant. Keep BE-07 and ARCH-01 as separate visible unresolved learning tickets, not simultaneous lessons. No new full SQL/NestJS course and no automatic S02. A must separately agree scope and time budget before practice.
