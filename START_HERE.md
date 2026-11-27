@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.20`  
-**Status:** `SPRINT_CLOSED_PARTIAL` — S01 conceptual assessment 2/5 passed; Global Learning evidence validation pending
-**Last verified checkpoint:** S01 closure event and report verified; 2/5 conceptual criteria passed, 3/5 failed, original five practical criteria deferred
-**Last event applied:** `EVT-S01-CLOSE-0001` (sequence 14; sprint/report state only; canonical skills unchanged)
-**Log checkpoint:** line 14; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.21`  
+**Status:** `SPRINT_CLOSED_PARTIAL` — G accepted scoped DB-02/DB-03 L2; S01 remains PARTIAL; no S02
+**Last verified checkpoint:** S01 closure verified and G scope-limited DB-02/DB-03 evidence validated; practical criteria remain deferred
+**Last event applied:** `EVT-S01-GVALID-0001` (sequence 15; G skill evidence validation)
+**Log checkpoint:** line 15; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE` — S01 closed PARTIAL on 2026-11-27; 360 learner-confirmed minutes (Days 1–3), Days 4–5 time UNKNOWN
-**Next action:** G — review S01 closure evidence and validate any scoped L2 updates; A to agree separate bounded follow-up scope
+**Next action:** A — agree a single narrow DB-01 constraints follow-up; do not start S02 automatically
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -40,14 +40,14 @@ These are planning decisions, **not evidence of technical mastery**.
 | Repository purpose and overview | [README.md](README.md) | VERIFIED |
 | Session recovery | `START_HERE.md` | THIS FILE |
 | Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
-| Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — BASELINE_RECORDED |
-| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — PROVISIONAL, P1 RECORDED |
+| Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S01 VALIDATED |
+| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — S01 FOLLOW-UP UPDATED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 CLOSED PARTIAL, 2/5 CONCEPTUAL ACCEPTANCE |
 | Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 14 events, latest EVT-S01-CLOSE-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 15 events, latest EVT-S01-GVALID-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -62,17 +62,17 @@ These are planning decisions, **not evidence of technical mastery**.
 
 ## 5. Current learning state
 
-- **Skills Registry:** 26 required skills, provisional weights totaling 100. Initial narrow independent L2 observations in 9 skills, 8 additional skills with material diagnostic gaps, DB-02 self-report only; other skills not assessed. **No skill meets its canonical target L4/L5 level.** Weighted initial-probe coverage is 74%, target-verified progress 0%; interview readiness remains unmeasured.
+- **Skills Registry:** 26 required skills, weighted independent-probe coverage 79% (breadth, not readiness), reviewer-reported narrow L2 for DB-02/DB-03 validated by G against the S01 report. Original raw D answers not directly re-inspected. **No canonical target L4/L5 passed**, verified progress 0%, interview readiness UNKNOWN.
 - **Sprint delivery progress:** S01 closed PARTIAL: revised conceptual CC01–CC05 2/5 passed (40%), 1/4 critical criteria passed. Original AC01–AC05 remain DEFERRED and unpassed; no PostgreSQL runtime implementation or integration tests executed. At least 360 learner-confirmed study minutes; Days 4–5 time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** not formally registered.
-- **Current work:** Day 5 D conceptual review received through A: CC01 5/10 FAIL, CC02 8/10 PASS, CC03 9/10 PASS, CC04 6/10 FAIL, CC05 5/10 FAIL. Independent limited L2 evidence proposed for DB-02 and DB-03; DB-01, BE-07 and architecture defense gaps remain. Source: `interview-lab/reports/S01.md` and `EVT-S01-CLOSE-0001`. Reviewer raw Q&A not independently re-inspected by A. No L3+ target-level proof.
+- **Current work:** G validated reviewer-reported limited L2 evidence for DB-02/DB-03 through event `EVT-S01-GVALID-0001`. Raw Day-5 questions and answers were not directly re-inspected; retain the provenance limitation. DB-01, BE-07 and architecture decision-defense failures remain. No L3+ mastery.
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
-- **Roadmap:** S01 closed PARTIAL. No second sprint approved; prioritize narrow follow-up on DB-01 constraints, BE-07 real-database test assertions, and Context → Decision → Risk → Test, pending G validation.
+- **Roadmap:** S01 closed PARTIAL. First focused follow-up recommendation: DB-01 constraint/FK ownership on a novel schema with an independent exit. BE-07 and architecture defense remain separately unresolved; no S02 approved.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** G validates report/evidence and updates canonical registry only through its authorized protocol. A may then propose a separately approved focused follow-up. Do not repeat the full S01 or infer missing Day 4–5 study time.
+- **Next action:** A agrees one bounded DB-01 constraint-ownership remediation task and its available time, method and independent exit criteria. No repeat of S01 or automatic S02. Day 4–5 elapsed time remains UNKNOWN.
 
 ## 6. Safety and update rules
 
