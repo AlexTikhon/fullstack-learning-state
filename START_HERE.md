@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.24`  
-**Status:** `SPRINT_CLOSED_PARTIAL` — S01 closed; F01 retrospective COMPLETED
-**Last verified checkpoint:** Standalone Node.js study completed on 2026-11-28–29; 40 conceptual tasks; final assessment 31/50; actual minutes UNKNOWN; no canonical skill promotion
-**Last event applied:** `EVT-NODEJS-20261129-0001` (sequence 18; supplementary Node.js learning completed)
-**Log checkpoint:** line 18; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `NONE` — S01 closed PARTIAL on 2026-11-27; 360 learner-confirmed minutes (Days 1–3), Days 4–5 time UNKNOWN
-**Next action:** Study paused at learner request. Await separately approved scope; do not reopen S01 or start S02 automatically.
+**Snapshot version:** `0.1.25`  
+**Status:** `SPRINT_PLANNED` — S02 approved; Day 1 not yet started
+**Last verified checkpoint:** S02 Safe Resource Reservation approved; guided theory, supplied code reading and small observable experiments; 600 planned minutes; no learning or experimental results yet
+**Last event applied:** `EVT-S02-PLAN-0001` (sequence 19; approved plan only)
+**Log checkpoint:** line 19; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S02` — PLANNED; 5 study days × 120 minutes, actual minutes UNKNOWN; S01 remains CLOSED PARTIAL
+**Next action:** C in `backend_2` starts S02 Day 1 per approved scope; preserve prior blockers and correction history. No independent implementation required.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,13 +43,14 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S01 VALIDATED |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — S01 FOLLOW-UP UPDATED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S01 CLOSED PARTIAL, 2/5 CONCEPTUAL ACCEPTANCE |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S02 PLANNED, 600 minutes |
+| Archived S01 snapshot | [interview-lab/reports/S01_STATE.yaml](interview-lab/reports/S01_STATE.yaml) | VERIFIED — exact pre-S02 state; later validation and F01 in separate events |
 | Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
 | F01 retrospective | [interview-lab/reports/F01.md](interview-lab/reports/F01.md) | VERIFIED — COMPLETED, 60 minutes |
 | Supplementary Node.js study | [Node.js report](interview-lab/reports/NODEJS_2026-11-28_29.md) | VERIFIED — completed 2026-11-28–29; conceptual evidence only |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 18 events, latest EVT-NODEJS-20261129-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 19 events, latest EVT-S02-PLAN-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -71,11 +72,12 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Current work:** F01 completed on 2026-11-27, 60 learner-confirmed minutes; all topic clusters reviewed, DB-01 coached checkpoint 6/10, BE-07 check declined, ARCH-01 not independently assessed. No new verified levels. Combined S01 + F01 confirmed time 420 minutes; S01 days 4–5 unknown. See [F01 report](interview-lab/reports/F01.md).
 - **Supplementary study:** Node.js, 2026-11-28–29, outside sprints; 40 graded conceptual tasks (246/400), final assessment 31/50. Runtime I/O/CPU distinction and promise cancellation remain open blockers; no independent implementation or canonical promotion. Actual minutes UNKNOWN. See [report](interview-lab/reports/NODEJS_2026-11-28_29.md).
 - **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
-- **Roadmap:** S01 closed PARTIAL. First focused follow-up recommendation: DB-01 constraint/FK ownership on a novel schema with an independent exit. BE-07 and architecture defense remain separately unresolved; no S02 approved.
+- **Roadmap:** S01 closed PARTIAL; G roadmap remains unchanged. A approved S02 within the existing priorities; DB-01 changed-method prerequisite gate, BE-07 and architecture defense remain central. DB-02/DB-03 scoped L2 retained.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **Next action:** Study paused. Await learner direction; preserve F01/DB-01 and Node.js correction history. No new sprint or task approved.
+- **S02:** Safe Resource Reservation, PLANNED, 600 minutes approved; six conceptual criteria pending (0/6), four experiments NOT_RUN. No independent implementation or canonical skill promotion. DB-01 historical two corrections and Node.js exhausted correction history preserved; max 30 minutes per old blocker; cancellation deferred. See active sprint for contract, schedule, acceptance and handoff.
+- **Next action:** C starts S02 Day 1; D independently reviews unseen scenarios when eligible; A closes and G validates eligible evidence.
 
 ## 6. Safety and update rules
 
@@ -87,5 +89,5 @@ These are planning decisions, **not evidence of technical mastery**.
 - Preserve source and assessment method for skill evidence; self-report is not independent verification.
 - Do not store credentials, tokens, secrets, or confidential source code in this knowledge store.
 - **Update order after changes:** underlying file(s) → verify → refresh this snapshot/index.
-- Follow the approved S01 scope. New application development or modifications still require a separate explicit agreement.
+- Follow the approved S02 scope. New application development or modifications still require a separate explicit agreement.
 
