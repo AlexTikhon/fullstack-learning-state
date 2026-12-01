@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.26`  
-**Status:** `SPRINT_IN_PROGRESS` — S02 Day 1 checkpoint closed
-**Last verified checkpoint:** Day 1 guided SQL and architecture review; 6/16 guided predictions, coached 7/10, 90 confirmed minutes minimum; DB-01 BLOCKED; no independent acceptance.
-**Last event applied:** `EVT-S02-DAY1-0001` (sequence 20)
-**Log checkpoint:** line 20; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S02` — IN_PROGRESS; 90 confirmed minutes minimum / 600 planned; S01 remains CLOSED PARTIAL
-**Next action:** C starts Day 2 S02-T03 NestJS and API contract; no repeat SQL; DB-01 gate insufficient, AC04 deferred.
+**Snapshot version:** `0.1.27`  
+**Status:** `SPRINT_IN_PROGRESS` — S02 Day 2 checkpoint closed
+**Last verified checkpoint:** Day 2 guided NestJS/API review; 8/14 guided predictions, coached architecture 6/10; 190 confirmed minutes minimum across Days 1–2; no independent acceptance.
+**Last event applied:** `EVT-S02-DAY2-0001` (sequence 21)
+**Log checkpoint:** line 21; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S02` — IN_PROGRESS; 190 confirmed minutes minimum / 600 planned; S01 remains CLOSED PARTIAL
+**Next action:** C starts Day 3 S02-T04; verify runtime environment; one changed-method I/O vs CPU observation capped at 30 minutes. DB-01 BLOCKED; AC04 deferred; no repeat course.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -51,7 +51,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | F01 retrospective | [interview-lab/reports/F01.md](interview-lab/reports/F01.md) | VERIFIED — COMPLETED, 60 minutes |
 | Supplementary Node.js study | [Node.js report](interview-lab/reports/NODEJS_2026-11-28_29.md) | VERIFIED — completed 2026-11-28–29; conceptual evidence only |
 | Day 1 evidence | [S02 Day 1 report](interview-lab/reports/S02_DAY1.md) | VERIFIED — guided study only |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 20 events, latest EVT-S02-DAY1-0001 |
+| Day 2 evidence | [S02 Day 2 report](interview-lab/reports/S02_DAY2.md) | VERIFIED — guided study only |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 21 events, latest EVT-S02-DAY2-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -77,8 +78,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **S02:** Day 1 teaching completed; 90 confirmed minutes minimum; 6/16 guided predictions and coached architecture 7/10. DB-01 BLOCKED, AC04 deferred, no independent exit attempted, all experiments NOT_RUN, acceptance 0/6. Prior correction history and canonical levels unchanged.
-- **Next action:** C starts Day 2 S02-T03; D independently reviews unseen scenarios when eligible; A closes and G validates eligible evidence.
+- **S02:** Days 1–2 teaching completed; 190 confirmed minutes minimum; Day 1 6/16 guided predictions, coached architecture 7/10; Day 2 8/14 guided answers, coached architecture 6/10. DI tokens, exception propagation, HTTP timeout vs DB commit, Pool vs PoolClient remain open gaps. DB-01 BLOCKED, AC04 deferred, no independent exit attempted, all experiments NOT_RUN, acceptance 0/6. Prior correction history and canonical levels unchanged.
+- **Next action:** C starts Day 3 S02-T04; D independently reviews unseen scenarios when eligible; A closes and G validates eligible evidence.
 
 ## 6. Safety and update rules
 
