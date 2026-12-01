@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.25`  
-**Status:** `SPRINT_PLANNED` — S02 approved; Day 1 not yet started
-**Last verified checkpoint:** S02 Safe Resource Reservation approved; guided theory, supplied code reading and small observable experiments; 600 planned minutes; no learning or experimental results yet
-**Last event applied:** `EVT-S02-PLAN-0001` (sequence 19; approved plan only)
-**Log checkpoint:** line 19; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S02` — PLANNED; 5 study days × 120 minutes, actual minutes UNKNOWN; S01 remains CLOSED PARTIAL
-**Next action:** C in `backend_2` starts S02 Day 1 per approved scope; preserve prior blockers and correction history. No independent implementation required.
+**Snapshot version:** `0.1.26`  
+**Status:** `SPRINT_IN_PROGRESS` — S02 Day 1 checkpoint closed
+**Last verified checkpoint:** Day 1 guided SQL and architecture review; 6/16 guided predictions, coached 7/10, 90 confirmed minutes minimum; DB-01 BLOCKED; no independent acceptance.
+**Last event applied:** `EVT-S02-DAY1-0001` (sequence 20)
+**Log checkpoint:** line 20; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S02` — IN_PROGRESS; 90 confirmed minutes minimum / 600 planned; S01 remains CLOSED PARTIAL
+**Next action:** C starts Day 2 S02-T03 NestJS and API contract; no repeat SQL; DB-01 gate insufficient, AC04 deferred.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,14 +43,15 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S01 VALIDATED |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — S01 FOLLOW-UP UPDATED |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S02 PLANNED, 600 minutes |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S02 IN_PROGRESS |
 | Archived S01 snapshot | [interview-lab/reports/S01_STATE.yaml](interview-lab/reports/S01_STATE.yaml) | VERIFIED — exact pre-S02 state; later validation and F01 in separate events |
 | Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
 | Architecture decisions | [architecture/decisions/ADR_TEMPLATE.md](architecture/decisions/ADR_TEMPLATE.md) | VERIFIED TEMPLATE — no accepted decisions |
 | Initial diagnostic evidence | [global/reports/P1_INITIAL_BASELINE_2026-11-22.md](global/reports/P1_INITIAL_BASELINE_2026-11-22.md) | VERIFIED — P1 BASELINE |
 | F01 retrospective | [interview-lab/reports/F01.md](interview-lab/reports/F01.md) | VERIFIED — COMPLETED, 60 minutes |
 | Supplementary Node.js study | [Node.js report](interview-lab/reports/NODEJS_2026-11-28_29.md) | VERIFIED — completed 2026-11-28–29; conceptual evidence only |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 19 events, latest EVT-S02-PLAN-0001 |
+| Day 1 evidence | [S02 Day 1 report](interview-lab/reports/S02_DAY1.md) | VERIFIED — guided study only |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 20 events, latest EVT-S02-DAY1-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -76,8 +77,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **S02:** Safe Resource Reservation, PLANNED, 600 minutes approved; six conceptual criteria pending (0/6), four experiments NOT_RUN. No independent implementation or canonical skill promotion. DB-01 historical two corrections and Node.js exhausted correction history preserved; max 30 minutes per old blocker; cancellation deferred. See active sprint for contract, schedule, acceptance and handoff.
-- **Next action:** C starts S02 Day 1; D independently reviews unseen scenarios when eligible; A closes and G validates eligible evidence.
+- **S02:** Day 1 teaching completed; 90 confirmed minutes minimum; 6/16 guided predictions and coached architecture 7/10. DB-01 BLOCKED, AC04 deferred, no independent exit attempted, all experiments NOT_RUN, acceptance 0/6. Prior correction history and canonical levels unchanged.
+- **Next action:** C starts Day 2 S02-T03; D independently reviews unseen scenarios when eligible; A closes and G validates eligible evidence.
 
 ## 6. Safety and update rules
 
