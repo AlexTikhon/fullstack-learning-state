@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S02 Day 1 teaching checkpoint closed.
+# Current Interview Lab sprint snapshot. S02 Day 2 teaching checkpoint closed.
 schema_version: "1.0.0"
-state_version: "0.5.1"
+state_version: "0.5.2"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S02-DAY1-0001
+last_applied_event_id: EVT-S02-DAY2-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -17,6 +17,7 @@ applied_event_ids:
   - EVT-S01-CLOSE-0001
   - EVT-S02-PLAN-0001
   - EVT-S02-DAY1-0001
+  - EVT-S02-DAY2-0001
 previous_sprint_id: S01
 previous_sprint_archive: interview-lab/reports/S01_STATE.yaml
 
@@ -28,7 +29,7 @@ active_sprint:
   start_date: "2026-11-30"
   planned_end_date: null
   closed_at: null
-  current_day: 2
+  current_day: 3
   project_ref: null
   business_context: "A known user can read an event and reserve one place; no duplicate reservation for the same user/event, no overselling, no partial write on failure."
   objective: "Independently explain one bounded NestJS/PostgreSQL reservation flow and predict/observe/explain constraints, concurrent behavior, failure assertions and architecture decisions."
@@ -137,7 +138,7 @@ active_sprint:
       expected_output: "Independent review, six conceptual criteria and evidence package for A/G."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 90
+    actual_logged_minutes: 190
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -147,6 +148,11 @@ active_sprint:
         domain: "mixed_backend_architecture_unsplit"
         minutes: 90
         task_id: "S02-T02"
+        note: "Confirmed lower bound; additional minutes unknown."
+      - date: "2026-12-01"
+        domain: "mixed_backend_architecture_unsplit"
+        minutes: 100
+        task_id: "S02-T03"
         note: "Confirmed lower bound; additional minutes unknown."
   daily_plan:
     -
@@ -178,7 +184,7 @@ active_sprint:
         - "20 min: identify transaction ownership and shared client without repeating DB-03 assessment"
         - "10 min: evidence checkpoint"
       expected_output: "Explained request/response contract and transaction boundary; no application implementation required."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 3
       planned_minutes: 120
@@ -250,9 +256,9 @@ active_sprint:
       dependency_ids:
         - "S02-T02"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 100
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S02-DAY2-0001", "interview-lab/reports/S02_DAY2.md"]
     -
       task_id: "S02-T04"
       owner_role: "C"
@@ -465,6 +471,28 @@ active_sprint:
       status: "BLOCKED"
       evidence_refs:
         - "EVT-NODEJS-20261129-0001"
+    -
+      gap_id: "GAP-S02-DI-TOKEN"
+      skill_id: "BE-02"
+      root_cause: "Confuses provider registration and runtime token resolution."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "No further same-method correction; review new code independently when eligible."
+      independent_exit_test: "Trace unfamiliar provider registration and requested DI token."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S02-DAY2-0001"]
+    -
+      gap_id: "GAP-S02-API-ERROR"
+      skill_id: "BE-04"
+      root_cause: "Predicts HTTP status from original error rather than exception escaping catch; confuses timeout with rollback."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Visual changed-method explanation supplied; stop same-method questions; assess unfamiliar case only when eligible."
+      independent_exit_test: "Trace actual exception and HTTP outcome in new code."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S02-DAY2-0001"]
   deferred_work:
     -
       task_id: "S01-AC01..S01-AC05"
@@ -515,10 +543,10 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S02-T02"
-    evidence_refs: ["EVT-S02-DAY1-0001", "interview-lab/reports/S02_DAY1.md"]
-    next_action: "Day 2 S02-T03 NestJS and API contract. DB-01 BLOCKED; AC04 deferred; experiments NOT_RUN."
-    event_id: "EVT-S02-DAY1-0001"
+    completed_task_id: "S02-T03"
+    evidence_refs: ["EVT-S02-DAY2-0001", "interview-lab/reports/S02_DAY2.md"]
+    next_action: "Day 3 S02-T04: one changed-method Node I/O vs CPU observation, max 30 minutes for prior blocker. DB-01 BLOCKED; AC04 deferred; all experiments NOT_RUN. Verify environment first, no repeat SQL or Node course."
+    event_id: "EVT-S02-DAY2-0001"
 
 
 planning_defaults:
