@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S02 approved, not yet started.
+# Current Interview Lab sprint snapshot. S02 Day 1 teaching checkpoint closed.
 schema_version: "1.0.0"
-state_version: "0.5.0"
+state_version: "0.5.1"
 owner: INTERVIEW_LAB_ARCHITECT
-status: PLANNED
-last_applied_event_id: EVT-S02-PLAN-0001
+status: IN_PROGRESS
+last_applied_event_id: EVT-S02-DAY1-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -16,6 +16,7 @@ applied_event_ids:
   - EVT-S01-DAY4-ARCH-0001
   - EVT-S01-CLOSE-0001
   - EVT-S02-PLAN-0001
+  - EVT-S02-DAY1-0001
 previous_sprint_id: S01
 previous_sprint_archive: interview-lab/reports/S01_STATE.yaml
 
@@ -23,11 +24,11 @@ active_sprint:
   sprint_id: "S02"
   title: "Safe Resource Reservation"
   mode: "INTERVIEW_EXERCISE"
-  status: "PLANNED"
-  start_date: null
+  status: "IN_PROGRESS"
+  start_date: "2026-11-30"
   planned_end_date: null
   closed_at: null
-  current_day: 1
+  current_day: 2
   project_ref: null
   business_context: "A known user can read an event and reserve one place; no duplicate reservation for the same user/event, no overselling, no partial write on failure."
   objective: "Independently explain one bounded NestJS/PostgreSQL reservation flow and predict/observe/explain constraints, concurrent behavior, failure assertions and architecture decisions."
@@ -136,12 +137,17 @@ active_sprint:
       expected_output: "Independent review, six conceptual criteria and evidence package for A/G."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: null
+    actual_logged_minutes: 90
     actual_by_domain_minutes:
       frontend: null
       backend: null
       architecture_platform_qa: null
-    time_entries: []
+    time_entries:
+      - date: "2026-11-30"
+        domain: "mixed_backend_architecture_unsplit"
+        minutes: 90
+        task_id: "S02-T02"
+        note: "Confirmed lower bound; additional minutes unknown."
   daily_plan:
     -
       day: 1
@@ -157,7 +163,7 @@ active_sprint:
         - "15 min: consolidate row-local versus cross-row invariants and prerequisite gate"
         - "15 min: summarize evidence and learner-confirmed time"
       expected_output: "Model and observed DDL/DML behavior; record whether prerequisite understanding is sufficient for concurrency study."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 2
       planned_minutes: 120
@@ -234,9 +240,9 @@ active_sprint:
       dependency_ids:
         - "S02-T01"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 90
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S02-DAY1-0001", "interview-lab/reports/S02_DAY1.md"]
     -
       task_id: "S02-T03"
       owner_role: "C"
@@ -317,7 +323,7 @@ active_sprint:
         - "DB-04"
         - "DB-01"
       test_method: "D uses new race schedule, conditional on DB-01 prerequisite; 8/10 and no critical invariant error. If prerequisite fails, defer dependent check, not passed."
-      status: "PENDING"
+      status: "DEFERRED"
       score_out_of_10: null
       evidence_refs: []
     -
@@ -401,7 +407,7 @@ active_sprint:
       attempts: 2
       blocking: true
       owner_role: "C"
-      next_action: "No third same-method correction. One changed-method prerequisite observation (cardinality plus actual INSERT outcomes), capped at 30 minutes for old blocker; D new independent exit only when eligible. If unsuccessful retain BLOCKED and defer dependent DB-04 acceptance; escalate foundational ticket to G."
+      next_action: "Changed-method guided fallback completed; gate insufficient, D exit NOT_RUN. Preserve two historical corrections; no repeat course. Escalate to G at closure."
       independent_exit_test: "One unseen schema with no hints: constraints, FK direction, nullable vs mandatory, and cross-row invariant."
       status: "BLOCKED"
       evidence_refs:
@@ -490,7 +496,7 @@ active_sprint:
       reason: "Begin approved Day 1."
       requested_action: "Recover GitHub state; lead Day 1 and subsequent guided code-reading/experiments per schedule; preserve old blockers; checkpoint meaningful observations and confirmed minutes."
       exit_criteria: "Record schema reasoning, actual experiment status, DB-01 gate, assistance and next action; no independent mastery claim."
-      status: "PENDING"
+      status: "COMPLETED"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
@@ -509,13 +515,10 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S02-T01"
-    evidence_refs:
-      - "EVT-S02-PLAN-0001"
-      - "EVT-F01-CLOSE-0001"
-      - "EVT-NODEJS-20261129-0001"
-    next_action: "C in backend_2 begins S02 Day 1; confirm environment and use changed-method DB-01 observation, no repeat course. D independent exit only when eligible."
-    event_id: "EVT-S02-PLAN-0001"
+    completed_task_id: "S02-T02"
+    evidence_refs: ["EVT-S02-DAY1-0001", "interview-lab/reports/S02_DAY1.md"]
+    next_action: "Day 2 S02-T03 NestJS and API contract. DB-01 BLOCKED; AC04 deferred; experiments NOT_RUN."
+    event_id: "EVT-S02-DAY1-0001"
 
 
 planning_defaults:
