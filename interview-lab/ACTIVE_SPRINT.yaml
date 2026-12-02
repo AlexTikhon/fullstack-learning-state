@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S02 Day 2 teaching checkpoint closed.
+# Current Interview Lab sprint snapshot. S02 Day 3 teaching checkpoint closed.
 schema_version: "1.0.0"
-state_version: "0.5.2"
+state_version: "0.5.3"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S02-DAY2-0001
+last_applied_event_id: EVT-S02-DAY3-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -18,6 +18,7 @@ applied_event_ids:
   - EVT-S02-PLAN-0001
   - EVT-S02-DAY1-0001
   - EVT-S02-DAY2-0001
+  - EVT-S02-DAY3-0001
 previous_sprint_id: S01
 previous_sprint_archive: interview-lab/reports/S01_STATE.yaml
 
@@ -29,12 +30,12 @@ active_sprint:
   start_date: "2026-11-30"
   planned_end_date: null
   closed_at: null
-  current_day: 3
+  current_day: 4
   project_ref: null
   business_context: "A known user can read an event and reserve one place; no duplicate reservation for the same user/event, no overselling, no partial write on failure."
   objective: "Independently explain one bounded NestJS/PostgreSQL reservation flow and predict/observe/explain constraints, concurrent behavior, failure assertions and architecture decisions."
   constraints:
-    - "Learner approved 120 minutes per study day, five study days; 600 planned minutes."
+    - "Original learner-approved budget: 120 minutes per day, five days, 600 minutes; Day 4 revised to 150 minutes on learner request dated 2026-12-02; revised total 630 minutes."
     - "Theory, supplied code reading and small observable local/disposable experiments. No required independent implementation."
     - "Use supplied minimal SQL/Node.js/NestJS examples, not a new application or modifications to existing apps."
     - "One primary vertical slice; one bounded exploratory runtime diagnostic only."
@@ -137,8 +138,8 @@ active_sprint:
       task_id: "S02-T06"
       expected_output: "Independent review, six conceptual criteria and evidence package for A/G."
   time_budget:
-    planned_minutes: 600
-    actual_logged_minutes: 190
+    planned_minutes: 630
+    actual_logged_minutes: 280
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -154,6 +155,11 @@ active_sprint:
         minutes: 100
         task_id: "S02-T03"
         note: "Confirmed lower bound; additional minutes unknown."
+      - date: "2026-12-02"
+        domain: "mixed_backend_architecture_unsplit"
+        minutes: 90
+        task_id: "S02-T04"
+        note: "Final actual time confirmed by learner."
   daily_plan:
     -
       day: 1
@@ -199,19 +205,19 @@ active_sprint:
         - "15 min: compare prediction and observed results or explicit unavailable evidence"
         - "10 min: evidence checkpoint"
       expected_output: "Observed runtime behavior and, if prerequisites/environment permit, one controlled concurrent reservation; no claim of production concurrency proof."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 4
-      planned_minutes: 120
+      planned_minutes: 150
       role: "C"
       task_ids:
         - "S02-T05"
       focus: "Database testing and architecture defense"
       agenda:
-        - "20 min: define expected committed rows before and after successful reservation"
-        - "45 min: supplied real PostgreSQL tests for duplicate, capacity, forced failure/rollback, and concurrent last place when eligible"
-        - "25 min: inspect assertions and query results; distinguish mocks, executed tests and predicted tests"
-        - "20 min: one Context/Decision/Risk/Alternative/Test defense with Architect guidance"
+        - "25 min: define expected committed rows before and after successful reservation"
+        - "55 min: supplied PostgreSQL integration tests for duplicate, capacity, forced failure/rollback, and concurrent last place only when eligible; if unavailable use code reading"
+        - "35 min: exact assertions, failure cases and query results; distinguish mocks, executed tests and predicted tests"
+        - "25 min: one Context/Decision/Risk/Alternative/Test defense with Architect guidance"
         - "10 min: evidence checkpoint"
       expected_output: "Concrete expected assertions and recorded actual results when executed; a concise decision explanation."
       status: "PENDING"
@@ -266,16 +272,16 @@ active_sprint:
       dependency_ids:
         - "S02-T03"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 90
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S02-DAY3-0001", "interview-lab/reports/S02_DAY3.md"]
     -
       task_id: "S02-T05"
       owner_role: "C"
       description: "Database testing and architecture defense"
       dependency_ids:
         - "S02-T04"
-      planned_minutes: 120
+      planned_minutes: 150
       actual_minutes: null
       status: "PENDING"
       evidence_refs: []
@@ -453,11 +459,12 @@ active_sprint:
       prior_correction_limit_exhausted: true
       blocking: false
       owner_role: "C"
-      next_action: "One changed-method observed runtime experiment capped at 30 minutes; do not repeat old explanation or reset history. If unsuccessful retain BLOCKED and defer."
+      next_action: "Day 3 guided predictions 3/3; runtime environment not confirmed, experiment NOT_RUN. Retain BLOCKED; defer to D new supplied timing trace, no repeat lecture."
       independent_exit_test: "Interpret new HTTP timing trace."
       status: "BLOCKED"
       evidence_refs:
         - "EVT-NODEJS-20261129-0001"
+        - "EVT-S02-DAY3-0001"
     -
       gap_id: "GAP-NODEJS-CANCEL"
       skill_id: "BE-01"
@@ -493,6 +500,17 @@ active_sprint:
       independent_exit_test: "Trace actual exception and HTTP outcome in new code."
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S02-DAY2-0001"]
+    -
+      gap_id: "GAP-S02-TX-VISIBILITY"
+      skill_id: "DB-03"
+      root_cause: "Hypothesis: confuses statement execution with committed visibility, rollback and transaction isolation; inconsistent contextual answers."
+      attempts: 2
+      blocking: true
+      owner_role: "C"
+      next_action: "Retain scoped blocker; no repeated lesson or standalone reassessment of previously validated DB-03 L2. Use test assertions in Day 4 as approved; escalate to D/G at closure."
+      independent_exit_test: "New committed-state failure scenario without hints, coordinated with D/G; no repetitive quiz."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S02-DAY3-0001"]
   deferred_work:
     -
       task_id: "S01-AC01..S01-AC05"
@@ -543,10 +561,10 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S02-T03"
-    evidence_refs: ["EVT-S02-DAY2-0001", "interview-lab/reports/S02_DAY2.md"]
-    next_action: "Day 3 S02-T04: one changed-method Node I/O vs CPU observation, max 30 minutes for prior blocker. DB-01 BLOCKED; AC04 deferred; all experiments NOT_RUN. Verify environment first, no repeat SQL or Node course."
-    event_id: "EVT-S02-DAY2-0001"
+    completed_task_id: "S02-T04"
+    evidence_refs: ["EVT-S02-DAY3-0001", "interview-lab/reports/S02_DAY3.md"]
+    next_action: "Day 4 S02-T05 on 2026-12-03, 150 learner-approved minutes: integration test assertions and architecture defense within existing scope. DB-01 BLOCKED; AC04 deferred; all experiments NOT_RUN. No repeat runtime or transaction course."
+    event_id: "EVT-S02-DAY3-0001"
 
 
 planning_defaults:
