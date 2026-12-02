@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.27`  
-**Status:** `SPRINT_IN_PROGRESS` — S02 Day 2 checkpoint closed
-**Last verified checkpoint:** Day 2 guided NestJS/API review; 8/14 guided predictions, coached architecture 6/10; 190 confirmed minutes minimum across Days 1–2; no independent acceptance.
-**Last event applied:** `EVT-S02-DAY2-0001` (sequence 21)
-**Log checkpoint:** line 21; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S02` — IN_PROGRESS; 190 confirmed minutes minimum / 600 planned; S01 remains CLOSED PARTIAL
-**Next action:** C starts Day 3 S02-T04; verify runtime environment; one changed-method I/O vs CPU observation capped at 30 minutes. DB-01 BLOCKED; AC04 deferred; no repeat course.
+**Snapshot version:** `0.1.28`  
+**Status:** `SPRINT_IN_PROGRESS` — S02 Day 3 checkpoint closed
+**Last verified checkpoint:** Day 3 guided runtime and concurrent reservation code reading; 11/14 guided answers; 90 actual minutes, 280 confirmed minutes minimum across Days 1–3; no independent acceptance.
+**Last event applied:** `EVT-S02-DAY3-0001` (sequence 22)
+**Log checkpoint:** line 22; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S02` — IN_PROGRESS; 280 confirmed minutes minimum / 630 revised planned (original 600); S01 remains CLOSED PARTIAL
+**Next action:** C starts Day 4 S02-T05 on 2026-12-03, 150 learner-approved minutes: integration assertions and architecture defense within existing scope; DB-01 BLOCKED, AC04 deferred; no repeat course.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -52,7 +52,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Supplementary Node.js study | [Node.js report](interview-lab/reports/NODEJS_2026-11-28_29.md) | VERIFIED — completed 2026-11-28–29; conceptual evidence only |
 | Day 1 evidence | [S02 Day 1 report](interview-lab/reports/S02_DAY1.md) | VERIFIED — guided study only |
 | Day 2 evidence | [S02 Day 2 report](interview-lab/reports/S02_DAY2.md) | VERIFIED — guided study only |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 21 events, latest EVT-S02-DAY2-0001 |
+| Day 3 evidence | [S02 Day 3 report](interview-lab/reports/S02_DAY3.md) | VERIFIED — guided study only |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 22 events, latest EVT-S02-DAY3-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -78,8 +79,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **S02:** Days 1–2 teaching completed; 190 confirmed minutes minimum; Day 1 6/16 guided predictions, coached architecture 7/10; Day 2 8/14 guided answers, coached architecture 6/10. DI tokens, exception propagation, HTTP timeout vs DB commit, Pool vs PoolClient remain open gaps. DB-01 BLOCKED, AC04 deferred, no independent exit attempted, all experiments NOT_RUN, acceptance 0/6. Prior correction history and canonical levels unchanged.
-- **Next action:** C starts Day 3 S02-T04; D independently reviews unseen scenarios when eligible; A closes and G validates eligible evidence.
+- **S02:** Days 1–3 teaching completed; 280 confirmed minutes minimum; guided answers Day 1 6/16, Day 2 8/14, Day 3 11/14. Coached architecture scores Day 1 7/10, Day 2 6/10; none on Day 3. Transaction visibility, rollback and isolation gap BLOCKED; prior narrow DB-03 L2 retained. DB-01 and Node I/O/CPU blockers retained, AC04 deferred, all experiments NOT_RUN, acceptance 0/6, no independent exit or new canonical levels. Day 4 revised to 150 minutes, total planned 630; original 600 retained in history.
+- **Next action:** C starts Day 4 S02-T05 on 2026-12-03; D independently reviews unseen scenarios when eligible; A closes and G validates eligible evidence.
 
 ## 6. Safety and update rules
 
