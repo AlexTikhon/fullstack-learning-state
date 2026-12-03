@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S02 Day 3 teaching checkpoint closed.
+# Current Interview Lab sprint snapshot. S02 Day 4 teaching checkpoint closed; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.5.3"
+state_version: "0.5.4"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S02-DAY3-0001
+last_applied_event_id: EVT-S02-DAY4-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -19,6 +19,7 @@ applied_event_ids:
   - EVT-S02-DAY1-0001
   - EVT-S02-DAY2-0001
   - EVT-S02-DAY3-0001
+  - EVT-S02-DAY4-0001
 previous_sprint_id: S01
 previous_sprint_archive: interview-lab/reports/S01_STATE.yaml
 
@@ -30,7 +31,7 @@ active_sprint:
   start_date: "2026-11-30"
   planned_end_date: null
   closed_at: null
-  current_day: 4
+  current_day: 5
   project_ref: null
   business_context: "A known user can read an event and reserve one place; no duplicate reservation for the same user/event, no overselling, no partial write on failure."
   objective: "Independently explain one bounded NestJS/PostgreSQL reservation flow and predict/observe/explain constraints, concurrent behavior, failure assertions and architecture decisions."
@@ -139,7 +140,7 @@ active_sprint:
       expected_output: "Independent review, six conceptual criteria and evidence package for A/G."
   time_budget:
     planned_minutes: 630
-    actual_logged_minutes: 280
+    actual_logged_minutes: 370
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -160,6 +161,11 @@ active_sprint:
         minutes: 90
         task_id: "S02-T04"
         note: "Final actual time confirmed by learner."
+      - date: "2026-12-03"
+        domain: "mixed_backend_architecture_unsplit"
+        minutes: 90
+        task_id: "S02-T05"
+        note: "Final actual time confirmed by learner; architecture defense declined."
   daily_plan:
     -
       day: 1
@@ -220,7 +226,7 @@ active_sprint:
         - "25 min: one Context/Decision/Risk/Alternative/Test defense with Architect guidance"
         - "10 min: evidence checkpoint"
       expected_output: "Concrete expected assertions and recorded actual results when executed; a concise decision explanation."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 5
       planned_minutes: 120
@@ -282,9 +288,9 @@ active_sprint:
       dependency_ids:
         - "S02-T04"
       planned_minutes: 150
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 90
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S02-DAY4-0001", "interview-lab/reports/S02_DAY4.md"]
     -
       task_id: "S02-T06"
       owner_role: "D"
@@ -428,16 +434,17 @@ active_sprint:
     -
       gap_id: "GAP-S01-BE07"
       skill_id: "BE-07"
-      root_cause: null
-      attempts: 0
+      root_cause: "Hypothesis: recognizes supplied assertions but cannot independently derive exact committed-state expectations; misreads available capacity."
+      attempts: 2
       blocking: true
       owner_role: "C"
-      next_action: "Use predicted and observed committed-state assertions; F01 checkpoint declined, not failed anew."
+      next_action: "Day 4 open assertions 0/2; worked success/failure and state comparison supplied. Stop same-method correction; D AC05 new independent case if learner agrees."
       independent_exit_test: "Exact success and forced-failure assertions in new scenario."
-      status: "DIAGNOSED"
+      status: "BLOCKED"
       evidence_refs:
         - "EVT-S01-CLOSE-0001"
         - "EVT-F01-CLOSE-0001"
+        - "EVT-S02-DAY4-0001"
     -
       gap_id: "GAP-S01-ARCH"
       skill_id: "ARCH-01"
@@ -445,7 +452,7 @@ active_sprint:
       attempts: 0
       blocking: false
       owner_role: "A"
-      next_action: "One concrete architecture defense, not general theory repetition."
+      next_action: "Day 4 coached defense declined; NOT_ASSESSED, not a failed score. D AC06 remains pending if learner agrees."
       independent_exit_test: "Context, decision, risk, alternative, test in new case."
       status: "DIAGNOSED"
       evidence_refs:
@@ -496,10 +503,10 @@ active_sprint:
       attempts: 2
       blocking: false
       owner_role: "C"
-      next_action: "Visual changed-method explanation supplied; stop same-method questions; assess unfamiliar case only when eligible."
+      next_action: "Day 4 Q13 exception propagation error recurred; preserve correction limit, no repeat lesson. Assess unfamiliar case only when eligible."
       independent_exit_test: "Trace actual exception and HTTP outcome in new code."
       status: "DIAGNOSED"
-      evidence_refs: ["EVT-S02-DAY2-0001"]
+      evidence_refs: ["EVT-S02-DAY2-0001", "EVT-S02-DAY4-0001"]
     -
       gap_id: "GAP-S02-TX-VISIBILITY"
       skill_id: "DB-03"
@@ -511,6 +518,17 @@ active_sprint:
       independent_exit_test: "New committed-state failure scenario without hints, coordinated with D/G; no repetitive quiz."
       status: "BLOCKED"
       evidence_refs: ["EVT-S02-DAY3-0001"]
+    -
+      gap_id: "GAP-S02-TEST-ISOLATION"
+      skill_id: "BE-07"
+      root_cause: "Confuses mock call-history clearing with implementation reset; mispredicts database fixture state across tests."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "No further same-method quiz; D may assess test isolation in a new case within approved criteria."
+      independent_exit_test: "Explain test state and cleanup in unfamiliar code."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S02-DAY4-0001"]
   deferred_work:
     -
       task_id: "S01-AC01..S01-AC05"
@@ -561,10 +579,10 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S02-T04"
-    evidence_refs: ["EVT-S02-DAY3-0001", "interview-lab/reports/S02_DAY3.md"]
-    next_action: "Day 4 S02-T05 on 2026-12-03, 150 learner-approved minutes: integration test assertions and architecture defense within existing scope. DB-01 BLOCKED; AC04 deferred; all experiments NOT_RUN. No repeat runtime or transaction course."
-    event_id: "EVT-S02-DAY3-0001"
+    completed_task_id: "S02-T05"
+    evidence_refs: ["EVT-S02-DAY4-0001", "interview-lab/reports/S02_DAY4.md"]
+    next_action: "Day 5 S02-T06, role D, 120 planned minutes; independent novel conceptual scenarios, one at a time without hints before initial answer. AC01 single prerequisite exit; AC04 gated; AC05 committed-state assertions; AC06 pending learner willingness. No experiments executed. A coordinates closure; G validates eligible evidence."
+    event_id: "EVT-S02-DAY4-0001"
 
 
 planning_defaults:
