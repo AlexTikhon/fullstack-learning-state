@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S02 Day 5 guided revision completed; independent review pending.
+# Current Interview Lab sprint snapshot. S02 closed NOT_DELIVERED; G validation and strategy review pending.
 schema_version: "1.0.0"
-state_version: "0.5.5"
+state_version: "0.5.6"
 owner: INTERVIEW_LAB_ARCHITECT
-status: IN_PROGRESS
-last_applied_event_id: EVT-S02-DAY5-REVISION-0001
+status: CLOSED
+last_applied_event_id: EVT-S02-CLOSE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -21,6 +21,7 @@ applied_event_ids:
   - EVT-S02-DAY3-0001
   - EVT-S02-DAY4-0001
   - EVT-S02-DAY5-REVISION-0001
+  - EVT-S02-CLOSE-0001
 previous_sprint_id: S01
 previous_sprint_archive: interview-lab/reports/S01_STATE.yaml
 
@@ -28,10 +29,10 @@ active_sprint:
   sprint_id: "S02"
   title: "Safe Resource Reservation"
   mode: "INTERVIEW_EXERCISE"
-  status: "IN_PROGRESS"
+  status: "CLOSED"
   start_date: "2026-11-30"
   planned_end_date: null
-  closed_at: null
+  closed_at: "2026-12-04"
   current_day: 5
   project_ref: null
   business_context: "A known user can read an event and reserve one place; no duplicate reservation for the same user/event, no overselling, no partial write on failure."
@@ -141,7 +142,8 @@ active_sprint:
       expected_output: "Independent review, six conceptual criteria and evidence package for A/G."
   time_budget:
     planned_minutes: 630
-    actual_logged_minutes: 430
+    actual_logged_minutes: 475 # Confirmed cumulative minimum; exact total unknown.
+    actual_time_final: false
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -172,6 +174,13 @@ active_sprint:
         minutes: 60
         task_id: "S02-DAY5-REVISION"
         note: "Learner-confirmed supplementary revision; intended to compensate self-reported 60-minute study-time debt. Counted once; independent assessment separate."
+      - date: "2026-12-04"
+        domain: "mixed_backend_architecture_unsplit"
+        minutes: 45
+        task_id: "S02-T06"
+        evidence_event_id: "EVT-S02-CLOSE-0001"
+        note: "Learner-confirmed independent assessment; separate from 60-minute guided revision; domain split unknown."
+
   daily_plan:
     -
       day: 1
@@ -245,7 +254,7 @@ active_sprint:
         - "20 min: review evidence and any unexecuted or deferred experiments"
         - "25 min: A closure, learner-confirmed time and evidence handoff to G"
       expected_output: "Independent scoped L2 assessment per criterion, assistance and risk recorded; no automatic canonical skill promotion."
-      status: "PENDING"
+      status: "COMPLETED" # Review completed; acceptance not passed.
   tasks:
     -
       task_id: "S02-T01"
@@ -304,9 +313,9 @@ active_sprint:
       dependency_ids:
         - "S02-T05"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 45
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md"]
   acceptance_criteria:
     -
       criterion_id: "S02-AC01"
@@ -315,9 +324,9 @@ active_sprint:
       skill_ids:
         - "DB-01"
       test_method: "D presents new schema without hints; 8/10 and no wrong critical invariant. One independent DB-01 exit only, not repeated if already independently checked."
-      status: "PENDING"
-      score_out_of_10: null
-      evidence_refs: []
+      status: "FAILED"
+      score_out_of_10: 5
+      evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md", "OBS-S02-D-001"]
     -
       criterion_id: "S02-AC02"
       description: "Trace unfamiliar NestJS request lifecycle, DI token/provider and validation/error mapping."
@@ -326,9 +335,9 @@ active_sprint:
         - "BE-02"
         - "BE-04"
       test_method: "D uses unseen code and asks for expected outcomes for invalid, missing and conflicting requests."
-      status: "PENDING"
-      score_out_of_10: null
-      evidence_refs: []
+      status: "FAILED"
+      score_out_of_10: 5
+      evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md", "OBS-S02-D-002"]
     -
       criterion_id: "S02-AC03"
       description: "Distinguish I/O wait from synchronous JavaScript CPU blocking using observed or supplied runtime evidence."
@@ -336,9 +345,9 @@ active_sprint:
       skill_ids:
         - "BE-01"
       test_method: "D uses a new timing/HTTP trace; identify cause and expected availability. Missing runtime execution is separately recorded."
-      status: "PENDING"
-      score_out_of_10: null
-      evidence_refs: []
+      status: "FAILED"
+      score_out_of_10: 7
+      evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md", "OBS-S02-D-003"]
     -
       criterion_id: "S02-AC04"
       description: "Explain why a guarded reservation transition prevents duplicate booking and exceeding capacity; identify safe transaction and concurrent outcome."
@@ -349,7 +358,7 @@ active_sprint:
       test_method: "D uses new race schedule, conditional on DB-01 prerequisite; 8/10 and no critical invariant error. If prerequisite fails, defer dependent check, not passed."
       status: "DEFERRED"
       score_out_of_10: null
-      evidence_refs: []
+      evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md"]
     -
       criterion_id: "S02-AC05"
       description: "Specify exact success, duplicate/capacity conflict and forced rollback assertions on committed database state."
@@ -357,9 +366,9 @@ active_sprint:
       skill_ids:
         - "BE-07"
       test_method: "D supplies new integration scenario; must distinguish mocks from real DB and identify unchanged rows after failure. Executed results are separate evidence."
-      status: "PENDING"
-      score_out_of_10: null
-      evidence_refs: []
+      status: "FAILED"
+      score_out_of_10: 4
+      evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md", "OBS-S02-D-004"]
     -
       criterion_id: "S02-AC06"
       description: "Defend a concrete architecture choice: context, decision, risk, meaningful alternative and verification."
@@ -367,9 +376,9 @@ active_sprint:
       skill_ids:
         - "ARCH-01"
       test_method: "D uses unfamiliar bounded case; 8/10 without essential hints."
-      status: "PENDING"
-      score_out_of_10: null
-      evidence_refs: []
+      status: "FAILED"
+      score_out_of_10: 7
+      evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md", "OBS-S02-D-005"]
   experiment_evidence:
     -
       experiment_id: "S02-EXP01"
@@ -431,12 +440,14 @@ active_sprint:
       attempts: 2
       blocking: true
       owner_role: "C"
-      next_action: "Changed-method guided fallback completed; gate insufficient, D exit NOT_RUN. Preserve two historical corrections; no repeat course. Escalate to G at closure."
+      next_action: "Independent exit consumed and failed at AC01 (5/10); retain two corrections, no more S02 assessment; escalate foundational prerequisite to G."
       independent_exit_test: "One unseen schema with no hints: constraints, FK direction, nullable vs mandatory, and cross-row invariant."
       status: "BLOCKED"
       evidence_refs:
         - "EVT-S01-CLOSE-0001"
         - "EVT-F01-CLOSE-0001"
+        - "EVT-S02-CLOSE-0001"
+        - "OBS-S02-D-001"
     -
       gap_id: "GAP-S01-BE07"
       skill_id: "BE-07"
@@ -444,13 +455,15 @@ active_sprint:
       attempts: 2
       blocking: true
       owner_role: "C"
-      next_action: "Day 4 open assertions 0/2; worked success/failure and state comparison supplied. Stop same-method correction; D AC05 new independent case if learner agrees."
+      next_action: "AC05 failed (4/10); retain two corrections. Escalate exact committed-state reasoning to G; no further S02 loop."
       independent_exit_test: "Exact success and forced-failure assertions in new scenario."
       status: "BLOCKED"
       evidence_refs:
         - "EVT-S01-CLOSE-0001"
         - "EVT-F01-CLOSE-0001"
         - "EVT-S02-DAY4-0001"
+        - "EVT-S02-CLOSE-0001"
+        - "OBS-S02-D-004"
     -
       gap_id: "GAP-S01-ARCH"
       skill_id: "ARCH-01"
@@ -458,12 +471,14 @@ active_sprint:
       attempts: 0
       blocking: false
       owner_role: "A"
-      next_action: "Day 4 coached defense declined; NOT_ASSESSED, not a failed score. D AC06 remains pending if learner agrees."
+      next_action: "AC06 independently attempted, 7/10; preserve positive shared use-case reasoning but full defense failed. G review before new scope."
       independent_exit_test: "Context, decision, risk, alternative, test in new case."
       status: "DIAGNOSED"
       evidence_refs:
         - "EVT-S01-CLOSE-0001"
         - "EVT-F01-CLOSE-0001"
+        - "EVT-S02-CLOSE-0001"
+        - "OBS-S02-D-005"
     -
       gap_id: "GAP-NODEJS-IO-CPU"
       skill_id: "BE-01"
@@ -472,12 +487,14 @@ active_sprint:
       prior_correction_limit_exhausted: true
       blocking: false
       owner_role: "C"
-      next_action: "Day 3 guided predictions 3/3; runtime environment not confirmed, experiment NOT_RUN. Retain BLOCKED; defer to D new supplied timing trace, no repeat lecture."
+      next_action: "AC03 7/10; CPU blocking/offloading positive, asynchronous I/O distinction not demonstrated. Experiment NOT_RUN. Preserve exhausted correction history; no repeat lecture."
       independent_exit_test: "Interpret new HTTP timing trace."
       status: "BLOCKED"
       evidence_refs:
         - "EVT-NODEJS-20261129-0001"
         - "EVT-S02-DAY3-0001"
+        - "EVT-S02-CLOSE-0001"
+        - "OBS-S02-D-003"
     -
       gap_id: "GAP-NODEJS-CANCEL"
       skill_id: "BE-01"
@@ -498,10 +515,10 @@ active_sprint:
       attempts: 2
       blocking: false
       owner_role: "C"
-      next_action: "No further same-method correction; review new code independently when eligible."
+      next_action: "AC02 failed (5/10 combined); token resolution missing. Two corrections preserved, no further same-method correction."
       independent_exit_test: "Trace unfamiliar provider registration and requested DI token."
-      status: "DIAGNOSED"
-      evidence_refs: ["EVT-S02-DAY2-0001"]
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S02-DAY2-0001", "EVT-S02-CLOSE-0001", "OBS-S02-D-002"]
     -
       gap_id: "GAP-S02-API-ERROR"
       skill_id: "BE-04"
@@ -509,10 +526,10 @@ active_sprint:
       attempts: 2
       blocking: false
       owner_role: "C"
-      next_action: "Day 4 Q13 and Day 5 revision Q4 exception propagation errors recurred; preserve correction limit, no repeat lesson. Assess unfamiliar case only when eligible."
+      next_action: "AC02 failed (5/10 combined); exception propagation recurred. Two corrections preserved; no further same-method correction."
       independent_exit_test: "Trace actual exception and HTTP outcome in new code."
-      status: "DIAGNOSED"
-      evidence_refs: ["EVT-S02-DAY2-0001", "EVT-S02-DAY4-0001", "EVT-S02-DAY5-REVISION-0001"]
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S02-DAY2-0001", "EVT-S02-DAY4-0001", "EVT-S02-DAY5-REVISION-0001", "EVT-S02-CLOSE-0001", "OBS-S02-D-002"]
     -
       gap_id: "GAP-S02-TX-VISIBILITY"
       skill_id: "DB-03"
@@ -520,10 +537,10 @@ active_sprint:
       attempts: 2
       blocking: true
       owner_role: "C"
-      next_action: "Retain scoped blocker; no repeated lesson or standalone reassessment of previously validated DB-03 L2. Use test assertions in Day 4 as approved; escalate to D/G at closure."
+      next_action: "AC05 committed-state reasoning and AC06 pool/client terminology concerns remain; retain prior DB-03 narrow L2 and two corrections. G review."
       independent_exit_test: "New committed-state failure scenario without hints, coordinated with D/G; no repetitive quiz."
       status: "BLOCKED"
-      evidence_refs: ["EVT-S02-DAY3-0001"]
+      evidence_refs: ["EVT-S02-DAY3-0001", "EVT-S02-CLOSE-0001", "OBS-S02-D-004"]
     -
       gap_id: "GAP-S02-TEST-ISOLATION"
       skill_id: "BE-07"
@@ -578,28 +595,38 @@ active_sprint:
       requested_action: "Recover GitHub state; lead Day 1 and subsequent guided code-reading/experiments per schedule; preserve old blockers; checkpoint meaningful observations and confirmed minutes."
       exit_criteria: "Record schema reasoning, actual experiment status, DB-01 gate, assistance and next action; no independent mastery claim."
       status: "COMPLETED"
+    - handoff_id: "S02-H02"
+      source_role: "A"
+      destination_role_or_project: "G"
+      subject_id: "S02"
+      reason: "Validate reviewer-reported evidence and reassess learning method after two sprints."
+      requested_action: "Review closure, preserve existing competencies and correction counts; recommend one bounded changed-method prerequisite or alternative strategic objective. No S03 until separate approval."
+      exit_criteria: "G evidence validation and one scoped recommendation with explicit independent exit and time budget."
+      status: "PENDING"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
     delivery_percent: 0
-    critical_criteria_failed: 0
-    independent_checks_completed: 0
+    critical_criteria_failed: 2
+    critical_criteria_deferred: 1
+    independent_checks_completed: 5
+    assessed_mean_score_out_of_10: 5.6
     verified_skill_changes: []
   exit_condition: "D checks six new conceptual scenarios (8/10 and no critical error each); COMPLETE only if all six pass. Otherwise PARTIAL or NOT_DELIVERED as appropriate; any blocked/deferred criteria remain unpassed in denominator. No mandatory independent code writing. Experiment execution measured separately; no production correctness/implementation claim from coached or unexecuted examples. A closes and routes eligible evidence to G."
   review:
-    delivery_outcome: null
-    independent_mock_result: null
-    unresolved_critical_risks: []
-    next_sprint_recommendation: null
-    report_ref: null
+    delivery_outcome: "NOT_DELIVERED"
+    independent_mock_result: "Reviewer D report supplied by learner; 0/6 accepted; 5 assessed, mean 5.6/10; AC04 gated/deferred; no raw Q&A reinspection by A."
+    unresolved_critical_risks: ["DB-01 FK ownership/nullability/unique and capacity invariants", "BE-07 committed-state assertions", "DB-04 prerequisite gate", "All four experiments NOT_RUN"]
+    next_sprint_recommendation: "No S03 authorized. G reviews method and strategic priorities; propose one changed-method observable prerequisite intervention only after separate approval."
+    report_ref: "interview-lab/reports/S02.md"
     sync_to_global:
-      status: "NOT_REQUIRED"
-      event_ids: []
+      status: "PENDING"
+      event_ids: ["EVT-S02-CLOSE-0001"]
   last_checkpoint:
-    completed_task_id: "S02-DAY5-REVISION"
-    evidence_refs: ["EVT-S02-DAY5-REVISION-0001", "interview-lab/reports/S02_DAY5_REVISION.md"]
-    next_action: "D S02-T06 remains pending, 120 planned minutes; independent novel conceptual scenarios with no initial hints. Preserve DB-01 gate, AC04 deferred unless prerequisite passes, and AC06 subject to learner willingness. Guided revision 8/10, 60 actual minutes credited once; cumulative confirmed minimum 430. A coordinates closure; G validates eligible evidence."
-    event_id: "EVT-S02-DAY5-REVISION-0001"
+    completed_task_id: "S02-T06"
+    evidence_refs: ["EVT-S02-CLOSE-0001", "interview-lab/reports/S02.md", "OBS-S02-D-001", "OBS-S02-D-002", "OBS-S02-D-003", "OBS-S02-D-004", "OBS-S02-D-005"]
+    next_action: "G validates eligible reviewer-reported evidence, preserves blockers and prior levels, reassesses method and strategy; A awaits recommendation and learner approval. No S03."
+    event_id: "EVT-S02-CLOSE-0001"
 
 
 planning_defaults:
