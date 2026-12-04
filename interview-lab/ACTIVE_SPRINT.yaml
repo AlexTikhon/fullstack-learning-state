@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S02 Day 4 teaching checkpoint closed; independent review pending.
+# Current Interview Lab sprint snapshot. S02 Day 5 guided revision completed; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.5.4"
+state_version: "0.5.5"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S02-DAY4-0001
+last_applied_event_id: EVT-S02-DAY5-REVISION-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -20,6 +20,7 @@ applied_event_ids:
   - EVT-S02-DAY2-0001
   - EVT-S02-DAY3-0001
   - EVT-S02-DAY4-0001
+  - EVT-S02-DAY5-REVISION-0001
 previous_sprint_id: S01
 previous_sprint_archive: interview-lab/reports/S01_STATE.yaml
 
@@ -140,7 +141,7 @@ active_sprint:
       expected_output: "Independent review, six conceptual criteria and evidence package for A/G."
   time_budget:
     planned_minutes: 630
-    actual_logged_minutes: 370
+    actual_logged_minutes: 430
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -166,6 +167,11 @@ active_sprint:
         minutes: 90
         task_id: "S02-T05"
         note: "Final actual time confirmed by learner; architecture defense declined."
+      - date: "2026-12-04"
+        domain: "mixed_backend_architecture_unsplit"
+        minutes: 60
+        task_id: "S02-DAY5-REVISION"
+        note: "Learner-confirmed supplementary revision; intended to compensate self-reported 60-minute study-time debt. Counted once; independent assessment separate."
   daily_plan:
     -
       day: 1
@@ -503,10 +509,10 @@ active_sprint:
       attempts: 2
       blocking: false
       owner_role: "C"
-      next_action: "Day 4 Q13 exception propagation error recurred; preserve correction limit, no repeat lesson. Assess unfamiliar case only when eligible."
+      next_action: "Day 4 Q13 and Day 5 revision Q4 exception propagation errors recurred; preserve correction limit, no repeat lesson. Assess unfamiliar case only when eligible."
       independent_exit_test: "Trace actual exception and HTTP outcome in new code."
       status: "DIAGNOSED"
-      evidence_refs: ["EVT-S02-DAY2-0001", "EVT-S02-DAY4-0001"]
+      evidence_refs: ["EVT-S02-DAY2-0001", "EVT-S02-DAY4-0001", "EVT-S02-DAY5-REVISION-0001"]
     -
       gap_id: "GAP-S02-TX-VISIBILITY"
       skill_id: "DB-03"
@@ -529,6 +535,17 @@ active_sprint:
       independent_exit_test: "Explain test state and cleanup in unfamiliar code."
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S02-DAY4-0001"]
+    -
+      gap_id: "GAP-S02-SQL-JOIN-COUNT"
+      skill_id: "DB-01"
+      root_cause: "Day 5 revision Q2: predicted LEFT JOIN excludes unmatched left row; nullable-column COUNT behavior not demonstrated."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "Brief worked result supplied; no further repeat quiz. Preserve existing DB-01 prerequisite gate."
+      independent_exit_test: "New SQL result interpretation when separately eligible."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S02-DAY5-REVISION-0001"]
   deferred_work:
     -
       task_id: "S01-AC01..S01-AC05"
@@ -579,10 +596,10 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S02-T05"
-    evidence_refs: ["EVT-S02-DAY4-0001", "interview-lab/reports/S02_DAY4.md"]
-    next_action: "Day 5 S02-T06, role D, 120 planned minutes; independent novel conceptual scenarios, one at a time without hints before initial answer. AC01 single prerequisite exit; AC04 gated; AC05 committed-state assertions; AC06 pending learner willingness. No experiments executed. A coordinates closure; G validates eligible evidence."
-    event_id: "EVT-S02-DAY4-0001"
+    completed_task_id: "S02-DAY5-REVISION"
+    evidence_refs: ["EVT-S02-DAY5-REVISION-0001", "interview-lab/reports/S02_DAY5_REVISION.md"]
+    next_action: "D S02-T06 remains pending, 120 planned minutes; independent novel conceptual scenarios with no initial hints. Preserve DB-01 gate, AC04 deferred unless prerequisite passes, and AC06 subject to learner willingness. Guided revision 8/10, 60 actual minutes credited once; cumulative confirmed minimum 430. A coordinates closure; G validates eligible evidence."
+    event_id: "EVT-S02-DAY5-REVISION-0001"
 
 
 planning_defaults:
