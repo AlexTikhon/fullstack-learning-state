@@ -1,11 +1,11 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.29`  
-**Status:** `SPRINT_IN_PROGRESS` — S02 Day 4 checkpoint closed; independent review pending
-**Last verified checkpoint:** Day 4 guided backend testing; 11/14 multiple-choice answers, 0/2 successful open assertion tasks, architecture defense NOT_ASSESSED at learner request; 90 actual minutes, 370 confirmed minutes minimum across Days 1–4.
-**Last event applied:** `EVT-S02-DAY4-0001` (sequence 23)
-**Log checkpoint:** line 23; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S02` — IN_PROGRESS; 370 confirmed minutes minimum / 630 revised planned (original 600); S01 remains CLOSED PARTIAL
+**Snapshot version:** `0.1.30`  
+**Status:** `SPRINT_IN_PROGRESS` — S02 Day 5 guided revision completed; independent review pending
+**Last verified checkpoint:** Day 5 guided revision, six blocks, 8/10 answers, 60 actual minutes confirmed and credited once toward learner-reported study-time debt; cumulative S02 minimum 430 minutes. No independent assessment.
+**Last event applied:** `EVT-S02-DAY5-REVISION-0001` (sequence 24)
+**Log checkpoint:** line 24; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S02` — IN_PROGRESS; 430 confirmed minutes minimum / 630 revised planned (original 600); S01 remains CLOSED PARTIAL
 **Next action:** D starts Day 5 S02-T06, 120 planned minutes, independent novel conceptual scenarios without hints before initial answer. AC01 single DB-01 exit; AC04 gated; AC05 committed-state assertions; AC06 pending learner willingness. A coordinates closure; G validates eligible evidence.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
@@ -54,7 +54,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Day 2 evidence | [S02 Day 2 report](interview-lab/reports/S02_DAY2.md) | VERIFIED — guided study only |
 | Day 3 evidence | [S02 Day 3 report](interview-lab/reports/S02_DAY3.md) | VERIFIED — guided study only |
 | Day 4 evidence and reviewer handoff | [S02 Day 4 report](interview-lab/reports/S02_DAY4.md) | VERIFIED — guided study only; architecture defense omitted |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 23 events, latest EVT-S02-DAY4-0001 |
+| Day 5 guided revision | [S02 Day 5 revision](interview-lab/reports/S02_DAY5_REVISION.md) | VERIFIED — 60 minutes; 8/10 guided; independent review pending |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 24 events, latest EVT-S02-DAY5-REVISION-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -80,8 +81,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **S02:** Days 1–4 teaching checkpoints closed; 370 confirmed minutes minimum. Guided answers Day 1 6/16, Day 2 8/14, Day 3 11/14, Day 4 11/14 (multiple choice); Day 4 open assertions 0/2. Coached architecture Day 1 7/10, Day 2 6/10; Day 4 NOT_ASSESSED at learner request. BE-07 committed-state assertion gap BLOCKED; mock lifecycle and test isolation DIAGNOSED; exception propagation error recurred. DB-01, transaction visibility and runtime blockers retained; prior narrow DB-02/DB-03 L2 unchanged. AC04 deferred; all experiments NOT_RUN; acceptance 0/6; independent checks 0; no new canonical levels.
-- **Next action:** D starts Day 5 S02-T06 using Day 4 handoff; one novel scenario at a time, no initial hints, preserve prerequisite gate and record assistance; A closes and G validates eligible evidence.
+- **S02:** Days 1–4 teaching checkpoints and Day 5 guided revision closed; 430 confirmed minutes minimum. Day 5 revision 8/10, six blocks, 60 actual minutes credited once toward learner-reported debt; weekly guided multiple-choice total 44/68, not mastery. JOIN/COUNT gap diagnosed and exception propagation recurred; existing blockers retained. Guided answers Day 1 6/16, Day 2 8/14, Day 3 11/14, Day 4 11/14 (multiple choice); Day 4 open assertions 0/2. Coached architecture Day 1 7/10, Day 2 6/10; Day 4 NOT_ASSESSED at learner request. BE-07 committed-state assertion gap BLOCKED; mock lifecycle and test isolation DIAGNOSED; exception propagation error recurred. DB-01, transaction visibility and runtime blockers retained; prior narrow DB-02/DB-03 L2 unchanged. AC04 deferred; all experiments NOT_RUN; acceptance 0/6; independent checks 0; no new canonical levels.
+- **Next action:** D starts Day 5 S02-T06 using Day 4 handoff and Day 5 revision report; one novel scenario at a time, no initial hints, preserve prerequisite gate and record assistance; A closes and G validates eligible evidence.
 
 ## 6. Safety and update rules
 
