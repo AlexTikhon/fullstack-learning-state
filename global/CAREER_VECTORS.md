@@ -1,6 +1,6 @@
 # Career Vectors — Global Learning
 
-**Version:** 0.1.2  
+**Version:** 0.1.3  
 **Owner:** Global Learning  
 **Status:** EXPLORATION — no specialization selected  
 **Current preparation target:** Senior Full-Stack Engineer (frontend 25%, backend 50%, architecture/platform/QA 25% of study time).
@@ -84,3 +84,13 @@ A diagnostic exercise tests a bounded competence, not career suitability by itse
 Learning trajectory and transition feasibility are also UNKNOWN for every vector. No ranking or market study has been completed during bootstrap.
 
 **Next action:** follow the initialized roadmap and agree availability and collect bounded independent baseline evidence. The learner confirmed the shared project instructions and five-role configuration. Repository acceptance checks passed (T1–T5). No specialization, new application or active sprint has been selected.
+
+## 7. Two-sprint strategic review — 2026-12-04
+
+Source: EVT-S02-GVALID-0001, interview-lab/reports/S02.md, global/SKILLS_REGISTRY.yaml.
+
+- CV-01 remains the long-term development target. CV-03 is the provisional near-term interview-positioning recommendation, leveraging learner-reported professional frontend experience; this is not independently verified career fit.
+- CV-02 is not recommended as the immediate transition priority: repeated database, runtime and integration-test blockers remain, and actual execution-based learning has not yet been tried.
+- CV-05 remains exploratory, not abandoned. Reliable backend workflows and evaluation skills require separate evidence; no new AI inventory or course authorized. CV-04/CV-06 remain candidates without sufficient comparable evidence.
+- No current market study, comparable career-vector tests, complete motivation assessment or weighted ranking has been conducted. Overall fit remains UNKNOWN for every vector. No formal target, specialization, or time allocation change without learner approval.
+- Immediate objective is the single bounded execution-first DB-01 prerequisite pilot proposed in ROADMAP.md, contingent on an actual disposable PostgreSQL runtime and approval. If unavailable or unsuccessful, stop the backend correction loop and reassess a frontend-oriented objective separately. No automatic S03.
