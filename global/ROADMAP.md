@@ -127,20 +127,22 @@ Use the formulas in OPERATING_RULES.md. Never combine setup progress, feature co
 
 ## 9. Current state and next action
 
-| Item | Current state |
-| --- | --- |
-| Primary goal | Senior Full-Stack interview preparation |
-| Phase | S01 CLOSED PARTIAL; G VALIDATED S01 L2 EVIDENCE |
-| Registry | 26 skills; 79% breadth of initial independent assessment; 0 target-level verifications |
-| Newly scoped L2 verified | DB-02 (CC02 8/10) and DB-03 (CC03 9/10); reviewer-reported, raw Q&A unavailable for G reinspection |
-| Unresolved | DB-01 constraints/FK direction, BE-07 real-DB success/rollback assertions, ARCH-01 decision-defense risk/alternative/test |
-| Sprint S01 conceptual acceptance | 2/5 = 40%; critical 1/4; S01 closed PARTIAL |
-| Original practical acceptance | 0/5; all five explicitly DEFERRED, not passed |
-| Actual study time | 360 learner-confirmed minutes (Days 1–3); Days 4–5 unknown |
-| Interview readiness | UNKNOWN |
-| Active sprint | NONE; S02 not approved |
-| Practice application | Not selected |
+Source: EVT-S02-CLOSE-0001, EVT-S02-GVALID-0001, interview-lab/reports/S02.md.
 
-**Source:** `EVT-S01-CLOSE-0001`, `EVT-S01-GVALID-0001`, `interview-lab/reports/S01.md`. G accepted only limited reviewer-reported L2 results for DB-02/DB-03; no independent executable SQL or PostgreSQL-backed integration tests and no full target L4/L5 evidence. G verified report consistency, not raw Day-5 questions and answers. Do not inflate mastery or transfer planned 600 minutes into actual learning time.
+S01 CLOSED PARTIAL (2/5 conceptual, 0/5 original practical); F01 completed without new independent levels; S02 CLOSED NOT_DELIVERED (0/6, five checks mean 5.6/10, AC04 deferred). Minimum confirmed study time across S01/F01/S02: 895 minutes (360 + 60 + 475); exact total unknown. Registry coverage 79%, target verified progress 0%, readiness UNKNOWN. All prior scoped L2 retained; no level promotion. All blocker IDs and correction counts preserved in closed sprint state; no S03.
 
-**One narrow follow-up recommendation to A:** Start with the **DB-01 constraint-ownership blocker** using an unfamiliar, small schema code-reading case (FK direction, NOT NULL, UNIQUE and what an FK does not guarantee), changing the method after previous correction attempts. Require one uncoached exit scenario that identifies both database constraints and the remaining business invariant. Keep BE-07 and ARCH-01 as separate visible unresolved learning tickets, not simultaneous lessons. No new full SQL/NestJS course and no automatic S02. A must separately agree scope and time budget before practice.
+## 10. Two-sprint methodology and strategy review (2026-12-04)
+
+All four planned S02 runtime experiments were NOT_RUN. Guided theory, code reading and quizzes did not establish exact state-prediction competence. The execution-first approach itself remains untested. Broad recognition versus exact state prediction is an observed pattern, not a proven cognitive cause. Do not equate failed acceptance with zero learning or compare unlike sprint criteria as evidence of regression.
+
+Retain Senior Full-Stack as long-term development goal. Recommend frontend-led transition and near-term interview positioning based on reported professional experience, not verified market fit or a formal specialization decision. Do not authorize another broad backend sprint. Preserve 25/50/25 long-term planning allocation until learner agrees a revision.
+
+### One proposed prerequisite pilot (not authorized)
+
+- Focus: DB-01 relational ownership and exact state transition; one tiny parent/child schema with mandatory FK. No concurrency, NestJS, full app or mandatory independent code writing.
+- Budget: 30–45 minutes total; maximum 5 minutes runtime preflight. Confirm actual disposable PostgreSQL with resettable fixture and observable query/error results before teaching. If unavailable, stop; no simulated substitute or quiz loop.
+- Method: record prediction of row state and constraint outcome before each actual operation; execute supplied SQL; inspect real rows/error; explain discrepancy. One worked example with valid and invalid child insertion, followed by one unseen equivalent transfer case.
+- Independent exit: learner states FK direction, expected success/rejection and exact final rows before execution, then explains observed result without hints; at least 8/10 and all critical predictions correct. Record SQL, before/after state, error, initial answer, assistance, time and result. Scoped L2 at most, not canonical mastery; no automatic removal of other gates.
+- Stop after one independent transfer attempt or time cap. If failed, retain BLOCKED and escalate to G; no more repeated DB drills. If runtime absent mark NOT_RUN, not FAILED. Previous correction history remains intact.
+- A agrees scope and availability; C facilitates actual observation; D independently assesses transfer; G validates evidence. No sprint creation. If pilot cannot run or fails, subsequent strategic review should consider a separate frontend-oriented objective rather than more backend repetition.
+
