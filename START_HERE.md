@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.31`  
-**Status:** `SPRINT_CLOSED_NOT_DELIVERED` — S02 closed; G validation and strategy review pending
-**Last verified checkpoint:** S02 closure: reviewer-reported independent assessment 0/6, five checks mean 5.6/10, AC04 deferred; 475 confirmed minutes minimum, all experiments NOT_RUN; no canonical promotion
-**Last event applied:** `EVT-S02-CLOSE-0001` (sequence 25)
-**Log checkpoint:** line 25; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.32`  
+**Status:** `SPRINT_CLOSED_NOT_DELIVERED` — S02 closed; G validation and two-sprint strategy review complete
+**Last verified checkpoint:** G validated S02 report-based observations without level promotion; all four experiments NOT_RUN; one conditional execution-first pilot proposed, not authorized
+**Last event applied:** `EVT-S02-GVALID-0001` (sequence 26)
+**Log checkpoint:** line 26; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE` — S02 CLOSED NOT_DELIVERED; 475 confirmed minutes minimum / 630 revised planned; S01 remains CLOSED PARTIAL
-**Next action:** G validates eligible S02 evidence, preserves prior competencies and blocker history, reviews methodology and strategic priorities; A awaits one bounded recommendation and learner approval. No S03 authorized.
+**Next action:** A agrees one 30–45 minute execution-first DB-01 prerequisite pilot only if real disposable PostgreSQL runtime is verified before teaching; no S03 authorized.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -40,9 +40,9 @@ These are planning decisions, **not evidence of technical mastery**.
 | Repository purpose and overview | [README.md](README.md) | VERIFIED |
 | Session recovery | `START_HERE.md` | THIS FILE |
 | Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
-| Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S01 VALIDATED; S02 validation pending |
-| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — S01 FOLLOW-UP UPDATED |
-| Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — EXPLORATION |
+| Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S02 VALIDATED; prior scoped levels retained |
+| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — TWO-SPRINT STRATEGY REVIEW |
+| Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — PROVISIONAL FRONTEND-LED TRANSITION RECOMMENDATION |
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S02 CLOSED NOT_DELIVERED |
 | Archived S01 snapshot | [interview-lab/reports/S01_STATE.yaml](interview-lab/reports/S01_STATE.yaml) | VERIFIED — exact pre-S02 state; later validation and F01 in separate events |
 | Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
@@ -55,8 +55,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Day 3 evidence | [S02 Day 3 report](interview-lab/reports/S02_DAY3.md) | VERIFIED — guided study only |
 | Day 4 evidence and reviewer handoff | [S02 Day 4 report](interview-lab/reports/S02_DAY4.md) | VERIFIED — guided study only; architecture defense omitted |
 | Day 5 guided revision | [S02 Day 5 revision](interview-lab/reports/S02_DAY5_REVISION.md) | VERIFIED — 60 minutes; 8/10 guided; independent review recorded in closure |
-| S02 closure | [interview-lab/reports/S02.md](interview-lab/reports/S02.md) | VERIFIED — NOT_DELIVERED; G validation pending |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 25 events, latest EVT-S02-CLOSE-0001 |
+| S02 closure | [interview-lab/reports/S02.md](interview-lab/reports/S02.md) | VERIFIED — NOT_DELIVERED; G report-based validation complete |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 26 events, latest EVT-S02-GVALID-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -71,19 +71,19 @@ These are planning decisions, **not evidence of technical mastery**.
 
 ## 5. Current learning state
 
-- **Skills Registry:** 26 required skills, weighted independent-probe coverage 79% (breadth, not readiness), reviewer-reported narrow L2 for DB-02/DB-03 validated by G against the S01 report. Original raw D answers not directly re-inspected. **No canonical target L4/L5 passed**, verified progress 0%, interview readiness UNKNOWN.
+- **Skills Registry:** 26 required skills, weighted independent-probe coverage 79% (breadth, not readiness), reviewer-reported narrow L2 for DB-02/DB-03 validated by G against the S01 report. Original raw D answers not directly re-inspected. G validated S02 reviewer observations without new levels; coverage remains 79%. **No canonical target L4/L5 passed**, verified progress 0%, interview readiness UNKNOWN.
 - **Sprint delivery progress:** S01 closed PARTIAL: revised conceptual CC01–CC05 2/5 passed (40%), 1/4 critical criteria passed. Original AC01–AC05 remain DEFERRED and unpassed; no PostgreSQL runtime implementation or integration tests executed. At least 360 learner-confirmed study minutes; Days 4–5 time UNKNOWN.
 - **Interview readiness percentage:** not measured.
 - **Open learning blockers:** DB-01, BE-07 committed-state assertions, DB-03 visibility, BE-01 I/O/CPU and cancellation, DI-token and API-error scoped exits BLOCKED; architecture defense DIAGNOSED. See S02 report; prior validated scoped levels remain unchanged.
 - **Current work:** F01 completed on 2026-11-27, 60 learner-confirmed minutes; all topic clusters reviewed, DB-01 coached checkpoint 6/10, BE-07 check declined, ARCH-01 not independently assessed. No new verified levels. Combined S01 + F01 confirmed time 420 minutes; S01 days 4–5 unknown. See [F01 report](interview-lab/reports/F01.md).
 - **Supplementary study:** Node.js, 2026-11-28–29, outside sprints; 40 graded conceptual tasks (246/400), final assessment 31/50. Runtime I/O/CPU distinction and promise cancellation remain open blockers; no independent implementation or canonical promotion. Actual minutes UNKNOWN. See [report](interview-lab/reports/NODEJS_2026-11-28_29.md).
-- **Career directions:** six candidate vectors defined; no specialization ranking or market study completed.
-- **Roadmap:** S01 closed PARTIAL; G roadmap remains unchanged. A approved S02 within the existing priorities; DB-01 changed-method prerequisite gate, BE-07 and architecture defense remain central. DB-02/DB-03 scoped L2 retained.
+- **Career directions:** CV-01 remains long-term target; CV-03 recommended provisionally for near-term interview positioning; CV-05 exploratory. No formal target change, ranking or market study; learner approval required.
+- **Roadmap:** G two-sprint review complete. One proposed 30–45 minute execution-first DB-01 state-prediction pilot, conditional on real PostgreSQL and learner approval. No broad backend sprint or repeated quiz loop. DB-02/DB-03 and all other prior scoped levels retained.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
-- **S02:** CLOSED NOT_DELIVERED: 0/6 conceptual criteria passed, five independent checks (5.6/10), AC04 deferred under DB-01 gate; two critical failed, one deferred. 475 confirmed minutes minimum (430 prior including revision + 45 assessment); exact total unknown. All four experiments NOT_RUN. Guided MCQ 44/68, not mastery. DB-01 independent exit consumed; no further S02 correction. Positive scoped CPU and shared-use-case observations pending G validation; no L3+ or canonical promotion. [Closure report](interview-lab/reports/S02.md).
-- **Next action:** G reviews S02 evidence, methodology and strategic priorities; no S03 or new practice task approved. A proposes changed-method bounded prerequisite only after G review and learner approval.
+- **S02:** CLOSED NOT_DELIVERED: 0/6 conceptual criteria passed, five independent checks (5.6/10), AC04 deferred under DB-01 gate; two critical failed, one deferred. 475 confirmed minutes minimum (430 prior including revision + 45 assessment); exact total unknown. All four experiments NOT_RUN. Guided MCQ 44/68, not mastery. DB-01 independent exit consumed; no further S02 correction. Positive scoped CPU and shared-use-case observations accepted as reviewer-reported partial evidence by G; no L3+ or canonical promotion. [Closure report](interview-lab/reports/S02.md).
+- **Next action:** A reviews EVT-S02-GVALID-0001 and ROADMAP.md, verifies runtime, agrees one bounded pilot with learner. Stop if runtime unavailable or one independent transfer fails; no repeated drill. All blockers and correction history preserved. No S03 or new practice task approved.
 
 ## 6. Safety and update rules
 
