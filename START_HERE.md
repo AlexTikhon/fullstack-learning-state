@@ -1,10 +1,10 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.32`  
+**Snapshot version:** `0.1.33`  
 **Status:** `SPRINT_CLOSED_NOT_DELIVERED` — S02 closed; G validation and two-sprint strategy review complete
-**Last verified checkpoint:** G validated S02 report-based observations without level promotion; all four experiments NOT_RUN; one conditional execution-first pilot proposed, not authorized
-**Last event applied:** `EVT-S02-GVALID-0001` (sequence 26)
-**Log checkpoint:** line 26; inspect only subsequent lines for pending events during recovery.  
+**Last verified checkpoint:** Learner-reported Wipro L1 frontend preparation completed through December 5 and on December 6; approximately 300 minutes total, no independent skill promotion; DB-01 pilot remains proposed
+**Last event applied:** `EVT-WIPRO-FE-20261206-0001` (sequence 27)
+**Log checkpoint:** line 27; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE` — S02 CLOSED NOT_DELIVERED; 475 confirmed minutes minimum / 630 revised planned; S01 remains CLOSED PARTIAL
 **Next action:** A agrees one 30–45 minute execution-first DB-01 prerequisite pilot only if real disposable PostgreSQL runtime is verified before teaching; no S03 authorized.
 
@@ -56,7 +56,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Day 4 evidence and reviewer handoff | [S02 Day 4 report](interview-lab/reports/S02_DAY4.md) | VERIFIED — guided study only; architecture defense omitted |
 | Day 5 guided revision | [S02 Day 5 revision](interview-lab/reports/S02_DAY5_REVISION.md) | VERIFIED — 60 minutes; 8/10 guided; independent review recorded in closure |
 | S02 closure | [interview-lab/reports/S02.md](interview-lab/reports/S02.md) | VERIFIED — NOT_DELIVERED; G report-based validation complete |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 26 events, latest EVT-S02-GVALID-0001 |
+| Wipro frontend preparation | [Wipro report](interview-lab/reports/WIPRO_FE_2026-12-05_06.md) | VERIFIED RECORD — learner-reported, approximately 300 minutes |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 27 events, latest EVT-WIPRO-FE-20261206-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -77,6 +78,7 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Open learning blockers:** DB-01, BE-07 committed-state assertions, DB-03 visibility, BE-01 I/O/CPU and cancellation, DI-token and API-error scoped exits BLOCKED; architecture defense DIAGNOSED. See S02 report; prior validated scoped levels remain unchanged.
 - **Current work:** F01 completed on 2026-11-27, 60 learner-confirmed minutes; all topic clusters reviewed, DB-01 coached checkpoint 6/10, BE-07 check declined, ARCH-01 not independently assessed. No new verified levels. Combined S01 + F01 confirmed time 420 minutes; S01 days 4–5 unknown. See [F01 report](interview-lab/reports/F01.md).
 - **Supplementary study:** Node.js, 2026-11-28–29, outside sprints; 40 graded conceptual tasks (246/400), final assessment 31/50. Runtime I/O/CPU distinction and promise cancellation remain open blockers; no independent implementation or canonical promotion. Actual minutes UNKNOWN. See [report](interview-lab/reports/NODEJS_2026-11-28_29.md).
+- **Supplementary frontend study:** Wipro L1 React JS Developer interview preparation through December 5 and on December 6; approximately 300 learner-estimated minutes total, daily split unknown. JavaScript, React hooks/state, async search and recursive TypeScript tree; mixed guided practice, no independent promotion. Prior confirmed minimum 895 minutes remains separate from this estimate; combined recorded amount approximately 1195 minutes, exact total unknown. [Report](interview-lab/reports/WIPRO_FE_2026-12-05_06.md).
 - **Career directions:** CV-01 remains long-term target; CV-03 recommended provisionally for near-term interview positioning; CV-05 exploratory. No formal target change, ranking or market study; learner approval required.
 - **Roadmap:** G two-sprint review complete. One proposed 30–45 minute execution-first DB-01 state-prediction pilot, conditional on real PostgreSQL and learner approval. No broad backend sprint or repeated quiz loop. DB-02/DB-03 and all other prior scoped levels retained.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
