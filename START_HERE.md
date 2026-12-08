@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.34`  
-**Status:** `SPRINT_PLANNED` — S03 approved; Day 1 not yet evidenced
-**Last verified checkpoint:** S03 Consistent Order Processing approved December 8; planned Dec 7–11, 600 minutes; Express architecture and AWS; no actual study time recorded
-**Last event applied:** `EVT-S03-PLAN-0001` (sequence 28)
-**Log checkpoint:** line 28; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S03` — PLANNED; 600 planned minutes, actual time UNKNOWN; S01/S02 remain closed
-**Next action:** C in backend_2 begins S03 Day 1, confirms actual start and time; preserve G conditional DB-01 pilot and other gates. No backdated learning.
+**Snapshot version:** `0.1.35`  
+**Status:** `SPRINT_IN_PROGRESS` — S03 Day 1 guided learning completed
+**Last verified checkpoint:** S03 Day 1 completed December 8; 120 learner-confirmed minutes including advanced review; guided mean 8.5/10; no independent verification
+**Last event applied:** `EVT-S03-DAY1-0001` (sequence 29)
+**Log checkpoint:** line 29; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S03` — IN_PROGRESS; Dec 8–12; 120/600 minutes confirmed; S01/S02 remain closed
+**Next action:** C in backend_2 begins S03 Day 2 (S03-T03), Dec 9; preserve local layer-ownership blocker and G conditional DB-01 pilot. No backdated learning.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,7 +43,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S02 VALIDATED; prior scoped levels retained |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — TWO-SPRINT STRATEGY REVIEW |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — PROVISIONAL FRONTEND-LED TRANSITION RECOMMENDATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S03 PLANNED |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S03 IN_PROGRESS |
 | Archived S02 snapshot | [interview-lab/reports/S02_STATE.yaml](interview-lab/reports/S02_STATE.yaml) | VERIFIED — closed NOT_DELIVERED; G validation event 26 |
 | Archived S01 snapshot | [interview-lab/reports/S01_STATE.yaml](interview-lab/reports/S01_STATE.yaml) | VERIFIED — exact pre-S02 state; later validation and F01 in separate events |
 | Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
@@ -58,7 +58,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Day 5 guided revision | [S02 Day 5 revision](interview-lab/reports/S02_DAY5_REVISION.md) | VERIFIED — 60 minutes; 8/10 guided; independent review recorded in closure |
 | S02 closure | [interview-lab/reports/S02.md](interview-lab/reports/S02.md) | VERIFIED — NOT_DELIVERED; G report-based validation complete |
 | Wipro frontend preparation | [Wipro report](interview-lab/reports/WIPRO_FE_2026-12-05_06.md) | VERIFIED RECORD — learner-reported, approximately 300 minutes |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 28 events, latest EVT-S03-PLAN-0001 |
+| S03 Day 1 evidence | [S03 Day 1 report](interview-lab/reports/S03_DAY1.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 29 events, latest EVT-S03-DAY1-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -87,7 +88,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
 - **S02:** CLOSED NOT_DELIVERED: 0/6 conceptual criteria passed, five independent checks (5.6/10), AC04 deferred under DB-01 gate; two critical failed, one deferred. 475 confirmed minutes minimum (430 prior including revision + 45 assessment); exact total unknown. All four experiments NOT_RUN. Guided MCQ 44/68, not mastery. DB-01 independent exit consumed; no further S02 correction. Positive scoped CPU and shared-use-case observations accepted as reviewer-reported partial evidence by G; no L3+ or canonical promotion. [Closure report](interview-lab/reports/S02.md).
 - **S03:** Approved 600-minute bounded architecture exercise, Express/TypeScript/Node/PostgreSQL and conceptual AWS. DB-01 pilot conditional (40 min including 5-min preflight, one D transfer); AC04 deferred pending relevant gates. No new application, paid cloud resources or broad remediation. S04 AWS continuation proposed only; G owns roadmap. Prior history preserved.
-- **Next action:** C starts Day 1; record actual dates and minutes. G reviews pilot failure/unavailability and future AWS direction; no S04 approved.
+- **S03 Day 1:** Completed all five guided topics and advanced review; 120 confirmed minutes, guided mean 8.5/10. Schedule shifted to Dec 8–12. Local ARCH-01/BE-03 layer ownership gap BLOCKED after two corrections; no independent exit or runtime evidence. Acceptance 0/6, AC04 deferred; canonical metrics unchanged. Historical confirmed minimum increases from 895 to 1015 minutes; Wipro estimate remains separate.
+- **Next action:** C starts Day 2 (S03-T03) Dec 9; preserve correction limits. G reviews pilot failure/unavailability and future AWS direction; no S04 approved.
 
 ## 6. Safety and update rules
 
