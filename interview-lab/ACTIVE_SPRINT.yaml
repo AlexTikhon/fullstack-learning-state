@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S03 approved; Day 1 not yet evidenced.
+# Current Interview Lab sprint snapshot. S03 Day 1 guided learning completed.
 schema_version: "1.0.0"
-state_version: "0.6.0"
+state_version: "0.6.1"
 owner: INTERVIEW_LAB_ARCHITECT
-status: PLANNED
-last_applied_event_id: EVT-S03-PLAN-0001
+status: IN_PROGRESS
+last_applied_event_id: EVT-S03-DAY1-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -23,6 +23,7 @@ applied_event_ids:
   - EVT-S02-DAY5-REVISION-0001
   - EVT-S02-CLOSE-0001
   - EVT-S03-PLAN-0001
+  - EVT-S03-DAY1-0001
 previous_sprint_id: S02
 previous_sprint_archive: interview-lab/reports/S02_STATE.yaml
 
@@ -30,19 +31,19 @@ active_sprint:
   sprint_id: "S03"
   title: "Consistent Order Processing — Backend Architecture, Express & AWS"
   mode: "INTERVIEW_EXERCISE"
-  status: "PLANNED"
-  start_date: null
-  planned_start_date: "2026-12-07"
-  planned_end_date: "2026-12-11"
+  status: "IN_PROGRESS"
+  start_date: "2026-12-08"
+  planned_start_date: "2026-12-08"
+  planned_end_date: "2026-12-12"
   approval_date: "2026-12-08"
   closed_at: null
-  current_day: 1
+  current_day: 2
   project_ref: null
   business_context: "Create an order with correct pricing, stock and duplicate-request handling; avoid partial writes. Study one order flow, not an e-commerce application."
   objective: "Explain and defend one Express/TypeScript order-processing architecture, its business rules and a conceptual AWS deployment. PostgreSQL consistency is conditional, not a prerequisite for unrelated architecture study."
   primary_deliverable: "One annotated order-processing design (request path, use case, persistence boundary, failure scenarios and AWS deployment) with independent scoped review."
   constraints:
-    - "600 planned minutes, five 120-minute study sessions; Dec 7–11 planned window, approved Dec 8; actual start and elapsed time unknown. Do not backfill Dec 7 or assume schedule compression."
+    - "600 planned minutes, five 120-minute study sessions; learner shifted planned window to Dec 8–12; actual start Dec 8. Do not backfill Dec 7."
     - "Learner explicitly approved Express instead of NestJS, reduced SQL syntax and recurring AWS learning. No broad backend fundamentals course; one bounded scenario."
     - "Theory and explained supplied code, short observations if actually executed; no mandatory independent implementation, app creation or modification."
     - "No paid AWS resource provisioning; cloud design only. Verify current service details against official AWS docs during teaching."
@@ -147,12 +148,17 @@ active_sprint:
       expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: null
+    actual_logged_minutes: 120
     actual_by_domain_minutes:
       frontend: null
       backend: null
       architecture_platform_qa: null
-    time_entries: []
+    time_entries:
+      - date: "2026-12-08"
+        domain: null
+        minutes: 120
+        task_id: "S03-T02"
+        note: "Learner-confirmed total including advanced review; actual domain split unknown."
   daily_plan:
     -
       day: 1
@@ -168,7 +174,7 @@ active_sprint:
         - "25 min: read complete minimal TypeScript example; one prediction, show actual result only if executed"
         - "15 min: EC2 vs ECS/Fargate conceptual comparison"
       expected_output: "Annotated request path and boundary decisions; no full framework course."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 2
       planned_minutes: 120
@@ -246,9 +252,9 @@ active_sprint:
       dependency_ids:
         - "S03-T01"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 120
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S03-DAY1-0001", "interview-lab/reports/S03_DAY1.md"]
     -
       task_id: "S03-T03"
       owner_role: "C"
@@ -409,7 +415,7 @@ active_sprint:
       reason: "Start approved Day 1"
       requested_action: "Recover current GitHub plan, confirm actual start/time, teach one Express order flow with supplied code and AWS comparison; preserve gates."
       exit_criteria: "Annotated request path, responsibility reasoning, observed vs predicted evidence and confirmed minutes."
-      status: "PENDING"
+      status: "COMPLETED"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
@@ -429,13 +435,12 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S03-T01"
+    completed_task_id: "S03-T02"
     evidence_refs:
-      - "EVT-S03-PLAN-0001"
-      - "EVT-S02-GVALID-0001"
-      - "EVT-WIPRO-FE-20261206-0001"
-    next_action: "C backend_2 begins Day 1; confirm actual dates/minutes, do not backfill Dec 7. G pilot conditional on Day 3."
-    event_id: "EVT-S03-PLAN-0001"
+      - "EVT-S03-DAY1-0001"
+      - "interview-lab/reports/S03_DAY1.md"
+    next_action: "C begins Day 2 on Dec 9, S03-T03; preserve local layer-ownership blocker and G conditional Day 3 pilot."
+    event_id: "EVT-S03-DAY1-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -567,6 +572,17 @@ active_sprint:
       independent_exit_test: "New SQL result interpretation when separately eligible."
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S02-DAY5-REVISION-0001"]
+    -
+      gap_id: "GAP-S03-LAYER-OWNERSHIP"
+      skill_id: "ARCH-01"
+      root_cause: "Hypothesis: confuses adapter use of domain objects with ownership and initiation of business rules; related BE-03."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Local guided correction limit exhausted; continue approved unrelated scope. No further same-root correction this sprint."
+      independent_exit_test: "D novel AC01 scenario without hints; G validates any eligible change."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S03-DAY1-0001", "interview-lab/reports/S03_DAY1.md"]
 
 
 planning_defaults:
