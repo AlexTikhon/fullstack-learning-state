@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.35`  
-**Status:** `SPRINT_IN_PROGRESS` — S03 Day 1 guided learning completed
-**Last verified checkpoint:** S03 Day 1 completed December 8; 120 learner-confirmed minutes including advanced review; guided mean 8.5/10; no independent verification
-**Last event applied:** `EVT-S03-DAY1-0001` (sequence 29)
-**Log checkpoint:** line 29; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S03` — IN_PROGRESS; Dec 8–12; 120/600 minutes confirmed; S01/S02 remain closed
-**Next action:** C in backend_2 begins S03 Day 2 (S03-T03), Dec 9; preserve local layer-ownership blocker and G conditional DB-01 pilot. No backdated learning.
+**Snapshot version:** `0.1.36`  
+**Status:** `SPRINT_IN_PROGRESS` — S03 Day 2 guided learning completed
+**Last verified checkpoint:** S03 Day 2 completed December 9; 120 learner-confirmed minutes including advanced review; cumulative 240/600 minutes; guided mean 9.1/10; no independent verification
+**Last event applied:** `EVT-S03-DAY2-0001` (sequence 30)
+**Log checkpoint:** line 30; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S03` — IN_PROGRESS; Dec 8–12; 240/600 minutes confirmed; S01/S02 remain closed
+**Next action:** C in backend_2 begins S03 Day 3 (S03-T04), Dec 10; conditional DB-01 pilot with real PostgreSQL, bounded preflight and one D transfer; preserve all gates.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -59,7 +59,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | S02 closure | [interview-lab/reports/S02.md](interview-lab/reports/S02.md) | VERIFIED — NOT_DELIVERED; G report-based validation complete |
 | Wipro frontend preparation | [Wipro report](interview-lab/reports/WIPRO_FE_2026-12-05_06.md) | VERIFIED RECORD — learner-reported, approximately 300 minutes |
 | S03 Day 1 evidence | [S03 Day 1 report](interview-lab/reports/S03_DAY1.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 29 events, latest EVT-S03-DAY1-0001 |
+| S03 Day 2 evidence | [S03 Day 2 report](interview-lab/reports/S03_DAY2.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 30 events, latest EVT-S03-DAY2-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -89,7 +90,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **S02:** CLOSED NOT_DELIVERED: 0/6 conceptual criteria passed, five independent checks (5.6/10), AC04 deferred under DB-01 gate; two critical failed, one deferred. 475 confirmed minutes minimum (430 prior including revision + 45 assessment); exact total unknown. All four experiments NOT_RUN. Guided MCQ 44/68, not mastery. DB-01 independent exit consumed; no further S02 correction. Positive scoped CPU and shared-use-case observations accepted as reviewer-reported partial evidence by G; no L3+ or canonical promotion. [Closure report](interview-lab/reports/S02.md).
 - **S03:** Approved 600-minute bounded architecture exercise, Express/TypeScript/Node/PostgreSQL and conceptual AWS. DB-01 pilot conditional (40 min including 5-min preflight, one D transfer); AC04 deferred pending relevant gates. No new application, paid cloud resources or broad remediation. S04 AWS continuation proposed only; G owns roadmap. Prior history preserved.
 - **S03 Day 1:** Completed all five guided topics and advanced review; 120 confirmed minutes, guided mean 8.5/10. Schedule shifted to Dec 8–12. Local ARCH-01/BE-03 layer ownership gap BLOCKED after two corrections; no independent exit or runtime evidence. Acceptance 0/6, AC04 deferred; canonical metrics unchanged. Historical confirmed minimum increases from 895 to 1015 minutes; Wipro estimate remains separate.
-- **Next action:** C starts Day 2 (S03-T03) Dec 9; preserve correction limits. G reviews pilot failure/unavailability and future AWS direction; no S04 approved.
+- **S03 Day 2:** Completed five guided topics and advanced review; 120 confirmed minutes; guided mean 9.1/10 (main 8.8, advanced 9.4). Cumulative 240/600 minutes, two of five days (40% schedule coverage), mean 8.8/10. Repository parameter gap DIAGNOSED; local layer ownership remains BLOCKED; authoritative pricing local correction limit conservatively exhausted. No execution or independent verification; acceptance 0/6, AC04 deferred, canonical metrics unchanged. Historical confirmed minimum 1135 minutes; Wipro estimate separate.
+- **Next action:** C starts Day 3 (S03-T04) Dec 10; real PostgreSQL preflight max 5 minutes, conditional pilot total max 40 minutes, one D transfer. Stop if unavailable or failed; G review and all gates preserved. No S04 approved.
 
 ## 6. Safety and update rules
 
