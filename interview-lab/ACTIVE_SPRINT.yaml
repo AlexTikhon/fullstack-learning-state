@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S03 Day 1 guided learning completed.
+# Current Interview Lab sprint snapshot. S03 Day 2 guided learning completed.
 schema_version: "1.0.0"
-state_version: "0.6.1"
+state_version: "0.6.2"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S03-DAY1-0001
+last_applied_event_id: EVT-S03-DAY2-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -24,6 +24,7 @@ applied_event_ids:
   - EVT-S02-CLOSE-0001
   - EVT-S03-PLAN-0001
   - EVT-S03-DAY1-0001
+  - EVT-S03-DAY2-0001
 previous_sprint_id: S02
 previous_sprint_archive: interview-lab/reports/S02_STATE.yaml
 
@@ -37,7 +38,7 @@ active_sprint:
   planned_end_date: "2026-12-12"
   approval_date: "2026-12-08"
   closed_at: null
-  current_day: 2
+  current_day: 3
   project_ref: null
   business_context: "Create an order with correct pricing, stock and duplicate-request handling; avoid partial writes. Study one order flow, not an e-commerce application."
   objective: "Explain and defend one Express/TypeScript order-processing architecture, its business rules and a conceptual AWS deployment. PostgreSQL consistency is conditional, not a prerequisite for unrelated architecture study."
@@ -148,7 +149,7 @@ active_sprint:
       expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 120
+    actual_logged_minutes: 240
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -158,6 +159,11 @@ active_sprint:
         domain: null
         minutes: 120
         task_id: "S03-T02"
+        note: "Learner-confirmed total including advanced review; actual domain split unknown."
+      - date: "2026-12-09"
+        domain: null
+        minutes: 120
+        task_id: "S03-T03"
         note: "Learner-confirmed total including advanced review; actual domain split unknown."
   daily_plan:
     -
@@ -189,7 +195,7 @@ active_sprint:
         - "35 min: CreateOrder use case, stock and price rules, failure paths"
         - "15 min: RDS PostgreSQL placement and responsibility"
       expected_output: "One use-case design with explicit invariants and dependencies."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 3
       planned_minutes: 120
@@ -262,9 +268,9 @@ active_sprint:
       dependency_ids:
         - "S03-T02"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 120
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S03-DAY2-0001", "interview-lab/reports/S03_DAY2.md"]
     -
       task_id: "S03-T04"
       owner_role: "C"
@@ -435,12 +441,12 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S03-T02"
+    completed_task_id: "S03-T03"
     evidence_refs:
-      - "EVT-S03-DAY1-0001"
-      - "interview-lab/reports/S03_DAY1.md"
-    next_action: "C begins Day 2 on Dec 9, S03-T03; preserve local layer-ownership blocker and G conditional Day 3 pilot."
-    event_id: "EVT-S03-DAY1-0001"
+      - "EVT-S03-DAY2-0001"
+      - "interview-lab/reports/S03_DAY2.md"
+    next_action: "C begins Day 3 on Dec 10, S03-T04; conditional real PostgreSQL pilot, 5-minute preflight, 40-minute total, one D transfer; stop if unavailable or failed. Preserve all gates."
+    event_id: "EVT-S03-DAY2-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -582,7 +588,29 @@ active_sprint:
       next_action: "Local guided correction limit exhausted; continue approved unrelated scope. No further same-root correction this sprint."
       independent_exit_test: "D novel AC01 scenario without hints; G validates any eligible change."
       status: "BLOCKED"
-      evidence_refs: ["EVT-S03-DAY1-0001", "interview-lab/reports/S03_DAY1.md"]
+      evidence_refs: ["EVT-S03-DAY1-0001", "interview-lab/reports/S03_DAY1.md", "EVT-S03-DAY2-0001", "interview-lab/reports/S03_DAY2.md"]
+    -
+      gap_id: "GAP-S03-REPOSITORY-PARAMS"
+      skill_id: "BE-03"
+      root_cause: "Hypothesis: confuses stable injected dependencies with per-call query parameters; proposed pagination in constructor."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One worked method signature supplied; no repeat course. Consider novel relevant scenario only within approved scope."
+      independent_exit_test: "Choose stable dependencies and request-specific parameters for a novel query."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY2-0001", "interview-lab/reports/S03_DAY2.md"]
+    -
+      gap_id: "GAP-S03-AUTHORITATIVE-PRICE"
+      skill_id: "BE-03"
+      root_cause: "Hypothesis: recognizes input distrust but conflates validation of client price with authoritative server pricing and contract design."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Conservatively count Day 1 and Day 2 explanations as exhausted; no same-root correction this sprint; preserve for eligible D review."
+      independent_exit_test: "Unseen business pricing contract; identify authoritative source and defend failure behavior without hints."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S03-DAY1-0001", "EVT-S03-DAY2-0001", "interview-lab/reports/S03_DAY2.md"]
 
 
 planning_defaults:
