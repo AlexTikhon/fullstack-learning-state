@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S03 Day 2 guided learning completed.
+# Current Interview Lab sprint snapshot. S03 Day 3 guided learning completed; conditional pilot NOT_RUN.
 schema_version: "1.0.0"
-state_version: "0.6.2"
+state_version: "0.6.3"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S03-DAY2-0001
+last_applied_event_id: EVT-S03-DAY3-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -25,6 +25,7 @@ applied_event_ids:
   - EVT-S03-PLAN-0001
   - EVT-S03-DAY1-0001
   - EVT-S03-DAY2-0001
+  - EVT-S03-DAY3-0001
 previous_sprint_id: S02
 previous_sprint_archive: interview-lab/reports/S02_STATE.yaml
 
@@ -38,7 +39,7 @@ active_sprint:
   planned_end_date: "2026-12-12"
   approval_date: "2026-12-08"
   closed_at: null
-  current_day: 3
+  current_day: 4
   project_ref: null
   business_context: "Create an order with correct pricing, stock and duplicate-request handling; avoid partial writes. Study one order flow, not an e-commerce application."
   objective: "Explain and defend one Express/TypeScript order-processing architecture, its business rules and a conceptual AWS deployment. PostgreSQL consistency is conditional, not a prerequisite for unrelated architecture study."
@@ -149,7 +150,7 @@ active_sprint:
       expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 240
+    actual_logged_minutes: 360
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -165,6 +166,11 @@ active_sprint:
         minutes: 120
         task_id: "S03-T03"
         note: "Learner-confirmed total including advanced review; actual domain split unknown."
+      - date: "2026-12-10"
+        domain: null
+        minutes: 120
+        task_id: "S03-T04"
+        note: "Learner-confirmed total including advanced review; domain split and pilot preflight minutes unknown."
   daily_plan:
     -
       day: 1
@@ -210,7 +216,7 @@ active_sprint:
         - "25 min: idempotency and duplicate requests at design level"
         - "25 min: SQS and asynchronous order processing; conceptual only"
       expected_output: "Pilot result separately recorded; candidate consistency design, not proven database correctness. If pilot stops, leave unused budget or use unrelated architecture discussion, never repeated SQL quiz."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 4
       planned_minutes: 120
@@ -278,9 +284,9 @@ active_sprint:
       dependency_ids:
         - "S03-T03"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 120
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
     -
       task_id: "S03-T05"
       owner_role: "C"
@@ -370,7 +376,7 @@ active_sprint:
     day: 3
     budget_minutes: 40
     preflight_max_minutes: 5
-    status: "PLANNED_CONDITIONAL"
+    status: "NOT_RUN"
     runtime_verified: false
     scope: "One tiny parent/child schema, mandatory FK ownership, exact row-state prediction. Real disposable PostgreSQL with resettable fixture. No NestJS/concurrency/extra topics."
     method: "Predict -> Execute -> Observe -> Explain; one worked example valid/invalid child insertion; D one unfamiliar transfer, prediction before execution, no initial hints."
@@ -378,7 +384,7 @@ active_sprint:
     stop: "If runtime unavailable within 5 minutes mark NOT_RUN and stop. If independent transfer fails retain BLOCKED and stop. No simulated substitute, quiz loop or second transfer. Return to G for frontend-oriented strategic objective. Pass does not remove other gates."
     history: "Two prior DB-01 corrections preserved, S02 exit consumed; this is separately approved G changed-method pilot, not another S02 exit."
     actual_minutes: null
-    evidence_refs: []
+    evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
   risks:
     -
       risk_id: "S03-R01"
@@ -388,7 +394,7 @@ active_sprint:
     -
       risk_id: "S03-R02"
       scenario: "No actual PostgreSQL runtime or failed transfer."
-      mitigation: "Stop conditional pilot; G review; no repeated drill, AC04 remains deferred."
+      mitigation: "Pilot stopped NOT_RUN; G review required; no repeated drill, AC04 remains deferred."
       status: "OPEN"
     -
       risk_id: "S03-R03"
@@ -422,6 +428,15 @@ active_sprint:
       requested_action: "Recover current GitHub plan, confirm actual start/time, teach one Express order flow with supplied code and AWS comparison; preserve gates."
       exit_criteria: "Annotated request path, responsibility reasoning, observed vs predicted evidence and confirmed minutes."
       status: "COMPLETED"
+    -
+      handoff_id: "S03-H02"
+      source_role: "C"
+      destination_role_or_project: "G"
+      subject_id: "P-DB01-S03"
+      reason: "Conditional pilot NOT_RUN; DB-01 remains BLOCKED."
+      requested_action: "Review EVT-S03-DAY3-0001 and interview-lab/reports/S03_DAY3.md; choose frontend-oriented strategic recommendation before additional prerequisite work. No repeat pilot or simulated substitute."
+      exit_criteria: "Explicit G decision preserving DB-01, DB-03, BE-07 gates; unrelated approved Day 4/5 may proceed."
+      status: "PENDING"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
@@ -441,12 +456,12 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S03-T03"
+    completed_task_id: "S03-T04"
     evidence_refs:
-      - "EVT-S03-DAY2-0001"
-      - "interview-lab/reports/S03_DAY2.md"
-    next_action: "C begins Day 3 on Dec 10, S03-T04; conditional real PostgreSQL pilot, 5-minute preflight, 40-minute total, one D transfer; stop if unavailable or failed. Preserve all gates."
-    event_id: "EVT-S03-DAY2-0001"
+      - "EVT-S03-DAY3-0001"
+      - "interview-lab/reports/S03_DAY3.md"
+    next_action: "C begins approved Day 4 on Dec 11, S03-T05. Pilot NOT_RUN; G handoff S03-H02 required before further prerequisite work. AC04 deferred; preserve all gates."
+    event_id: "EVT-S03-DAY3-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -455,7 +470,7 @@ active_sprint:
       attempts: 2
       blocking: true
       owner_role: "C"
-      next_action: "Independent exit consumed and failed at AC01 (5/10); retain two corrections, no more S02 assessment; escalate foundational prerequisite to G."
+      next_action: "Independent exit consumed and failed at AC01 (5/10); retain two corrections. S03 pilot NOT_RUN; no repeat; G handoff S03-H02 before more prerequisite work."
       independent_exit_test: "One unseen schema with no hints: constraints, FK direction, nullable vs mandatory, and cross-row invariant."
       status: "BLOCKED"
       evidence_refs:
@@ -611,6 +626,50 @@ active_sprint:
       independent_exit_test: "Unseen business pricing contract; identify authoritative source and defend failure behavior without hints."
       status: "BLOCKED"
       evidence_refs: ["EVT-S03-DAY1-0001", "EVT-S03-DAY2-0001", "interview-lab/reports/S03_DAY2.md"]
+    -
+      gap_id: "GAP-S03-SQS-LIFECYCLE"
+      skill_id: "OPS-03"
+      root_cause: "Hypothesis: confuses pull-based receipt, visibility expiry and processing completion; initially predicted backlog rather than concurrent duplicate processing and later excluded visibility timeout from crash recovery."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Two feedback cycles counted conservatively; no additional same-root correction this sprint. Distinct eligible D scenario only, no canonical promotion."
+      independent_exit_test: "Explain an unfamiliar receive/crash/visibility/delete trace without hints."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
+    -
+      gap_id: "GAP-S03-LEASE-RENEWAL"
+      skill_id: "ARCH-01"
+      root_cause: "Lease recovery initially unknown; after explanation recognized owner and expiry but omitted periodic renewal."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Worked lease example and heartbeat clarification exhaust local correction budget; no repeat this sprint."
+      independent_exit_test: "Explain recovery and safe ownership renewal in a novel scenario when separately eligible."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
+    -
+      gap_id: "GAP-S03-SAGA-COMPENSATION"
+      skill_id: "ARCH-01"
+      root_cause: "Recognized refund and release but withdrew cancellation of order and omitted why committed local transactions cannot be rolled back."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One feedback supplied; retain for future eligible design review, no new microservice implementation."
+      independent_exit_test: "Identify all required compensations and local commit boundaries in an unfamiliar workflow."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
+    -
+      gap_id: "GAP-S03-SQS-FANOUT"
+      skill_id: "OPS-03"
+      root_cause: "Initially assumed different workers on one queue receive same event sequentially; selected correct SNS plus separate queues alternative."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One contrast supplied; no repeat quiz; eligible novel cloud design review only."
+      independent_exit_test: "Distinguish competing consumers from independent subscribers without hints."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
 
 
 planning_defaults:
