@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.37`  
-**Status:** `SPRINT_IN_PROGRESS` — S03 Day 3 guided learning completed; conditional pilot NOT_RUN
-**Last verified checkpoint:** S03 Day 3 completed December 10; 120 learner-confirmed minutes including advanced review; cumulative 360/600 minutes; guided mean 8.3/10; pilot NOT_RUN; no independent verification
-**Last event applied:** `EVT-S03-DAY3-0001` (sequence 31)
-**Log checkpoint:** line 31; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S03` — IN_PROGRESS; Dec 8–12; 360/600 minutes confirmed; S01/S02 remain closed
-**Next action:** C in backend_2 begins approved Day 4 (S03-T05), Dec 11. G handoff S03-H02 required before further DB prerequisite work; pilot NOT_RUN, AC04 deferred.
+**Snapshot version:** `0.1.38`  
+**Status:** `SPRINT_IN_PROGRESS` — S03 Day 4 guided learning completed; D review pending
+**Last verified checkpoint:** S03 Day 4 completed December 11; 120 learner-confirmed minutes including advanced review; cumulative 480/600; guided mean 7.4/10; no independent verification
+**Last event applied:** `EVT-S03-DAY4-0001` (sequence 32)
+**Log checkpoint:** line 32; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S03` — IN_PROGRESS; Dec 8–12; 480/600 minutes confirmed; S01/S02 remain closed
+**Next action:** D conducts Day 5 S03-T06 Dec 12; handoff S03-H03 pending. G handoff S03-H02 remains pending before further DB prerequisite work; AC04 deferred.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -61,7 +61,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | S03 Day 1 evidence | [S03 Day 1 report](interview-lab/reports/S03_DAY1.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
 | S03 Day 2 evidence | [S03 Day 2 report](interview-lab/reports/S03_DAY2.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
 | S03 Day 3 evidence | [S03 Day 3 report](interview-lab/reports/S03_DAY3.md) | VERIFIED RECORD — guided study, 120 confirmed minutes; pilot NOT_RUN |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 31 events, latest EVT-S03-DAY3-0001 |
+| S03 Day 4 evidence | [S03 Day 4 report](interview-lab/reports/S03_DAY4.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 32 events, latest EVT-S03-DAY4-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -93,7 +94,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **S03 Day 1:** Completed all five guided topics and advanced review; 120 confirmed minutes, guided mean 8.5/10. Schedule shifted to Dec 8–12. Local ARCH-01/BE-03 layer ownership gap BLOCKED after two corrections; no independent exit or runtime evidence. Acceptance 0/6, AC04 deferred; canonical metrics unchanged. Historical confirmed minimum increases from 895 to 1015 minutes; Wipro estimate remains separate.
 - **S03 Day 2:** Completed five guided topics and advanced review; 120 confirmed minutes; guided mean 9.1/10 (main 8.8, advanced 9.4). Cumulative 240/600 minutes, two of five days (40% schedule coverage), mean 8.8/10. Repository parameter gap DIAGNOSED; local layer ownership remains BLOCKED; authoritative pricing local correction limit conservatively exhausted. No execution or independent verification; acceptance 0/6, AC04 deferred, canonical metrics unchanged. Historical confirmed minimum 1135 minutes; Wipro estimate separate.
 - **S03 Day 3:** Guided consistency/reliability and advanced review complete; 120 confirmed minutes; main 8.4, advanced 8.2 (one UNKNOWN excluded), combined 8.3/10; three-day mean 8.63/10. Cumulative 360/600 minutes, 3/5 days (60% schedule coverage). Pilot NOT_RUN; runtime unavailability reported, no command output or preflight duration evidenced, no D transfer. SQS lifecycle and lease renewal local correction limits exhausted; Saga and fan-out gaps DIAGNOSED. Acceptance 0/6, AC04 deferred; no canonical changes. Historical confirmed minimum 1255 minutes; Wipro estimate separate.
-- **Next action:** C starts approved Day 4 (S03-T05) Dec 11. Pending C→G handoff S03-H02 for unavailable DB-01 pilot before additional prerequisite work; no repeat or simulated substitute. Unrelated approved study may continue; all gates preserved. No S04 approved.
+- **S03 Day 4:** Guided production backend/AWS and advanced review complete; 120 confirmed minutes total, mean 7.4/10 (base 7.0, advanced 7.8), four-day mean 8.33. Cumulative 480/600, 4/5 days (80% schedule coverage); historical confirmed minimum 1375 minutes, Wipro estimate separate. No runtime or independent evidence; AWS official-doc verification not performed in session. Acceptance 0/6, AC04 deferred; canonical metrics unchanged.
+- **Next action:** D conducts approved Day 5 S03-T06; S03-H03 pending. G handoff S03-H02 remains pending before further DB prerequisite work; no repeat or simulated substitute. No S04 approved.
 
 ## 6. Safety and update rules
 
