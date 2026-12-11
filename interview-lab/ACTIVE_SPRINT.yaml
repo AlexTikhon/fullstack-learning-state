@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S03 Day 3 guided learning completed; conditional pilot NOT_RUN.
+# Current Interview Lab sprint snapshot. S03 Day 4 guided learning completed; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.6.3"
+state_version: "0.6.4"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S03-DAY3-0001
+last_applied_event_id: EVT-S03-DAY4-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -26,6 +26,7 @@ applied_event_ids:
   - EVT-S03-DAY1-0001
   - EVT-S03-DAY2-0001
   - EVT-S03-DAY3-0001
+  - EVT-S03-DAY4-0001
 previous_sprint_id: S02
 previous_sprint_archive: interview-lab/reports/S02_STATE.yaml
 
@@ -39,7 +40,7 @@ active_sprint:
   planned_end_date: "2026-12-12"
   approval_date: "2026-12-08"
   closed_at: null
-  current_day: 4
+  current_day: 5
   project_ref: null
   business_context: "Create an order with correct pricing, stock and duplicate-request handling; avoid partial writes. Study one order flow, not an e-commerce application."
   objective: "Explain and defend one Express/TypeScript order-processing architecture, its business rules and a conceptual AWS deployment. PostgreSQL consistency is conditional, not a prerequisite for unrelated architecture study."
@@ -150,7 +151,7 @@ active_sprint:
       expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 360
+    actual_logged_minutes: 480
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -171,6 +172,11 @@ active_sprint:
         minutes: 120
         task_id: "S03-T04"
         note: "Learner-confirmed total including advanced review; domain split and pilot preflight minutes unknown."
+      - date: "2026-12-11"
+        domain: null
+        minutes: 120
+        task_id: "S03-T05"
+        note: "Learner-confirmed total including advanced review; actual domain split unknown."
   daily_plan:
     -
       day: 1
@@ -231,7 +237,7 @@ active_sprint:
         - "40 min: VPC, ALB, ECS/Fargate, RDS, IAM and CloudWatch as one deployment diagram"
         - "15 min: defend one decision with context/risk/alternative/test"
       expected_output: "Conceptual deployment design and failure reasoning; no cloud provisioning."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 5
       planned_minutes: 120
@@ -294,9 +300,9 @@ active_sprint:
       dependency_ids:
         - "S03-T04"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 120
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
     -
       task_id: "S03-T06"
       owner_role: "D"
@@ -437,6 +443,15 @@ active_sprint:
       requested_action: "Review EVT-S03-DAY3-0001 and interview-lab/reports/S03_DAY3.md; choose frontend-oriented strategic recommendation before additional prerequisite work. No repeat pilot or simulated substitute."
       exit_criteria: "Explicit G decision preserving DB-01, DB-03, BE-07 gates; unrelated approved Day 4/5 may proceed."
       status: "PENDING"
+    -
+      handoff_id: "S03-H03"
+      source_role: "C"
+      destination_role_or_project: "D"
+      subject_id: "S03-T06"
+      reason: "Guided Day 4 complete; independent review due."
+      requested_action: "Read EVT-S03-DAY4-0001 and interview-lab/reports/S03_DAY4.md; assess eligible AC01/02/03/05/06 using novel scenarios, no initial hints, scoped L2 maximum. AC04 deferred; no DB pilot retry."
+      exit_criteria: "Record initial answers, assistance, scores, critical errors, evidence and actual minutes; A closure and G validation separately."
+      status: "PENDING"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
@@ -456,12 +471,12 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S03-T04"
+    completed_task_id: "S03-T05"
     evidence_refs:
-      - "EVT-S03-DAY3-0001"
-      - "interview-lab/reports/S03_DAY3.md"
-    next_action: "C begins approved Day 4 on Dec 11, S03-T05. Pilot NOT_RUN; G handoff S03-H02 required before further prerequisite work. AC04 deferred; preserve all gates."
-    event_id: "EVT-S03-DAY3-0001"
+      - "EVT-S03-DAY4-0001"
+      - "interview-lab/reports/S03_DAY4.md"
+    next_action: "D conducts approved Day 5 S03-T06; S03-H03 pending. AC04 deferred; G handoff S03-H02 remains pending before further DB prerequisite work."
+    event_id: "EVT-S03-DAY4-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -671,6 +686,61 @@ active_sprint:
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
 
+    -
+      gap_id: "GAP-S03-ERROR-DISCLOSURE"
+      skill_id: "BE-04"
+      root_cause: "Proposed AppError but missed sensitive header/body logging, stack disclosure and status mapping."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback cycle; no repeat lecture. Eligible novel review only; preserve existing gates."
+      independent_exit_test: "Identify unsafe data exposure and safe HTTP mapping in novel code."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
+    -
+      gap_id: "GAP-S03-CI-INTEGRATION"
+      skill_id: "BE-07"
+      root_cause: "Identified real DB integration test but could not specify CI setup and migrations."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback cycle; no repeat lecture. Eligible novel review only; preserve existing gates."
+      independent_exit_test: "Describe isolated database test lifecycle in CI when eligible; no committed-state retest."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
+    -
+      gap_id: "GAP-S03-DEPLOY-RESPONSE"
+      skill_id: "OPS-03"
+      root_cause: "Identified rollback and diagnosis but omitted alarm automation and test coverage causes."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback cycle; no repeat lecture. Eligible novel review only; preserve existing gates."
+      independent_exit_test: "Explain mitigation and deployment alarm behavior in novel incident."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
+    -
+      gap_id: "GAP-S03-WORKER-SCALING"
+      skill_id: "OPS-03"
+      root_cause: "Did not separate API and worker scaling or identify scaling signals."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback cycle; no repeat lecture. Eligible novel review only; preserve existing gates."
+      independent_exit_test: "Choose independent scaling signals and constraints in novel cloud design."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
+    -
+      gap_id: "GAP-S03-ARCH-EVOLUTION"
+      skill_id: "ARCH-01"
+      root_cause: "Did not identify concrete triggers for architectural evolution."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback cycle; no repeat lecture. Eligible novel review only; preserve existing gates."
+      independent_exit_test: "Defend measurable evolution triggers and alternatives."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
 
 planning_defaults:
   cadence_days: 5
