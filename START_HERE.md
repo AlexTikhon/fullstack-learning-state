@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.41`  
+**Snapshot version:** `0.1.42`  
 **Status:** `SPRINT_CLOSED_NOT_DELIVERED` — S03 learning phase COMPLETED (5/5 days); original acceptance unverified
-**Last verified checkpoint:** S03 closed at learner request; Dec 12 Next.js reclassified as Day 5, 570/600 minutes; Dec 13 diagnostic remains separate
-**Last event applied:** `EVT-S03-CLOSE-0001` (sequence 35)
-**Log checkpoint:** line 35; inspect only subsequent lines for pending events during recovery.  
+**Last verified checkpoint:** Learner approved Adaptive Senior Engineering & Career Lab v1.2; 180 min/day, daily SQL 30 min, December roadmap; S03 remains closed
+**Last event applied:** `EVT-LEARNING-V12-0001` (sequence 36)
+**Log checkpoint:** line 36; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE` — S03 closed Dec 13; five study days completed Dec 8–12; 570/600 minutes confirmed; 0/6 original criteria accepted
-**Next action:** G and learner agree methodology revisions and December roadmap; A scopes S04 for proposed Dec 14 start. No new sprint authorized; S03-H02 DB gate remains.
+**Next action:** A reads Operating Rules v1.2 and Roadmap section 11; agrees S04 bounded workflow, runtime, availability and acceptance for proposed Dec 14 start. No sprint active; S03-H02 DB gate remains.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -24,7 +24,7 @@ This private repository is the **source of truth for explicitly saved, verified 
 - **Time allocation:** 25% Frontend, 50% Backend, 25% System Design / Cloud / DevOps / QA.
 - **Typical stack:** TypeScript, React/Next.js, Node.js/NestJS, PostgreSQL, Redis, Docker, Kubernetes, CI/CD, AWS; compare with GCP when appropriate.
 - **Interview Lab roles:** A = Architect/Tech Lead; B = Frontend; C = Backend; D = Practice/Reviewer.
-- **Cadence:** Five-day, interview-oriented sprints. One primary vertical-slice deliverable per sprint.
+- **Cadence:** Five-day, interview-oriented sprints. One primary vertical-slice deliverable per sprint. From S04: 180 min/study day, 900 min/five-day sprint; SQL 30 min/day within budget; Balanced activity allocation 50/30/10/10. Adaptive learning methodology v1.2 approved in event 36.
 - **Decision format:** Context → Decision → Risk/Alternatives → Test.
 - **Skill levels:** L1 to L6, from fundamentals to system-level architecture. Exact pass criteria belong in `protocol/OPERATING_RULES.md`.
 - **Dual priority:** business/interview importance + verified proficiency. Unknown proficiency must remain `UNKNOWN`.
@@ -39,9 +39,9 @@ These are planning decisions, **not evidence of technical mastery**.
 | --- | --- | --- |
 | Repository purpose and overview | [README.md](README.md) | VERIFIED |
 | Session recovery | `START_HERE.md` | THIS FILE |
-| Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED |
+| Operating protocol | [protocol/OPERATING_RULES.md](protocol/OPERATING_RULES.md) | VERIFIED — v1.2 ACTIVE |
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S02 VALIDATED; prior scoped levels retained |
-| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — TWO-SPRINT STRATEGY REVIEW |
+| Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — DECEMBER STRATEGY / v1.2 |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — PROVISIONAL FRONTEND-LED TRANSITION RECOMMENDATION |
 | Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S03 CLOSED; LEARNING COMPLETED |
 | Archived S02 snapshot | [interview-lab/reports/S02_STATE.yaml](interview-lab/reports/S02_STATE.yaml) | VERIFIED — closed NOT_DELIVERED; G validation event 26 |
@@ -65,7 +65,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
 | Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
 | S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 35 events, latest EVT-S03-CLOSE-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 36 events, latest EVT-LEARNING-V12-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -88,7 +88,7 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Supplementary study:** Node.js, 2026-11-28–29, outside sprints; 40 graded conceptual tasks (246/400), final assessment 31/50. Runtime I/O/CPU distinction and promise cancellation remain open blockers; no independent implementation or canonical promotion. Actual minutes UNKNOWN. See [report](interview-lab/reports/NODEJS_2026-11-28_29.md).
 - **Supplementary frontend study:** Wipro L1 React JS Developer interview preparation through December 5 and on December 6; approximately 300 learner-estimated minutes total, daily split unknown. JavaScript, React hooks/state, async search and recursive TypeScript tree; mixed guided practice, no independent promotion. Prior confirmed minimum 895 minutes remains separate from this estimate; combined recorded amount approximately 1195 minutes, exact total unknown. [Report](interview-lab/reports/WIPRO_FE_2026-12-05_06.md).
 - **Career directions:** CV-01 remains long-term target; CV-03 recommended provisionally for near-term interview positioning; CV-05 exploratory. No formal target change, ranking or market study; learner approval required.
-- **Roadmap:** G two-sprint review complete. One proposed 30–45 minute execution-first DB-01 state-prediction pilot, conditional on real PostgreSQL and learner approval. No broad backend sprint or repeated quiz loop. DB-02/DB-03 and all other prior scoped levels retained.
+- **Roadmap:** v1.2 approved; S04 Dec 14–18 infrastructure/background workflow, S05 Dec 21–25 security/reliability, S06 candidate Dec 28–31 integrated design. Dates conditional on availability and scope approval. Prior DB-01 pilot NOT_RUN and must not be repeated; all prior scoped levels/gates retained.
 - **Templates:** ADR and sprint-report templates verified; no accepted application ADR or completed sprint recorded.
 - **Acceptance tests:** T1 integrity (10/10 checks), T2 event append and single materialization, T3 duplicate replay skipped without a write plus stale blob SHA rejected with HTTP 409, T4 recovery from intentionally paused multi-file sync at both event-only and event-plus-state stages. These were administrative tests; no skill or delivery metrics changed.
 - **T5:** learner-provided fresh-chat report matched the verified pinned GitHub state; accepted in event `EVT-BOOTSTRAP-0003`. All five acceptance scenarios passed.
@@ -101,7 +101,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **S03 Day 5 — Next.js (Dec 12):** 90 confirmed minutes (120 planned), final same-session conceptual 37/50 (74%). Originally logged separately, reclassified as Day 5 by explicit learner confirmation in event 35; no duplicate minutes. All prior Next.js gaps preserved. No execution or independent sprint acceptance.
 - **Comprehensive backend diagnostic (Dec 13):** learner chose separate S01–S03 conceptual review instead of formal S03-T06; 29 scored, one skipped, 175/290 (60.3%), 175/300 planned (58.3%), three scores >=8, no initial hints. 60 confirmed minutes outside sprint; historical confirmed minimum 1525 minutes (25h25), Wipro ~300 estimated separately. No runtime/implementation evidence, no canonical changes. Learner requests 30 minutes SQL per study day within sprint budget, practical testing essentials and full system design recheck after 2–3 sprints toward end of December. See [report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md).
 - **S03 closure:** learning phase COMPLETED, 5/5 days, 570/600 minutes (95% of budget). Original formal review omitted, five criteria unassessed and AC04 gated/deferred, 0/6 accepted; delivery NOT_DELIVERED. Dec 13 diagnostic remains separate (60 minutes, 175/290). Historical confirmed minimum remains 1525 minutes. No level changes. See [closure report](interview-lab/reports/S03.md).
-- **Next action:** G validates diagnostic and agrees learning-method changes with learner. A proposes S04 scope for Dec 14; no automatic start. S03-H02 required before additional blocked DB prerequisite work; no pilot repeat or simulated substitute.
+- **Methodology v1.2:** decision-first adaptive engineering, independent complexity dimensions, non-compensatory assessment, real architecture exposure, retention/transfer, company-context modeling. Original mentor company taxonomy unavailable; do not invent. Optional exposure outside budget; CV/search workflow separate. Dec 13 diagnostic observations accepted for planning only; formal registry mapping pending, no canonical changes.
+- **Next action:** A agrees S04 scope and runtime using Roadmap section 11 and Operating Rules section 13. Proposed Dec 14 start, no automatic activation. S03-H02 required before additional blocked DB prerequisite work; no pilot repeat or simulated substitute.
 
 ## 6. Safety and update rules
 
