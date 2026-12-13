@@ -146,3 +146,25 @@ Retain Senior Full-Stack as long-term development goal. Recommend frontend-led t
 - Stop after one independent transfer attempt or time cap. If failed, retain BLOCKED and escalate to G; no more repeated DB drills. If runtime absent mark NOT_RUN, not FAILED. Previous correction history remains intact.
 - A agrees scope and availability; C facilitates actual observation; D independently assesses transfer; G validates evidence. No sprint creation. If pilot cannot run or fails, subsequent strategic review should consider a separate frontend-oriented objective rather than more backend repetition.
 
+
+## 11. December strategy — approved methodology, 2026-12-13
+
+Source: EVT-LEARNING-V12-0001, EVT-S03-CLOSE-0001, EVT-BACKEND-DIAG-20261213-0001. Operating Rules v1.2 supersedes the earlier candidate learning format. S03 learning phase completed 5/5 days, 570/600 minutes; original acceptance 0/6, formal review omitted, DB pilot NOT_RUN. Historical confirmed minimum 1525 minutes. Dec 13 separate diagnostic 175/290, 29 scored, one skipped, 60 minutes already included. G accepts report-based observations for planning, not canonical level promotion or formal S03 acceptance; raw answers not audited. Registry remains at its last applied evidence checkpoint (79% prior canonical coverage, 0% target progress, readiness UNKNOWN); diagnostic registry mapping remains separate work. Preserve all prior levels and blockers.
+
+### Planned December sequence (scope approval required before each sprint)
+
+| Period | Sprint | Budget | Focus | Candidate deliverable |
+| --- | --- | ---: | --- | --- |
+| Dec 14–18 | S04 | 900 min | Infrastructure, Docker, deployment, background processing | One reproducibly running bounded background workflow |
+| Dec 21–25 | S05 | 900 min | API security, NestJS, production reliability | One protected operation with positive and negative tests |
+| Dec 28–31 | S06 candidate | 720 min | Full-stack integration, architecture, system design | Integrated design and independent system-design assessment |
+
+Total candidate budget 2520 minutes (42 hours), conditional on availability including holidays. Each study day 180 minutes including 30 minutes SQL. Follow activity allocations and adaptive decision/implementation/retention methods in Operating Rules v1.2. Keep career target and long-term domain allocation unchanged. No CV/application workflow redesign in this update.
+
+### S04 planning brief for A
+
+Choose one bounded background workflow, preferably from an existing application after review and approval, or a bounded exercise. Candidate: file processing or StoryMe-like job lifecycle. Confirm actual runtime and tools before selecting scope; no new application or paid cloud provisioning without separate approval. Compare synchronous request, local background processing and durable queue as applicable; choose based on concrete requirements, not prescribed complexity. Prefer a local executable API/worker with Docker/Compose and a failure/recovery observation; compare AWS deployment alternatives conceptually unless actual cloud work separately approved. One real engineering case study with verified link, related to the actual task (e.g. Amazon retries, overload or durable queues); select reading by relevance. Use illustrative company contexts without inventing the mentor's missing taxonomy.
+
+Day 1 decision and contract; Day 2 implementation; Day 3 constrained challenge on one relevant backend mechanism; Day 4 integration/reproducible launch and failure checks; Day 5 independent modification, decision defense and method review. A defines measurable acceptance, ownership, prerequisites and risks; D distinguishes independently demonstrated code from supplied code. Do not retry P-DB01-S03 or reopen blocked DB exits; daily SQL uses eligible DB-02 scope only. If runtime unavailable, narrow or change objective rather than repeat broad theory. Retain all historical correction counts. S03-H02 gate remains for any further blocked DB prerequisite work.
+
+No S04 is active yet. Learner approved methodology and daily budget, not an exact application modification or final sprint contract. A agrees the specific deliverable and availability before starting. Review learning efficiency after S04 with observed evidence, not assumed percentages. Formal system-design recheck after two subsequent sprints if feasible.
