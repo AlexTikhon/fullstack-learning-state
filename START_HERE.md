@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.39`  
-**Status:** `SPRINT_IN_PROGRESS` — S03 Day 4 guided learning completed; D review pending
-**Last verified checkpoint:** Supplementary Next.js study Dec 12; 90 learner-confirmed minutes; final conceptual 37/50; S03 Day 4 remains latest sprint checkpoint
-**Last event applied:** `EVT-NEXTJS-20261212-0001` (sequence 33)
-**Log checkpoint:** line 33; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.40`  
+**Status:** `SPRINT_IN_PROGRESS` — comprehensive backend diagnostic completed; formal S03 Day 5 pending
+**Last verified checkpoint:** Dec 13 comprehensive backend diagnostic; 60 confirmed minutes, 175/290 scored (29/30); S03 Day 4 remains latest sprint checkpoint
+**Last event applied:** `EVT-BACKEND-DIAG-20261213-0001` (sequence 34)
+**Log checkpoint:** line 34; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `S03` — IN_PROGRESS; Dec 8–12; 480/600 minutes confirmed; S01/S02 remain closed
-**Next action:** D review S03-T06 pending; learner tentatively plans comprehensive backend check Dec 13 and subsequent progress evaluation. S03-H02 remains pending before further DB prerequisite work; AC04 deferred.
+**Next action:** G validates Dec 13 diagnostic and reviews priorities; A reconciles pending formal S03-T06/H03 after learner chose separate diagnostic. S03-H02 remains pending before further DB prerequisite work; AC04 deferred.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -63,7 +63,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | S03 Day 3 evidence | [S03 Day 3 report](interview-lab/reports/S03_DAY3.md) | VERIFIED RECORD — guided study, 120 confirmed minutes; pilot NOT_RUN |
 | S03 Day 4 evidence | [S03 Day 4 report](interview-lab/reports/S03_DAY4.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 33 events, latest EVT-NEXTJS-20261212-0001 |
+| Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 34 events, latest EVT-BACKEND-DIAG-20261213-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -97,7 +98,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **S03 Day 3:** Guided consistency/reliability and advanced review complete; 120 confirmed minutes; main 8.4, advanced 8.2 (one UNKNOWN excluded), combined 8.3/10; three-day mean 8.63/10. Cumulative 360/600 minutes, 3/5 days (60% schedule coverage). Pilot NOT_RUN; runtime unavailability reported, no command output or preflight duration evidenced, no D transfer. SQS lifecycle and lease renewal local correction limits exhausted; Saga and fan-out gaps DIAGNOSED. Acceptance 0/6, AC04 deferred; no canonical changes. Historical confirmed minimum 1255 minutes; Wipro estimate separate.
 - **S03 Day 4:** Guided production backend/AWS and advanced review complete; 120 confirmed minutes total, mean 7.4/10 (base 7.0, advanced 7.8), four-day mean 8.33. Cumulative 480/600, 4/5 days (80% schedule coverage); historical confirmed minimum 1375 minutes, Wipro estimate separate. No runtime or independent evidence; AWS official-doc verification not performed in session. Acceptance 0/6, AC04 deferred; canonical metrics unchanged.
 - **Supplementary Next.js (Dec 12):** 90 confirmed minutes (120 planned), final conceptual 37/50 (74%). Server/client boundary correction limit exhausted locally; authorization/role escalation and service ownership gaps remain; positive cache and pooling observations only. No execution or independent verification. Historical confirmed minimum 1465 minutes; Wipro estimate separate. S03 budget, acceptance and canonical metrics unchanged.
-- **Next action:** D conducts pending Day 5 S03-T06; learner tentatively plans comprehensive backend check Dec 13, then overall progress evaluation. Original S03 planned end unchanged; no closure or new sprint. S03-H03 pending; G handoff S03-H02 required before further DB prerequisite work; no repeat or simulated substitute.
+- **Comprehensive backend diagnostic (Dec 13):** learner chose separate S01–S03 conceptual review instead of formal S03-T06; 29 scored, one skipped, 175/290 (60.3%), 175/300 planned (58.3%), three scores >=8, no initial hints. 60 confirmed minutes outside sprint; historical confirmed minimum 1525 minutes (25h25), Wipro ~300 estimated separately. No runtime/implementation evidence, no canonical changes. Learner requests 30 minutes SQL per study day within sprint budget, practical testing essentials and full system design recheck after 2–3 sprints toward end of December. See [report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md).
+- **Next action:** G validates diagnostic evidence and proposed learning-method changes; A reconciles formal S03 review/closure. S03 remains 480/600 minutes, acceptance 0/6, T06/H03 pending, AC04 deferred, no new sprint approved. S03-H02 required before further DB prerequisite work; no pilot repeat or simulated substitute.
 
 ## 6. Safety and update rules
 
