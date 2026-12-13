@@ -1,4 +1,6 @@
-# OPERATING RULES v1.1
+# OPERATING RULES v1.2 — Adaptive Senior Engineering & Career Lab
+
+**Approved:** 2026-12-13; EVT-LEARNING-V12-0001 (sequence 36).
 
 **Protocol status:** ACTIVE — consult `START_HERE.md` for current operational state.  
 **Applies to:** one ChatGPT project (`full-stack`) with five role chats: G — Global Learning and A/B/C/D — Interview Lab. These are logical responsibility areas, not separate ChatGPT projects.  
@@ -36,7 +38,7 @@ Chats are **temporary work surfaces**, not independently synchronized agents. On
 - **Day 4 — FE / Platform as required:** complete the vertical slice and run meaningful tests; Docker/CI/CD only when relevant.
 - **Day 5 — independent interview review:** test without coaching, defend decisions, report evidence and gaps; plan next sprint.
 
-**Time is a budget, not a pass criterion.** Default planning example: 5 × 2 h = 10 h, **only when learner agrees to that availability**. Short tasks may consume 15–40 min; complex slices need a larger budget or narrower scope. Record planned vs actual time only when known.
+**Time is a budget, not a pass criterion.** Current learner-approved budget: 180 minutes per study day, 900 minutes per five-day sprint; confirm availability for each sprint. SQL: 30 minutes per study day inside this budget. Historical budgets remain unchanged. Short tasks may consume 15–40 min; complex slices need a larger budget or narrower scope. Record planned vs actual time only when known.
 
 Every sprint must specify: `sprint_id`, objective, business context, scope/non-goals, time budget, one deliverable, acceptance tests, targeted L-level, assigned roles, dependencies, risks and exit condition.
 
@@ -168,3 +170,33 @@ Bootstrap acceptance completed on 2026-11-21 for the tested administrative scena
 - [x] Failed/partial write handling is explicitly tested.
 
 **Do not start the first five-day sprint until the necessary recovery and logging paths are working.**
+
+## 13. Adaptive Engineering Lab — active from S04
+
+### Decision and execution
+
+One business problem and one primary deliverable per sprint. Before consequential choices, use a brief decision gate (normally five minutes): Context/assumptions → two or three realistic options → consequences/trade-offs → decision → implementation → evidence → reassessment trigger. Do not invent alternatives for trivial reversible choices. Use the existing Context/Decision/Risk/Test record and ADR policy. Teach the minimum prerequisite needed, then design, execute and observe. Never claim predicted or simulated output as real execution.
+
+### Adaptive difficulty and non-compensatory assessment
+
+Vary code, backend mechanisms, architecture, decision and operational complexity independently. Use Free Solution, Strength Challenge, Constraint Challenge and Integrated Challenge as appropriate; not mandatory sequential stages. A constraint must expose a relevant engineering mechanism, not create gratuitous difficulty. Strong code cannot compensate for a failed critical backend invariant. Preserve independently demonstrated strengths even if another dimension fails. Assess decision quality, implementation, backend mechanism, architecture and verification separately when exercised; untested dimensions remain UNKNOWN. L1–L6 definitions and canonical evidence rules remain unchanged. No promotion from assisted code or conceptual recognition alone.
+
+### Time and workload
+
+Balanced starting allocation across a five-day sprint: execution including SQL 50% (450 min: SQL 150, code/debugging/testing 300); judgment/architecture 30% (270); books/videos/case studies 10% (90); retention/independent assessment 10% (90). Total 900 min. SQL 30 min each study day. The existing FE/BE/cross-cutting 25/50/25 allocation is a separate long-term domain dimension, not additive. Adjust activity mix after evidence review, not by inventing efficiency percentages. Optional reading/listening outside computer time (suggested 20–40 min if desired) is voluntary and not included unless actual time is reported. Career search and CV workflow are separate; no new application campaign authorized by this protocol.
+
+Brief readiness check when useful: available time, self-reported energy/concentration and workload. Adapt task intensity or end session when fatigued; record actual evidence and conditions without retroactively changing scores.
+
+### Real architectures and company contexts
+
+Choose one relevant real production case per sprint, with verified title/link, duration for video where available, and specific connection to the current problem. Prefer primary engineering sources such as Amazon Builders' Library/AWS re:Invent, Stripe, Netflix, Shopify, Uber and Cloudflare. Reading candidates: A Philosophy of Software Design, Designing Data-Intensive Applications, Release It!, Fundamentals of Software Architecture, Software Architecture: The Hard Parts. Select chapters by relevance rather than assign entire books. No claim that an unverified source was watched or researched.
+
+Use Problem → Decision → Trade-off → Application. Compare microarchitecture, application architecture and global system design: identify what transfers, what can be removed at smaller scale, and what requirements would invalidate the simplified design. Revisit existing projects through AS-IS → alternatives → trade-offs → TO-BE; distinguish actual historical implementation from hypothetical improvements.
+
+Provisional scenario mix (not time allocation): 50% representative company-context tasks, 30% learner's existing/past projects, 20% real architecture cases. The mentor's original two company types and four subtypes have not been recovered; do not fabricate them. Use explicitly illustrative commercial contexts until the taxonomy is supplied. This is task modeling, not a CV or application strategy.
+
+### Retention, evidence and safeguards
+
+Use Observe → Understand → Decide → Execute → Explain → Recall → Transfer. Schedule a brief new-context recall/transfer after several days or a later sprint, not duplicate quizzes. Do not claim neural changes or psychological diagnoses; measure observable recall, transfer, decisions and implementation. Respect all historical correction limits and BLOCKED states. No DB-01 pilot repeat, no simulated substitute, no reopening DB-03 visibility/DB-04/BE-07 committed-state gates without separate G eligibility decision. Daily SQL may use unrelated eligible DB-02 exercises; real database execution requires a verified runtime. If required runtime is unavailable, stop the affected exercise and narrow or rescope with A; do not replace execution with another theory course.
+
+Review independent passes per logged hour, comparable retention/transfer checks, actual experiments vs planned, independent implementation ownership, acceptance and decision reasoning. Report numerators/denominators and limitations separately. No claimed percentage gain, readiness probability or efficiency prediction without adequate evidence. Review the method after S04 and adjust after learner agreement. Preserve the existing roles, repository write protocol and one-deliverable limit.
