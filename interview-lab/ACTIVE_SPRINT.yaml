@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S03 Day 4 guided learning completed; independent review pending.
+# Current Interview Lab sprint snapshot. S03 learning phase completed; delivery unverified.
 schema_version: "1.0.0"
-state_version: "0.6.4"
+state_version: "0.6.5"
 owner: INTERVIEW_LAB_ARCHITECT
-status: IN_PROGRESS
-last_applied_event_id: EVT-S03-DAY4-0001
+status: CLOSED
+last_applied_event_id: EVT-S03-CLOSE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -27,6 +27,7 @@ applied_event_ids:
   - EVT-S03-DAY2-0001
   - EVT-S03-DAY3-0001
   - EVT-S03-DAY4-0001
+  - EVT-S03-CLOSE-0001
 previous_sprint_id: S02
 previous_sprint_archive: interview-lab/reports/S02_STATE.yaml
 
@@ -34,12 +35,12 @@ active_sprint:
   sprint_id: "S03"
   title: "Consistent Order Processing — Backend Architecture, Express & AWS"
   mode: "INTERVIEW_EXERCISE"
-  status: "IN_PROGRESS"
+  status: "CLOSED"
   start_date: "2026-12-08"
   planned_start_date: "2026-12-08"
   planned_end_date: "2026-12-12"
   approval_date: "2026-12-08"
-  closed_at: null
+  closed_at: "2026-12-13"
   current_day: 5
   project_ref: null
   business_context: "Create an order with correct pricing, stock and duplicate-request handling; avoid partial writes. Study one order flow, not an e-commerce application."
@@ -151,7 +152,7 @@ active_sprint:
       expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
   time_budget:
     planned_minutes: 600
-    actual_logged_minutes: 480
+    actual_logged_minutes: 570
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -177,6 +178,11 @@ active_sprint:
         minutes: 120
         task_id: "S03-T05"
         note: "Learner-confirmed total including advanced review; actual domain split unknown."
+      - date: "2026-12-12"
+        domain: null
+        minutes: 90
+        task_id: "S03-T06"
+        note: "Learner-confirmed reclassification of EVT-NEXTJS-20261212-0001 as Day 5; no global double count; Next.js study replaced planned independent review."
   daily_plan:
     -
       day: 1
@@ -251,7 +257,8 @@ active_sprint:
         - "60 min: D independent novel scenarios, no initial hints"
         - "5 min: evidence checkpoint; A closure separately if needed"
       expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
-      status: "PENDING"
+      status: "COMPLETED"
+      actual_focus: "Next.js full-stack guided study and same-session conceptual assessment, 90 minutes; learner-approved substitution; original formal D review not conducted."
   tasks:
     -
       task_id: "S03-T01"
@@ -310,9 +317,10 @@ active_sprint:
       dependency_ids:
         - "S03-T05"
       planned_minutes: 120
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 90
+      status: "COMPLETED"
+      evidence_refs: ["EVT-NEXTJS-20261212-0001", "EVT-BACKEND-DIAG-20261213-0001", "EVT-S03-CLOSE-0001"]
+      actual_scope: "Day 5 learning substituted by C Next.js study; original independent review omitted by learner; separate D diagnostic outside sprint, no acceptance passes."
   acceptance_criteria:
     -
       criterion_id: "S03-AC01"
@@ -322,7 +330,7 @@ active_sprint:
       critical: true
       description: "Assign HTTP, application, domain and persistence responsibilities and defend dependency direction in an unfamiliar example."
       test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "PENDING"
+      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
       score_out_of_10: null
       evidence_refs: []
     -
@@ -332,7 +340,7 @@ active_sprint:
       critical: false
       description: "Trace Express middleware/router/controller and actual escaping error/HTTP result in unseen code; not a repeated NestJS correction."
       test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "PENDING"
+      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
       score_out_of_10: null
       evidence_refs: []
     -
@@ -342,7 +350,7 @@ active_sprint:
       critical: true
       description: "Explain a new order-use-case invariant, rule ownership and proportionate pattern choice without hints."
       test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "PENDING"
+      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
       score_out_of_10: null
       evidence_refs: []
     -
@@ -363,7 +371,7 @@ active_sprint:
       critical: false
       description: "Explain Node process lifecycle and safe graceful shutdown in a new scenario; no reassessment of blocked I/O/CPU or cancellation."
       test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "PENDING"
+      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
       score_out_of_10: null
       evidence_refs: []
     -
@@ -373,7 +381,7 @@ active_sprint:
       critical: false
       description: "Defend a basic AWS deployment design for the order service, service responsibilities, network/security boundaries and one operational trade-off."
       test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "PENDING"
+      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
       score_out_of_10: null
       evidence_refs: []
   conditional_pilot:
@@ -451,32 +459,38 @@ active_sprint:
       reason: "Guided Day 4 complete; independent review due."
       requested_action: "Read EVT-S03-DAY4-0001 and interview-lab/reports/S03_DAY4.md; assess eligible AC01/02/03/05/06 using novel scenarios, no initial hints, scoped L2 maximum. AC04 deferred; no DB pilot retry."
       exit_criteria: "Record initial answers, assistance, scores, critical errors, evidence and actual minutes; A closure and G validation separately."
-      status: "PENDING"
+      status: "COMPLETED" # Administratively reconciled; formal D review omitted, no acceptance passed.
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
     delivery_percent: 0
     critical_criteria_failed: 0
-    critical_criteria_deferred: 1
+    critical_criteria_deferred: 3 # AC04 gated; AC01/03 not assessed, not scored.
     independent_checks_completed: 0
     verified_skill_changes: []
   exit_condition: "D independently checks eligible criteria at 8/10 minimum and no critical errors. COMPLETE only all six pass; deferred remains unpassed in denominator. Record pilot separately, preserve old gaps; no automatic L3+ or canonical promotion. A closes, G validates and reviews AWS continuation."
   review:
-    delivery_outcome: null
-    independent_mock_result: null
-    unresolved_critical_risks: []
-    next_sprint_recommendation: null
-    report_ref: null
+    delivery_outcome: "NOT_DELIVERED"
+    learning_phase: "COMPLETED"
+    days_completed: 5
+    formal_review: "OMITTED_BY_LEARNER"
+    independent_mock_result: "Separate Dec 13 diagnostic 175/290; not formal S03 acceptance."
+    unresolved_critical_risks: ["Database correctness and committed-state assertions unverified", "Layer ownership and rule defense not independently accepted", "PostgreSQL pilot NOT_RUN"]
+    next_sprint_recommendation: "S04 proposed for Dec 14; methodology and scope pending learner approval."
+    report_ref: "interview-lab/reports/S03.md"
     sync_to_global:
-      status: "NOT_REQUIRED"
-      event_ids: []
+      status: "PENDING"
+      event_ids: ["EVT-S03-CLOSE-0001", "EVT-BACKEND-DIAG-20261213-0001"]
   last_checkpoint:
-    completed_task_id: "S03-T05"
+    completed_task_id: "S03-T06"
     evidence_refs:
       - "EVT-S03-DAY4-0001"
       - "interview-lab/reports/S03_DAY4.md"
-    next_action: "D conducts approved Day 5 S03-T06; S03-H03 pending. AC04 deferred; G handoff S03-H02 remains pending before further DB prerequisite work."
-    event_id: "EVT-S03-DAY4-0001"
+      - "EVT-NEXTJS-20261212-0001"
+      - "EVT-BACKEND-DIAG-20261213-0001"
+      - "interview-lab/reports/S03.md"
+    next_action: "Learning phase closed at learner request. G reviews methodology and evidence; S03-H02 gates remain. A awaits approved S04 scope; no start."
+    event_id: "EVT-S03-CLOSE-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
