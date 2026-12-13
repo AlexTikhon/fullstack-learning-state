@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.40`  
-**Status:** `SPRINT_IN_PROGRESS` — comprehensive backend diagnostic completed; formal S03 Day 5 pending
-**Last verified checkpoint:** Dec 13 comprehensive backend diagnostic; 60 confirmed minutes, 175/290 scored (29/30); S03 Day 4 remains latest sprint checkpoint
-**Last event applied:** `EVT-BACKEND-DIAG-20261213-0001` (sequence 34)
-**Log checkpoint:** line 34; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S03` — IN_PROGRESS; Dec 8–12; 480/600 minutes confirmed; S01/S02 remain closed
-**Next action:** G validates Dec 13 diagnostic and reviews priorities; A reconciles pending formal S03-T06/H03 after learner chose separate diagnostic. S03-H02 remains pending before further DB prerequisite work; AC04 deferred.
+**Snapshot version:** `0.1.41`  
+**Status:** `SPRINT_CLOSED_NOT_DELIVERED` — S03 learning phase COMPLETED (5/5 days); original acceptance unverified
+**Last verified checkpoint:** S03 closed at learner request; Dec 12 Next.js reclassified as Day 5, 570/600 minutes; Dec 13 diagnostic remains separate
+**Last event applied:** `EVT-S03-CLOSE-0001` (sequence 35)
+**Log checkpoint:** line 35; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `NONE` — S03 closed Dec 13; five study days completed Dec 8–12; 570/600 minutes confirmed; 0/6 original criteria accepted
+**Next action:** G and learner agree methodology revisions and December roadmap; A scopes S04 for proposed Dec 14 start. No new sprint authorized; S03-H02 DB gate remains.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,7 +43,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S02 VALIDATED; prior scoped levels retained |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — TWO-SPRINT STRATEGY REVIEW |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — PROVISIONAL FRONTEND-LED TRANSITION RECOMMENDATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S03 IN_PROGRESS |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S03 CLOSED; LEARNING COMPLETED |
 | Archived S02 snapshot | [interview-lab/reports/S02_STATE.yaml](interview-lab/reports/S02_STATE.yaml) | VERIFIED — closed NOT_DELIVERED; G validation event 26 |
 | Archived S01 snapshot | [interview-lab/reports/S01_STATE.yaml](interview-lab/reports/S01_STATE.yaml) | VERIFIED — exact pre-S02 state; later validation and F01 in separate events |
 | Completed sprint reports | [interview-lab/reports/S01.md](interview-lab/reports/S01.md) | VERIFIED — S01 PARTIAL; [template](interview-lab/reports/SPRINT_REPORT_TEMPLATE.md) |
@@ -64,7 +64,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | S03 Day 4 evidence | [S03 Day 4 report](interview-lab/reports/S03_DAY4.md) | VERIFIED RECORD — guided study, 120 confirmed minutes |
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
 | Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 34 events, latest EVT-BACKEND-DIAG-20261213-0001 |
+| S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 35 events, latest EVT-S03-CLOSE-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -97,9 +98,10 @@ These are planning decisions, **not evidence of technical mastery**.
 - **S03 Day 2:** Completed five guided topics and advanced review; 120 confirmed minutes; guided mean 9.1/10 (main 8.8, advanced 9.4). Cumulative 240/600 minutes, two of five days (40% schedule coverage), mean 8.8/10. Repository parameter gap DIAGNOSED; local layer ownership remains BLOCKED; authoritative pricing local correction limit conservatively exhausted. No execution or independent verification; acceptance 0/6, AC04 deferred, canonical metrics unchanged. Historical confirmed minimum 1135 minutes; Wipro estimate separate.
 - **S03 Day 3:** Guided consistency/reliability and advanced review complete; 120 confirmed minutes; main 8.4, advanced 8.2 (one UNKNOWN excluded), combined 8.3/10; three-day mean 8.63/10. Cumulative 360/600 minutes, 3/5 days (60% schedule coverage). Pilot NOT_RUN; runtime unavailability reported, no command output or preflight duration evidenced, no D transfer. SQS lifecycle and lease renewal local correction limits exhausted; Saga and fan-out gaps DIAGNOSED. Acceptance 0/6, AC04 deferred; no canonical changes. Historical confirmed minimum 1255 minutes; Wipro estimate separate.
 - **S03 Day 4:** Guided production backend/AWS and advanced review complete; 120 confirmed minutes total, mean 7.4/10 (base 7.0, advanced 7.8), four-day mean 8.33. Cumulative 480/600, 4/5 days (80% schedule coverage); historical confirmed minimum 1375 minutes, Wipro estimate separate. No runtime or independent evidence; AWS official-doc verification not performed in session. Acceptance 0/6, AC04 deferred; canonical metrics unchanged.
-- **Supplementary Next.js (Dec 12):** 90 confirmed minutes (120 planned), final conceptual 37/50 (74%). Server/client boundary correction limit exhausted locally; authorization/role escalation and service ownership gaps remain; positive cache and pooling observations only. No execution or independent verification. Historical confirmed minimum 1465 minutes; Wipro estimate separate. S03 budget, acceptance and canonical metrics unchanged.
+- **S03 Day 5 — Next.js (Dec 12):** 90 confirmed minutes (120 planned), final same-session conceptual 37/50 (74%). Originally logged separately, reclassified as Day 5 by explicit learner confirmation in event 35; no duplicate minutes. All prior Next.js gaps preserved. No execution or independent sprint acceptance.
 - **Comprehensive backend diagnostic (Dec 13):** learner chose separate S01–S03 conceptual review instead of formal S03-T06; 29 scored, one skipped, 175/290 (60.3%), 175/300 planned (58.3%), three scores >=8, no initial hints. 60 confirmed minutes outside sprint; historical confirmed minimum 1525 minutes (25h25), Wipro ~300 estimated separately. No runtime/implementation evidence, no canonical changes. Learner requests 30 minutes SQL per study day within sprint budget, practical testing essentials and full system design recheck after 2–3 sprints toward end of December. See [report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md).
-- **Next action:** G validates diagnostic evidence and proposed learning-method changes; A reconciles formal S03 review/closure. S03 remains 480/600 minutes, acceptance 0/6, T06/H03 pending, AC04 deferred, no new sprint approved. S03-H02 required before further DB prerequisite work; no pilot repeat or simulated substitute.
+- **S03 closure:** learning phase COMPLETED, 5/5 days, 570/600 minutes (95% of budget). Original formal review omitted, five criteria unassessed and AC04 gated/deferred, 0/6 accepted; delivery NOT_DELIVERED. Dec 13 diagnostic remains separate (60 minutes, 175/290). Historical confirmed minimum remains 1525 minutes. No level changes. See [closure report](interview-lab/reports/S03.md).
+- **Next action:** G validates diagnostic and agrees learning-method changes with learner. A proposes S04 scope for Dec 14; no automatic start. S03-H02 required before additional blocked DB prerequisite work; no pilot repeat or simulated substitute.
 
 ## 6. Safety and update rules
 
