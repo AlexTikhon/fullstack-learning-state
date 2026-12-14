@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 guided format activated; Day 1 started administratively, no elapsed study evidence.
+# Current Interview Lab sprint snapshot. S04 guided format activated; Day 1 paused after 60 learner-confirmed minutes.
 schema_version: "1.0.0"
-state_version: "0.7.0"
+state_version: "0.7.1"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-PLAN-0001
+last_applied_event_id: EVT-S04-DAY1-PAUSE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -29,6 +29,7 @@ applied_event_ids:
   - EVT-S03-DAY4-0001
   - EVT-S03-CLOSE-0001
   - EVT-S04-PLAN-0001
+  - EVT-S04-DAY1-PAUSE-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -173,12 +174,17 @@ active_sprint:
       expected_output: "Saturday independent conceptual review; no mandatory coding; duration to agree."
   time_budget:
     planned_minutes: 900
-    actual_logged_minutes: null
+    actual_logged_minutes: 60
     actual_by_domain_minutes:
       frontend: null
       backend: null
       architecture_platform_qa: null
-    time_entries: []
+    time_entries:
+      - date: "2026-12-14"
+        domain: null
+        minutes: 60
+        task_id: "S04-T02"
+        event_id: "EVT-S04-DAY1-PAUSE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
   daily_plan:
@@ -310,9 +316,9 @@ active_sprint:
       dependency_ids:
         - "S04-T01"
       planned_minutes: 180
-      actual_minutes: null
+      actual_minutes: 60
       status: "IN_PROGRESS"
-      evidence_refs: []
+      evidence_refs: ["EVT-S04-DAY1-PAUSE-0001"]
     -
       task_id: "S04-T03"
       owner_role: "C"
@@ -431,8 +437,15 @@ active_sprint:
     planned_days: 5
     completed_days: 0
     planned_minutes: 900
-    actual_minutes: null
+    actual_minutes: 60
     independent_weekday_checks: 0
+    day_1_checkpoint:
+      completed_blocks: [1, 2]
+      partial_block: 3
+      status: PAUSED
+      resume_date: "2026-12-15"
+      coverage_ref: "EVT-S04-DAY1-PAUSE-0001"
+      actual_block_minutes: null
   runtime_evidence:
     required: false
     status: "NOT_ASSESSED"
@@ -506,8 +519,9 @@ active_sprint:
     evidence_refs:
       - "EVT-S04-PLAN-0001"
       - "EVT-S04-LEARNING-FORMAT-0001"
-    next_action: "C backend_2 starts guided Day 1 S04-T02; actual learning minutes not yet known."
-    event_id: "EVT-S04-PLAN-0001"
+      - "EVT-S04-DAY1-PAUSE-0001"
+    next_action: "Resume Day 1 Block 3 on Dec 15 at pending Redis producer versus worker connection question; complete API/worker entrypoints, multi-stage Dockerfile, Compose, then Blocks 4–5. Reconcile remaining schedule; no day completion yet."
+    event_id: "EVT-S04-DAY1-PAUSE-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
