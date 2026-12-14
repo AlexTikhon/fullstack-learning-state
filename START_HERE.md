@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.44`  
-**Status:** `SPRINT_IN_PROGRESS` — S04 guided conceptual learning activated
-**Last verified checkpoint:** S04 bounded StoryMe-like workflow approved and activated; Day 1 pending actual learning evidence; 900 weekday minutes planned, separate Saturday review
-**Last event applied:** `EVT-S04-PLAN-0001` (sequence 38)
-**Log checkpoint:** line 38; inspect only subsequent lines for pending events during recovery.  
-**Active sprint:** `S04` — IN_PROGRESS, Dec 14–18; 900 planned minutes, actual UNKNOWN; independent review Dec 19 outside budget
-**Next action:** C begins Day 1 S04-T02 guided Docker/background architecture; no independent weekday checks or required runtime. Preserve all historical gates.
+**Snapshot version:** `0.1.45`  
+**Status:** `SPRINT_IN_PROGRESS` — S04 guided Day 1 paused, resume Dec 15
+**Last verified checkpoint:** S04 Day 1 partial guided coverage: Blocks 1–2 completed, Block 3 started; 60 learner-confirmed minutes; no independent checks
+**Last event applied:** `EVT-S04-DAY1-PAUSE-0001` (sequence 39)
+**Log checkpoint:** line 39; inspect only subsequent lines for pending events during recovery.  
+**Active sprint:** `S04` — IN_PROGRESS, Dec 14–18; 900 planned minutes, 60 confirmed; independent review Dec 19 outside budget
+**Next action:** C resumes S04-T02 on Dec 15 at Block 3 pending question (producer vs worker Redis connection retries), then API/worker entrypoints, multi-stage Dockerfile, Compose and Blocks 4–5. Reconcile schedule; preserve historical gates.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -66,7 +66,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
 | Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
 | S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 38 events, latest EVT-S04-PLAN-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 39 events, latest EVT-S04-DAY1-PAUSE-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -103,8 +103,9 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Comprehensive backend diagnostic (Dec 13):** learner chose separate S01–S03 conceptual review instead of formal S03-T06; 29 scored, one skipped, 175/290 (60.3%), 175/300 planned (58.3%), three scores >=8, no initial hints. 60 confirmed minutes outside sprint; historical confirmed minimum 1525 minutes (25h25), Wipro ~300 estimated separately. No runtime/implementation evidence, no canonical changes. Learner requests 30 minutes SQL per study day within sprint budget, practical testing essentials and full system design recheck after 2–3 sprints toward end of December. See [report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md).
 - **S03 closure:** learning phase COMPLETED, 5/5 days, 570/600 minutes (95% of budget). Original formal review omitted, five criteria unassessed and AC04 gated/deferred, 0/6 accepted; delivery NOT_DELIVERED. Dec 13 diagnostic remains separate (60 minutes, 175/290). Historical confirmed minimum remains 1525 minutes. No level changes. See [closure report](interview-lab/reports/S03.md).
 - **Methodology v1.2:** decision-first adaptive engineering, independent complexity dimensions, non-compensatory assessment, real architecture exposure, retention/transfer, company-context modeling. Original mentor company taxonomy unavailable; do not invent. Optional exposure outside budget; CV/search workflow separate. Dec 13 diagnostic observations accepted for planning only; formal registry mapping pending, no canonical changes.
-- **S04:** Guided conceptual workflow activated under section 14; 900 minutes planned, 0/5 days completed, actual time unknown, 0/6 acceptance pending Saturday review. No executable delivery required; no app changes or paid cloud. S03-H02 and all prior blockers retained.
-- **Next action:** C starts Day 1; D review Dec 19 separate, duration to agree.
+- **S04:** Guided conceptual workflow activated under section 14; 900 minutes planned, 0/5 days completed, 60 confirmed minutes, 0/6 acceptance pending Saturday review. No executable delivery required; no app changes or paid cloud. S03-H02 and all prior blockers retained.
+- **S04 Day 1 partial checkpoint:** 60 learner-confirmed minutes on Dec 14 (earlier 30 included); Blocks 1–2 guided coverage complete, Block 3 partial. Per-block/domain time unknown. No runtime, independent checks or canonical changes. Historical confirmed minimum increases to 1585 minutes; Wipro estimate separate. Primary documentation verification and StoryMe comparison pending. Resume Dec 15 without restarting; 120 minutes against Day 1 budget remain, schedule not yet revised. Event EVT-S04-DAY1-PAUSE-0001.
+- **Next action:** C resumes Day 1 Block 3; D review Dec 19 separate, duration to agree.
 
 ## 6. Safety and update rules
 
