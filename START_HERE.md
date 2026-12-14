@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.42`  
+**Snapshot version:** `0.1.43`  
 **Status:** `SPRINT_CLOSED_NOT_DELIVERED` — S03 learning phase COMPLETED (5/5 days); original acceptance unverified
-**Last verified checkpoint:** Learner approved Adaptive Senior Engineering & Career Lab v1.2; 180 min/day, daily SQL 30 min, December roadmap; S03 remains closed
-**Last event applied:** `EVT-LEARNING-V12-0001` (sequence 36)
-**Log checkpoint:** line 36; inspect only subsequent lines for pending events during recovery.  
+**Last verified checkpoint:** Learner approved revised guided S04 study format; 180 min/day, no assigned reading/videos or learner-written code; independent review on Saturday; S03 remains closed
+**Last event applied:** `EVT-S04-LEARNING-FORMAT-0001` (sequence 37)
+**Log checkpoint:** line 37; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `NONE` — S03 closed Dec 13; five study days completed Dec 8–12; 570/600 minutes confirmed; 0/6 original criteria accepted
-**Next action:** A reads Operating Rules v1.2 and Roadmap section 11; agrees S04 bounded workflow, runtime, availability and acceptance for proposed Dec 14 start. No sprint active; S03-H02 DB gate remains.
+**Next action:** A confirms revised guided S04 scope using Operating Rules section 14 and Roadmap section 12; no sprint active; S03-H02 gate remains.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -65,7 +65,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
 | Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
 | S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 36 events, latest EVT-LEARNING-V12-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 37 events, latest EVT-S04-LEARNING-FORMAT-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -116,3 +116,7 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Update order after changes:** underlying file(s) → verify → refresh this snapshot/index.
 - Follow the approved S03 scope. New application development or modifications still require a separate explicit agreement.
 
+
+## 7. Latest format override (2026-12-14)
+
+EVT-S04-LEARNING-FORMAT-0001: five guided weekdays (900 minutes), SQL 30 min/day, theory/code reading/best practices/architecture/clarifications; no assigned books/videos, learner-written code or formal independent weekday assessment. Saturday Dec 19 review separate, duration unknown. This overrides earlier S04 executable scope proposals and 50/30/10/10 activity allocation for the current format. A must confirm conceptual scope before activation. No new evidence, levels, or blocker clearance. See Operating Rules section 14 and Roadmap section 12.
