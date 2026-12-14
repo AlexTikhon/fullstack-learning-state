@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S03 learning phase completed; delivery unverified.
+# Current Interview Lab sprint snapshot. S04 guided format activated; Day 1 started administratively, no elapsed study evidence.
 schema_version: "1.0.0"
-state_version: "0.6.5"
+state_version: "0.7.0"
 owner: INTERVIEW_LAB_ARCHITECT
-status: CLOSED
-last_applied_event_id: EVT-S03-CLOSE-0001
+status: IN_PROGRESS
+last_applied_event_id: EVT-S04-PLAN-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -28,49 +28,52 @@ applied_event_ids:
   - EVT-S03-DAY3-0001
   - EVT-S03-DAY4-0001
   - EVT-S03-CLOSE-0001
-previous_sprint_id: S02
-previous_sprint_archive: interview-lab/reports/S02_STATE.yaml
+  - EVT-S04-PLAN-0001
+previous_sprint_id: S03
+previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
 active_sprint:
-  sprint_id: "S03"
-  title: "Consistent Order Processing — Backend Architecture, Express & AWS"
+  sprint_id: "S04"
+  title: "Guided Senior Full-Stack Engineering — AI Content-Generation Workflow"
   mode: "INTERVIEW_EXERCISE"
-  status: "CLOSED"
-  start_date: "2026-12-08"
-  planned_start_date: "2026-12-08"
-  planned_end_date: "2026-12-12"
-  approval_date: "2026-12-08"
-  closed_at: "2026-12-13"
-  current_day: 5
-  project_ref: null
-  business_context: "Create an order with correct pricing, stock and duplicate-request handling; avoid partial writes. Study one order flow, not an e-commerce application."
-  objective: "Explain and defend one Express/TypeScript order-processing architecture, its business rules and a conceptual AWS deployment. PostgreSQL consistency is conditional, not a prerequisite for unrelated architecture study."
-  primary_deliverable: "One annotated order-processing design (request path, use case, persistence boundary, failure scenarios and AWS deployment) with independent scoped review."
+  learning_format: "GUIDED_CONCEPTUAL_CODE_READING"
+  status: "IN_PROGRESS"
+  start_date: "2026-12-14"
+  planned_end_date: "2026-12-18"
+  approval_date: "2026-12-14"
+  closed_at: null
+  current_day: 1
+  project_ref: "AlexTikhon/ai-agent_StoryMe (documented architectural context only; no modification)"
+  business_context: "Illustrative commercial AI content generation: accept a long-running document/book generation request, process it asynchronously with deterministic mock work in supplied examples, expose progress and result, and reason about retry, deployment and failures."
+  objective: "Explain one bounded background workflow from API through queue/worker to client status and conceptual AWS infrastructure, with annotated supplied code and realistic alternatives."
+  primary_deliverable: "One integrated explained StoryMe-like workflow: architecture diagram, annotated supplied code excerpts, local-to-AWS deployment alternatives, status integration and failure reasoning. Conceptual learning artifact, not runnable application."
   constraints:
-    - "600 planned minutes, five 120-minute study sessions; learner shifted planned window to Dec 8–12; actual start Dec 8. Do not backfill Dec 7."
-    - "Learner explicitly approved Express instead of NestJS, reduced SQL syntax and recurring AWS learning. No broad backend fundamentals course; one bounded scenario."
-    - "Theory and explained supplied code, short observations if actually executed; no mandatory independent implementation, app creation or modification."
-    - "No paid AWS resource provisioning; cloud design only. Verify current service details against official AWS docs during teaching."
-    - "Preserve G strategy: long-term full-stack, provisional near-term frontend positioning; no changes to career target or 25/50/25 long-term allocation. S03 is narrowed to architecture/design, not a blanket override of G's remediation restrictions."
-    - "No repeated SQL/Node.js/NestJS courses, no resetting correction history, no repeated DB-02/DB-03 standalone assessments. One independent review; one question at a time."
-    - "Coached answers and simulated/predicted outputs are not execution or independent mastery."
+    - "Learner-approved format event 37 and direct activation request: 5 weekdays x 180 min = 900 planned minutes, Dec 14–18. Actual study minutes not yet recorded."
+    - "Daily suggested split: SQL 30, theory/mechanisms 45, code reading/best practices 60, architecture/failures 30, guided clarifications 15."
+    - "No mandatory learner-written code, assigned books/videos, formal independent weekday assessments, application modifications or runtime-dependent delivery."
+    - "Use commercial scenarios, documented existing project context and verified primary production references within the same lesson; distinguish actual project documentation from hypothetical improvements. No invented mentor taxonomy."
+    - "Before consequential choices compare 2–3 realistic alternatives, immediate and conditional 3–6 month consequences, verification and reassessment triggers."
+    - "No paid cloud provisioning; official documentation verification for service-specific claims. Predicted outputs must be labelled, not actual execution."
+    - "Historical blockers and correction counts preserved; no repeat DB pilot, no reopening DB-01/DB-03 visibility/DB-04/BE-07 committed-state gates without separate G decision. Other blocked roots not reassessed or corrected again."
+    - "SQL eligible DB-02 read-only new contexts only; no simulated substitute for blocked prerequisite experiments. If real SQL execution is proposed verify runtime first; otherwise conceptual query reading only."
+    - "Independent Saturday review Dec 19 outside 900-minute budget, D owns; duration unagreed. No L3+ or canonical mastery from guided code or conceptual answers."
   assumptions:
-    - "Known user identity and order input are supplied fixtures; payment, authentication and full production security excluded."
-    - "AWS service selection is a conceptual candidate, not an implemented ADR."
-    - "S03 approval includes conditional 40-minute G pilot within Day 3, not permission to repeat if it fails."
+    - "StoryMe README previously reviewed; actual source paths/behavior must be verified before claims about implementation. Supplied Express/TypeScript examples are illustrative, not StoryMe source."
+    - "No local runtime or AWS account verified; not required for revised conceptual scope."
+    - "Queue/result retention and failure guarantees are candidate design assumptions, not tested production properties."
   non_goals:
-    - "Full application implementation, deployment, NestJS, broad SQL syntax, advanced concurrency, cancellation remediation, Kafka or Kubernetes."
-    - "No production correctness, L3+ or canonical target mastery claims without appropriate separate evidence."
-    - "No S04 authorization; AWS continuation proposed for G review."
+    - "Runnable workflow delivery, independent implementation, app creation or changes, actual cloud deployment, mandatory exposure assignments."
+    - "Blocked prerequisite corrections, broad SQL/NestJS/Node courses, actual transaction consistency or exactly-once proof."
+    - "Saturday duration or subsequent sprint authorization."
   contract:
-    endpoint: "POST /orders (conceptual), validate input and identity fixture, calculate price from authoritative product data, return created order or appropriate conflict/validation error."
-    invariants:
-      - "No negative stock"
-      - "No partial order writes"
-      - "No duplicate order for same scoped idempotency key"
-      - "Price calculation independent of client-supplied total"
-    design: "Express router/middleware -> controller -> application use case -> domain rules and repository ports -> PostgreSQL adapters with transaction-scoped client where needed. Candidate transaction/idempotency design only; no advanced concurrency assessment while blocked."
-    cloud: "Conceptual ALB -> ECS/Fargate Express tasks -> RDS PostgreSQL in VPC; IAM, CloudWatch, secrets handling; SQS as conceptual asynchronous extension. Compare EC2. SQS delivery and outbox overview only."
+    illustrative_flow: "POST /jobs -> accepted job identifier -> BullMQ/Redis -> separate worker -> deterministic result/status -> GET /jobs/:id and client polling; hypothetical API contract, not actual StoryMe endpoints."
+    business_requirements:
+      - "Avoid long synchronous HTTP response"
+      - "Expose queued/running/completed/failed status"
+      - "Explain bounded transient retries and permanent failure"
+      - "Explain duplicate-execution risk and limits of deterministic/idempotent result"
+      - "Compare local container topology with AWS deployment alternatives"
+    architecture: "Supplied Node/TypeScript examples; Docker/Compose API, worker and Redis; conceptual AWS alternatives ECS/Fargate + ElastiCache or SQS adapter, ALB, ECR, S3, IAM, CloudWatch. No PostgreSQL write-path proof."
   target_skills:
     -
       skill_id: "ARCH-01"
@@ -78,419 +81,433 @@ active_sprint:
       importance: "RED"
       proficiency_at_start: "RED"
       sprint_assessment_focus: "L2"
-      verification_method: "S03-AC01"
+      verification_method: "S04-AC01"
     -
-      skill_id: "BE-03"
-      target_level: "L5"
-      importance: "RED"
-      proficiency_at_start: "YELLOW"
-      sprint_assessment_focus: "L2"
-      verification_method: "S03-AC01, S03-AC03"
-    -
-      skill_id: "BE-04"
+      skill_id: "ARCH-02"
       target_level: "L5"
       importance: "RED"
       proficiency_at_start: "RED"
       sprint_assessment_focus: "L2"
-      verification_method: "S03-AC02"
+      verification_method: "S04-AC01"
     -
-      skill_id: "DB-03"
-      target_level: "L5"
-      importance: "RED"
-      proficiency_at_start: "YELLOW"
-      sprint_assessment_focus: "L2"
-      verification_method: "S03-AC04"
-    -
-      skill_id: "BE-07"
+      skill_id: "OPS-01"
       target_level: "L4"
       importance: "YELLOW"
-      proficiency_at_start: "RED"
+      proficiency_at_start: "UNKNOWN"
       sprint_assessment_focus: "L2"
-      verification_method: "S03-AC04"
+      verification_method: "S04-AC02"
     -
-      skill_id: "BE-01"
+      skill_id: "BE-06"
       target_level: "L5"
       importance: "RED"
-      proficiency_at_start: "RED"
+      proficiency_at_start: "YELLOW"
       sprint_assessment_focus: "L2"
-      verification_method: "S03-AC05"
+      verification_method: "S04-AC03"
     -
       skill_id: "OPS-03"
       target_level: "L4"
       importance: "YELLOW"
       proficiency_at_start: "UNKNOWN"
       sprint_assessment_focus: "L2"
-      verification_method: "S03-AC06"
+      verification_method: "S04-AC04"
+    -
+      skill_id: "OPS-02"
+      target_level: "L4"
+      importance: "YELLOW"
+      proficiency_at_start: "YELLOW"
+      sprint_assessment_focus: "L2"
+      verification_method: "S04-AC04"
+    -
+      skill_id: "OPS-05"
+      target_level: "L4"
+      importance: "YELLOW"
+      proficiency_at_start: "UNKNOWN"
+      sprint_assessment_focus: "L2"
+      verification_method: "S04-AC05"
+    -
+      skill_id: "FE-03"
+      target_level: "L5"
+      importance: "RED"
+      proficiency_at_start: "YELLOW"
+      sprint_assessment_focus: "L2"
+      verification_method: "S04-AC05"
+    -
+      skill_id: "DB-02"
+      target_level: "L5"
+      importance: "RED"
+      proficiency_at_start: "YELLOW"
+      sprint_assessment_focus: "L2"
+      verification_method: "S04-AC06"
   dependencies:
-    - "Prior DB-02/DB-03 scoped L2 retained; no standalone retest."
-    - "DB-01 pilot is separate prerequisite, maximum 40 minutes inside Day 3, no sprint creation or history reset. Other database/test blockers retain their own gates even if pilot passes."
-    - "If pilot runtime unavailable or transfer fails, stop pilot and return to G for frontend-oriented strategic recommendation before additional prerequisite work; unrelated authorized architecture/Express/AWS study does not clear gate."
+    - "Operating Rules section 14 overrides conflicting weekday execution and allocation rules in section 13; evidence and anti-loop safeguards remain."
+    - "S03-H02 gate remains unresolved; G approval required before additional blocked DB work. Prior scoped levels unchanged."
+    - "Day 1–5 guided coverage tracked separately from Saturday acceptance and any runtime evidence."
   role_assignments:
     -
       role: "A"
-      task_id: "S03-T01"
-      expected_output: "Scope, decisions and coordination."
+      task_id: "S04-T01"
+      expected_output: "Confirm scope, coordinate decisions and handoff."
     -
       role: "C"
-      task_id: "S03-T02"
-      expected_output: "Annotated request path and boundary decisions; no full framework course."
+      task_id: "S04-T02"
+      expected_output: "Annotated API/worker/container request path and decision record."
     -
       role: "C"
-      task_id: "S03-T03"
-      expected_output: "One use-case design with explicit invariants and dependencies."
+      task_id: "S04-T03"
+      expected_output: "Annotated queue and worker flow, retry policy and limitations."
     -
       role: "C"
-      task_id: "S03-T04"
-      expected_output: "Pilot result separately recorded; candidate consistency design, not proven database correctness. If pilot stops, leave unused budget or use unrelated architecture discussion, never repeated SQL quiz."
+      task_id: "S04-T04"
+      expected_output: "Conceptual local-to-AWS deployment map and trade-off record."
     -
       role: "C"
-      task_id: "S03-T05"
-      expected_output: "Conceptual deployment design and failure reasoning; no cloud provisioning."
+      task_id: "S04-T05"
+      expected_output: "Status integration and failure/observability walkthrough."
+    -
+      role: "C"
+      task_id: "S04-T06"
+      expected_output: "One integrated annotated design and learning-coverage summary."
     -
       role: "D"
-      task_id: "S03-T06"
-      expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
+      task_id: "S04-T07"
+      expected_output: "Saturday independent conceptual review; no mandatory coding; duration to agree."
   time_budget:
-    planned_minutes: 600
-    actual_logged_minutes: 570
+    planned_minutes: 900
+    actual_logged_minutes: null
     actual_by_domain_minutes:
       frontend: null
       backend: null
       architecture_platform_qa: null
-    time_entries:
-      - date: "2026-12-08"
-        domain: null
-        minutes: 120
-        task_id: "S03-T02"
-        note: "Learner-confirmed total including advanced review; actual domain split unknown."
-      - date: "2026-12-09"
-        domain: null
-        minutes: 120
-        task_id: "S03-T03"
-        note: "Learner-confirmed total including advanced review; actual domain split unknown."
-      - date: "2026-12-10"
-        domain: null
-        minutes: 120
-        task_id: "S03-T04"
-        note: "Learner-confirmed total including advanced review; domain split and pilot preflight minutes unknown."
-      - date: "2026-12-11"
-        domain: null
-        minutes: 120
-        task_id: "S03-T05"
-        note: "Learner-confirmed total including advanced review; actual domain split unknown."
-      - date: "2026-12-12"
-        domain: null
-        minutes: 90
-        task_id: "S03-T06"
-        note: "Learner-confirmed reclassification of EVT-NEXTJS-20261212-0001 as Day 5; no global double count; Next.js study replaced planned independent review."
+    time_entries: []
+    saturday_review_planned_minutes: null
+    saturday_review_actual_minutes: null
   daily_plan:
     -
       day: 1
-      planned_minutes: 120
+      date: "2026-12-14"
+      planned_minutes: 180
       role: "C"
       task_ids:
-        - "S03-T02"
-      focus: "Architecture and Express foundations"
+        - "S04-T02"
+      focus: "Docker and background-processing architecture"
       agenda:
-        - "20 min: compare layered, Clean and Hexagonal boundaries using one order flow"
-        - "25 min: controller, application service, repository and domain responsibility"
-        - "35 min: Express router, middleware, request lifecycle and centralized errors; trace one supplied example"
-        - "25 min: read complete minimal TypeScript example; one prediction, show actual result only if executed"
-        - "15 min: EC2 vs ECS/Fargate conceptual comparison"
-      expected_output: "Annotated request path and boundary decisions; no full framework course."
-      status: "COMPLETED"
+        - "SQL: read-only SELECT, filtering and aggregation over a supplied job-reporting dataset; eligible DB-02 only."
+        - "Theory: synchronous vs in-process vs queued processing; image/container, Dockerfile, process, network and volume."
+        - "Code: supplied Node/TypeScript API and worker entrypoints, Dockerfile and Compose excerpt; build/runtime separation, service DNS, startup vs readiness."
+        - "Architecture: compare alternatives against commercial latency, durability, cost and team requirements; StoryMe documented context vs hypothetical simplified workflow; immediate and conditional 3–6 month consequences."
+        - "Guided clarification: one question at a time; no independent grading."
+      activity_minutes:
+        sql: 30
+        theory_and_mechanisms: 45
+        code_reading_and_best_practices: 60
+        architecture_and_failure_reasoning: 30
+        guided_questions: 15
+      expected_output: "Annotated API/worker/container request path and decision record."
+      status: "IN_PROGRESS"
     -
       day: 2
-      planned_minutes: 120
+      date: "2026-12-15"
+      planned_minutes: 180
       role: "C"
       task_ids:
-        - "S03-T03"
-      focus: "Backend patterns and business logic"
+        - "S04-T03"
+      focus: "Redis, BullMQ, workers and backend microarchitecture"
       agenda:
-        - "25 min: constructor/factory DI and composition root without NestJS"
-        - "25 min: Repository and Service Layer"
-        - "20 min: domain model, entity and value object only where useful"
-        - "35 min: CreateOrder use case, stock and price rules, failure paths"
-        - "15 min: RDS PostgreSQL placement and responsibility"
-      expected_output: "One use-case design with explicit invariants and dependencies."
-      status: "COMPLETED"
+        - "SQL: eligible read-only reporting query; avoid blocked JOIN/COUNT root and standalone retest."
+        - "Theory: queue producer, job lifecycle, worker concurrency, bounded retries/backoff and result/status retention."
+        - "Code: supplied processor, producer and status contract, composition root and retryable vs permanent error handling; compare design variants."
+        - "Architecture: duplicate execution, idempotent deterministic result and failure/recovery assumptions; no outbox or blocked transaction implementation exercise."
+        - "Guided clarification: resolve new relevant questions only; preserve historical attempts."
+      activity_minutes:
+        sql: 30
+        theory_and_mechanisms: 45
+        code_reading_and_best_practices: 60
+        architecture_and_failure_reasoning: 30
+        guided_questions: 15
+      expected_output: "Annotated queue and worker flow, retry policy and limitations."
+      status: "PENDING"
     -
       day: 3
-      planned_minutes: 120
+      date: "2026-12-16"
+      planned_minutes: 180
       role: "C"
       task_ids:
-        - "S03-T04"
-      focus: "Consistency and reliability"
+        - "S04-T04"
+      focus: "AWS and deployment architecture"
       agenda:
-        - "5 min maximum: disposable PostgreSQL runtime preflight for separately bounded G pilot"
-        - "35 min maximum: conditional DB-01 execution-first pilot including one independent D transfer and evidence; stop if unavailable or failed"
-        - "30 min: transaction boundary/UoW/rollback design, code reading only while gates unresolved"
-        - "25 min: idempotency and duplicate requests at design level"
-        - "25 min: SQS and asynchronous order processing; conceptual only"
-      expected_output: "Pilot result separately recorded; candidate consistency design, not proven database correctness. If pilot stops, leave unused budget or use unrelated architecture discussion, never repeated SQL quiz."
-      status: "COMPLETED"
+        - "SQL: eligible DB-02 indexes and query-plan interpretation on supplied example; predicted output labelled."
+        - "Theory: ECS/Fargate, EC2, ECR, ElastiCache, ALB, VPC, IAM, CloudWatch and S3 in context."
+        - "Code: inspect supplied Compose and illustrative task/service configuration; environment/secrets and independent scaling; no deployment commands required."
+        - "Architecture: compare retaining BullMQ with managed Redis vs replacing queue adapter with SQS at design level; no reopening blocked SQS lifecycle/lease exit. Verify service claims against official AWS docs."
+        - "Guided clarification: choose trade-offs, conditional 3–6 month evolution."
+      activity_minutes:
+        sql: 30
+        theory_and_mechanisms: 45
+        code_reading_and_best_practices: 60
+        architecture_and_failure_reasoning: 30
+        guided_questions: 15
+      expected_output: "Conceptual local-to-AWS deployment map and trade-off record."
+      status: "PENDING"
     -
       day: 4
-      planned_minutes: 120
+      date: "2026-12-17"
+      planned_minutes: 180
       role: "C"
       task_ids:
-        - "S03-T05"
-      focus: "Production backend and AWS architecture"
+        - "S04-T05"
+      focus: "Production reliability and full-stack integration"
       agenda:
-        - "20 min: Node process lifecycle and graceful shutdown; no repeat of blocked I/O/CPU course"
-        - "20 min: centralized errors and logging in a new Express context"
-        - "25 min: business-rule tests and failure scenarios, committed-state verification gated"
-        - "40 min: VPC, ALB, ECS/Fargate, RDS, IAM and CloudWatch as one deployment diagram"
-        - "15 min: defend one decision with context/risk/alternative/test"
-      expected_output: "Conceptual deployment design and failure reasoning; no cloud provisioning."
-      status: "COMPLETED"
+        - "SQL: eligible read-only analytics or pagination."
+        - "Theory: health/readiness, shutdown, timeout, queue backlog and observability; do not reopen blocked runtime or cancellation drills."
+        - "Code: supplied status polling React/Next.js and API examples, bounded polling, error states, worker logs and tests of deterministic processor; no blocked DB committed-state test."
+        - "Architecture: failure scenarios, retry budgets, independent scaling and operational signals; relate to one commercial context and documented project behavior."
+        - "Guided clarification: review assumptions and consequences."
+      activity_minutes:
+        sql: 30
+        theory_and_mechanisms: 45
+        code_reading_and_best_practices: 60
+        architecture_and_failure_reasoning: 30
+        guided_questions: 15
+      expected_output: "Status integration and failure/observability walkthrough."
+      status: "PENDING"
     -
       day: 5
-      planned_minutes: 120
-      role: "D"
+      date: "2026-12-18"
+      planned_minutes: 180
+      role: "C"
       task_ids:
-        - "S03-T06"
-      focus: "Independent review"
+        - "S04-T06"
+      focus: "Integrated architecture and code walkthrough"
       agenda:
-        - "30 min: integrated architecture review"
-        - "25 min: AWS deployment decisions"
-        - "60 min: D independent novel scenarios, no initial hints"
-        - "5 min: evidence checkpoint; A closure separately if needed"
-      expected_output: "Independent scoped assessment; record unpassed/deferred criteria, no automatic competency changes."
-      status: "COMPLETED"
-      actual_focus: "Next.js full-stack guided study and same-session conceptual assessment, 90 minutes; learner-approved substitution; original formal D review not conducted."
+        - "SQL: new eligible DB-02 read-only reporting example."
+        - "Theory: consolidate workflow, requirements, boundaries and operational trade-offs without restarting prior courses."
+        - "Code: end-to-end supplied excerpts, compare simple vs more complex alternatives and identify verification gaps."
+        - "Architecture: integrate microarchitecture with global deployment, immediate vs conditional 3–6 month consequences and measurable evolution triggers."
+        - "Guided clarification: prepare scope for Saturday, no independent weekday assessment."
+      activity_minutes:
+        sql: 30
+        theory_and_mechanisms: 45
+        code_reading_and_best_practices: 60
+        architecture_and_failure_reasoning: 30
+        guided_questions: 15
+      expected_output: "One integrated annotated design and learning-coverage summary."
+      status: "PENDING"
   tasks:
     -
-      task_id: "S03-T01"
+      task_id: "S04-T01"
       owner_role: "A"
-      description: "Approved scope and handoff"
+      description: "Approved scope and activation"
       dependency_ids: []
       planned_minutes: null
       actual_minutes: null
       status: "COMPLETED"
       evidence_refs:
-        - "EVT-S03-PLAN-0001"
+        - "EVT-S04-PLAN-0001"
     -
-      task_id: "S03-T02"
+      task_id: "S04-T02"
       owner_role: "C"
-      description: "Architecture and Express foundations"
+      description: "Docker and background-processing architecture"
       dependency_ids:
-        - "S03-T01"
-      planned_minutes: 120
-      actual_minutes: 120
-      status: "COMPLETED"
-      evidence_refs: ["EVT-S03-DAY1-0001", "interview-lab/reports/S03_DAY1.md"]
+        - "S04-T01"
+      planned_minutes: 180
+      actual_minutes: null
+      status: "IN_PROGRESS"
+      evidence_refs: []
     -
-      task_id: "S03-T03"
+      task_id: "S04-T03"
       owner_role: "C"
-      description: "Backend patterns and business logic"
+      description: "Redis, BullMQ, workers and backend microarchitecture"
       dependency_ids:
-        - "S03-T02"
-      planned_minutes: 120
-      actual_minutes: 120
-      status: "COMPLETED"
-      evidence_refs: ["EVT-S03-DAY2-0001", "interview-lab/reports/S03_DAY2.md"]
+        - "S04-T02"
+      planned_minutes: 180
+      actual_minutes: null
+      status: "PENDING"
+      evidence_refs: []
     -
-      task_id: "S03-T04"
+      task_id: "S04-T04"
       owner_role: "C"
-      description: "Consistency and reliability"
+      description: "AWS and deployment architecture"
       dependency_ids:
-        - "S03-T03"
-      planned_minutes: 120
-      actual_minutes: 120
-      status: "COMPLETED"
-      evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
+        - "S04-T03"
+      planned_minutes: 180
+      actual_minutes: null
+      status: "PENDING"
+      evidence_refs: []
     -
-      task_id: "S03-T05"
+      task_id: "S04-T05"
       owner_role: "C"
-      description: "Production backend and AWS architecture"
+      description: "Production reliability and full-stack integration"
       dependency_ids:
-        - "S03-T04"
-      planned_minutes: 120
-      actual_minutes: 120
-      status: "COMPLETED"
-      evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
+        - "S04-T04"
+      planned_minutes: 180
+      actual_minutes: null
+      status: "PENDING"
+      evidence_refs: []
     -
-      task_id: "S03-T06"
+      task_id: "S04-T06"
+      owner_role: "C"
+      description: "Integrated architecture and code walkthrough"
+      dependency_ids:
+        - "S04-T05"
+      planned_minutes: 180
+      actual_minutes: null
+      status: "PENDING"
+      evidence_refs: []
+    -
+      task_id: "S04-T07"
       owner_role: "D"
-      description: "Independent review"
+      description: "Independent Saturday conceptual review Dec 19; outside weekday budget"
       dependency_ids:
-        - "S03-T05"
-      planned_minutes: 120
-      actual_minutes: 90
-      status: "COMPLETED"
-      evidence_refs: ["EVT-NEXTJS-20261212-0001", "EVT-BACKEND-DIAG-20261213-0001", "EVT-S03-CLOSE-0001"]
-      actual_scope: "Day 5 learning substituted by C Next.js study; original independent review omitted by learner; separate D diagnostic outside sprint, no acceptance passes."
+        - "S04-T06"
+      planned_minutes: null
+      actual_minutes: null
+      status: "PENDING"
+      evidence_refs: []
   acceptance_criteria:
     -
-      criterion_id: "S03-AC01"
+      criterion_id: "S04-AC01"
       skill_ids:
         - "ARCH-01"
-        - "BE-03"
+        - "ARCH-02"
       critical: true
-      description: "Assign HTTP, application, domain and persistence responsibilities and defend dependency direction in an unfamiliar example."
-      test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
+      description: "Explain a novel asynchronous content-processing scenario, compare synchronous/in-process/durable queue options, justify boundaries and trade-offs; no blocked layer-ownership exit."
+      test_method: "Saturday D unseen conceptual/code-reading scenario, no initial hints, minimum 8/10 and no critical error. Scoped L2 maximum; if gate overlaps blocked root defer and record, never repeat."
+      status: "PENDING"
       score_out_of_10: null
       evidence_refs: []
     -
-      criterion_id: "S03-AC02"
+      criterion_id: "S04-AC02"
       skill_ids:
-        - "BE-04"
-      critical: false
-      description: "Trace Express middleware/router/controller and actual escaping error/HTTP result in unseen code; not a repeated NestJS correction."
-      test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
-      score_out_of_10: null
-      evidence_refs: []
-    -
-      criterion_id: "S03-AC03"
-      skill_ids:
-        - "BE-03"
+        - "OPS-01"
       critical: true
-      description: "Explain a new order-use-case invariant, rule ownership and proportionate pattern choice without hints."
-      test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
+      description: "Read unfamiliar Dockerfile/Compose excerpts, predict image/container/network/readiness behavior and identify a configuration risk; no claim of actual launch."
+      test_method: "Saturday D unseen conceptual/code-reading scenario, no initial hints, minimum 8/10 and no critical error. Scoped L2 maximum; if gate overlaps blocked root defer and record, never repeat."
+      status: "PENDING"
       score_out_of_10: null
       evidence_refs: []
     -
-      criterion_id: "S03-AC04"
+      criterion_id: "S04-AC03"
       skill_ids:
-        - "DB-03"
-        - "BE-07"
+        - "BE-06"
       critical: true
-      description: "Predict exact committed state on success and failure and specify assertions. DEFER unless DB-01 pilot passes and G confirms relevant DB-03/BE-07 prerequisite eligibility; no automatic removal of other gates. Actual PostgreSQL execution required for any database-correctness claim."
-      test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "DEFERRED"
+      description: "Trace supplied BullMQ producer/worker/status code and reason about bounded retries and duplicate side effects in a novel eligible scenario; no blocked SQS lease/lifecycle reassessment."
+      test_method: "Saturday D unseen conceptual/code-reading scenario, no initial hints, minimum 8/10 and no critical error. Scoped L2 maximum; if gate overlaps blocked root defer and record, never repeat."
+      status: "PENDING"
       score_out_of_10: null
       evidence_refs: []
     -
-      criterion_id: "S03-AC05"
-      skill_ids:
-        - "BE-01"
-      critical: false
-      description: "Explain Node process lifecycle and safe graceful shutdown in a new scenario; no reassessment of blocked I/O/CPU or cancellation."
-      test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
-      score_out_of_10: null
-      evidence_refs: []
-    -
-      criterion_id: "S03-AC06"
+      criterion_id: "S04-AC04"
       skill_ids:
         - "OPS-03"
+        - "OPS-02"
       critical: false
-      description: "Defend a basic AWS deployment design for the order service, service responsibilities, network/security boundaries and one operational trade-off."
-      test_method: "D independent unseen case, no initial hints, minimum 8/10 and no critical error; scoped L2 maximum for planned format."
-      status: "DEFERRED" # Not assessed under original contract; learner omitted formal review.
+      description: "Defend a conceptual AWS deployment, service responsibilities, security/networking, scaling and an alternative; no cloud provisioning evidence."
+      test_method: "Saturday D unseen conceptual/code-reading scenario, no initial hints, minimum 8/10 and no critical error. Scoped L2 maximum; if gate overlaps blocked root defer and record, never repeat."
+      status: "PENDING"
       score_out_of_10: null
       evidence_refs: []
-  conditional_pilot:
-    pilot_id: "P-DB01-S03"
-    source_event: "EVT-S02-GVALID-0001"
-    day: 3
-    budget_minutes: 40
-    preflight_max_minutes: 5
-    status: "NOT_RUN"
-    runtime_verified: false
-    scope: "One tiny parent/child schema, mandatory FK ownership, exact row-state prediction. Real disposable PostgreSQL with resettable fixture. No NestJS/concurrency/extra topics."
-    method: "Predict -> Execute -> Observe -> Explain; one worked example valid/invalid child insertion; D one unfamiliar transfer, prediction before execution, no initial hints."
-    exit: "8/10 minimum, correct FK direction, operation outcome and exact final rows, all critical predictions correct. Record SQL, rows/error, initial answer, assistance, execution ownership and actual minutes. Scoped L2 maximum pending G validation."
-    stop: "If runtime unavailable within 5 minutes mark NOT_RUN and stop. If independent transfer fails retain BLOCKED and stop. No simulated substitute, quiz loop or second transfer. Return to G for frontend-oriented strategic objective. Pass does not remove other gates."
-    history: "Two prior DB-01 corrections preserved, S02 exit consumed; this is separately approved G changed-method pilot, not another S02 exit."
+    -
+      criterion_id: "S04-AC05"
+      skill_ids:
+        - "OPS-05"
+        - "FE-03"
+      critical: true
+      description: "Explain a novel worker failure/status integration scenario, observable signals, user-visible behavior and recovery limitations; no blocked transaction/committed-state or cancellation exit."
+      test_method: "Saturday D unseen conceptual/code-reading scenario, no initial hints, minimum 8/10 and no critical error. Scoped L2 maximum; if gate overlaps blocked root defer and record, never repeat."
+      status: "PENDING"
+      score_out_of_10: null
+      evidence_refs: []
+    -
+      criterion_id: "S04-AC06"
+      skill_ids:
+        - "DB-02"
+      critical: false
+      description: "Interpret or explain a novel eligible read-only reporting query or plan without hints; exclude previously blocked roots and do not repeat already verified standalone L2 check."
+      test_method: "Saturday D unseen conceptual/code-reading scenario, no initial hints, minimum 8/10 and no critical error. Scoped L2 maximum; if gate overlaps blocked root defer and record, never repeat."
+      status: "PENDING"
+      score_out_of_10: null
+      evidence_refs: []
+  guided_coverage:
+    planned_days: 5
+    completed_days: 0
+    planned_minutes: 900
     actual_minutes: null
-    evidence_refs: ["EVT-S03-DAY3-0001", "interview-lab/reports/S03_DAY3.md"]
+    independent_weekday_checks: 0
+  runtime_evidence:
+    required: false
+    status: "NOT_ASSESSED"
+    actual_execution: null
   risks:
     -
-      risk_id: "S03-R01"
-      scenario: "Scope expands into another broad backend course."
-      mitigation: "One order design, contextual patterns, short AWS blocks; cut extra topics, not criteria."
+      risk_id: "S04-R01"
+      scenario: "Guided recognition mistaken for independent mastery."
+      mitigation: "Separate coverage and Saturday independent acceptance; no L3+ or runtime claims."
       status: "OPEN"
     -
-      risk_id: "S03-R02"
-      scenario: "No actual PostgreSQL runtime or failed transfer."
-      mitigation: "Pilot stopped NOT_RUN; G review required; no repeated drill, AC04 remains deferred."
+      risk_id: "S04-R02"
+      scenario: "Scope expands into broad platform course or repeats blocked roots."
+      mitigation: "One workflow, short relevant alternatives, stop after historical limits; G eligibility required."
       status: "OPEN"
     -
-      risk_id: "S03-R03"
-      scenario: "False production consistency or AWS deployment claim."
-      mitigation: "Separate predictions/design from executed evidence; no provisioning."
+      risk_id: "S04-R03"
+      scenario: "Hypothetical architecture or vendor guarantees presented as implemented."
+      mitigation: "Verify documentation, distinguish source evidence and candidate examples; no deployment claims."
       status: "OPEN"
   deferred_work:
     -
-      task_id: "S03-AC04"
-      reason: "Existing DB-01, transaction visibility and committed-state assertion blockers; conditional gate."
-      risk: "Database consistency unverified."
-      follow_up: "G review and eligible independent verification only."
+      task_id: "S03-H02"
+      reason: "Historical DB prerequisite gate unresolved."
+      risk: "DB consistency unverified."
+      follow_up: "G eligibility decision only; no repeated pilot."
     -
-      task_id: "S04-AWS"
-      reason: "Future AWS continuation proposal, not approved sprint."
-      risk: "No hands-on cloud evidence."
-      follow_up: "G review: S3, SQS/DLQ, SNS, ECR, CI/CD, Secrets Manager, outbox; later Lambda, API Gateway, DynamoDB, EventBridge, Auto Scaling, ElastiCache, EKS as justified."
-    -
-      task_id: "S03-IMPLEMENTATION"
-      reason: "Guided architecture/code-reading format."
-      risk: "No independent implementation evidence."
-      follow_up: "Separate approval."
+      task_id: "S04-IMPLEMENTATION"
+      reason: "Revised guided format supersedes executable proposal before activation."
+      risk: "Implementation and runtime verification not assessed."
+      follow_up: "Separate learner approval if desired."
   architecture_decision_refs: []
   pending_handoffs:
     -
-      handoff_id: "S03-H01"
+      handoff_id: "S04-H01"
       source_role: "A"
       destination_role_or_project: "C"
-      subject_id: "S03-T02"
-      reason: "Start approved Day 1"
-      requested_action: "Recover current GitHub plan, confirm actual start/time, teach one Express order flow with supplied code and AWS comparison; preserve gates."
-      exit_criteria: "Annotated request path, responsibility reasoning, observed vs predicted evidence and confirmed minutes."
-      status: "COMPLETED"
-    -
-      handoff_id: "S03-H02"
-      source_role: "C"
-      destination_role_or_project: "G"
-      subject_id: "P-DB01-S03"
-      reason: "Conditional pilot NOT_RUN; DB-01 remains BLOCKED."
-      requested_action: "Review EVT-S03-DAY3-0001 and interview-lab/reports/S03_DAY3.md; choose frontend-oriented strategic recommendation before additional prerequisite work. No repeat pilot or simulated substitute."
-      exit_criteria: "Explicit G decision preserving DB-01, DB-03, BE-07 gates; unrelated approved Day 4/5 may proceed."
+      subject_id: "S04-T02"
+      reason: "Begin approved Day 1"
+      requested_action: "Recover current plan; guide Docker and background-processing architecture using one workflow; record actual time and guided coverage, no independent grading."
+      exit_criteria: "Annotated request/container path, alternatives and limitations; meaningful checkpoint."
       status: "PENDING"
     -
-      handoff_id: "S03-H03"
-      source_role: "C"
+      handoff_id: "S04-H02"
+      source_role: "A"
       destination_role_or_project: "D"
-      subject_id: "S03-T06"
-      reason: "Guided Day 4 complete; independent review due."
-      requested_action: "Read EVT-S03-DAY4-0001 and interview-lab/reports/S03_DAY4.md; assess eligible AC01/02/03/05/06 using novel scenarios, no initial hints, scoped L2 maximum. AC04 deferred; no DB pilot retry."
-      exit_criteria: "Record initial answers, assistance, scores, critical errors, evidence and actual minutes; A closure and G validation separately."
-      status: "COMPLETED" # Administratively reconciled; formal D review omitted, no acceptance passed.
+      subject_id: "S04-T07"
+      reason: "Saturday independent review"
+      requested_action: "After weekday completion, agree duration and assess eligible novel scenarios, preserve gates."
+      exit_criteria: "Report criterion scores/status, assistance, evidence and actual review minutes separately."
+      status: "PENDING"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
     delivery_percent: 0
     critical_criteria_failed: 0
-    critical_criteria_deferred: 3 # AC04 gated; AC01/03 not assessed, not scored.
     independent_checks_completed: 0
     verified_skill_changes: []
-  exit_condition: "D independently checks eligible criteria at 8/10 minimum and no critical errors. COMPLETE only all six pass; deferred remains unpassed in denominator. Record pilot separately, preserve old gaps; no automatic L3+ or canonical promotion. A closes, G validates and reviews AWS continuation."
+  exit_condition: "Close weekday learning coverage separately on Dec 18; independent conceptual acceptance on Dec 19 after D review. COMPLETE only all six criteria pass; otherwise PARTIAL/NOT_DELIVERED as appropriate; unassessed/deferred remain unpassed. No retroactive implementation evidence or automatic canonical changes. A closes, G validates eligible evidence."
   review:
-    delivery_outcome: "NOT_DELIVERED"
-    learning_phase: "COMPLETED"
-    days_completed: 5
-    formal_review: "OMITTED_BY_LEARNER"
-    independent_mock_result: "Separate Dec 13 diagnostic 175/290; not formal S03 acceptance."
-    unresolved_critical_risks: ["Database correctness and committed-state assertions unverified", "Layer ownership and rule defense not independently accepted", "PostgreSQL pilot NOT_RUN"]
-    next_sprint_recommendation: "S04 proposed for Dec 14; methodology and scope pending learner approval."
-    report_ref: "interview-lab/reports/S03.md"
+    delivery_outcome: null
+    independent_mock_result: null
+    unresolved_critical_risks: []
+    next_sprint_recommendation: null
+    report_ref: null
     sync_to_global:
-      status: "PENDING"
-      event_ids: ["EVT-S03-CLOSE-0001", "EVT-BACKEND-DIAG-20261213-0001"]
+      status: "NOT_REQUIRED"
+      event_ids: []
   last_checkpoint:
-    completed_task_id: "S03-T06"
+    completed_task_id: "S04-T01"
     evidence_refs:
-      - "EVT-S03-DAY4-0001"
-      - "interview-lab/reports/S03_DAY4.md"
-      - "EVT-NEXTJS-20261212-0001"
-      - "EVT-BACKEND-DIAG-20261213-0001"
-      - "interview-lab/reports/S03.md"
-    next_action: "Learning phase closed at learner request. G reviews methodology and evidence; S03-H02 gates remain. A awaits approved S04 scope; no start."
-    event_id: "EVT-S03-CLOSE-0001"
+      - "EVT-S04-PLAN-0001"
+      - "EVT-S04-LEARNING-FORMAT-0001"
+    next_action: "C backend_2 starts guided Day 1 S04-T02; actual learning minutes not yet known."
+    event_id: "EVT-S04-PLAN-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -755,6 +772,7 @@ active_sprint:
       independent_exit_test: "Defend measurable evolution triggers and alternatives."
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
+
 
 planning_defaults:
   cadence_days: 5
