@@ -1,9 +1,9 @@
 # Current Interview Lab sprint snapshot. S04 Day 1 guided coverage complete; 120 learner-confirmed minutes.
 schema_version: "1.0.0"
-state_version: "0.7.2"
+state_version: "0.7.3"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-DAY1-COMPLETE-0001
+last_applied_event_id: EVT-S04-DAY1-GUIDED-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -31,6 +31,7 @@ applied_event_ids:
   - EVT-S04-PLAN-0001
   - EVT-S04-DAY1-PAUSE-0001
   - EVT-S04-DAY1-COMPLETE-0001
+  - EVT-S04-DAY1-GUIDED-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -324,7 +325,7 @@ active_sprint:
       planned_minutes: 180
       actual_minutes: 120
       status: "COMPLETED"
-      evidence_refs: ["EVT-S04-DAY1-PAUSE-0001", "EVT-S04-DAY1-COMPLETE-0001"]
+      evidence_refs: ["EVT-S04-DAY1-PAUSE-0001", "EVT-S04-DAY1-COMPLETE-0001", "EVT-S04-DAY1-GUIDED-0001"]
     -
       task_id: "S04-T03"
       owner_role: "C"
@@ -450,8 +451,19 @@ active_sprint:
       partial_block: null
       status: COMPLETED
       completed_date: "2026-12-16"
-      coverage_ref: "EVT-S04-DAY1-COMPLETE-0001"
+      coverage_ref: "EVT-S04-DAY1-GUIDED-0001"
       actual_block_minutes: null
+      study_mode: "INTERACTIVE_GUIDED_CODE_READING; same 60 minutes previously booked; PDF no longer used for continuation"
+      guided_review:
+        evidence_ref: "EVT-S04-DAY1-GUIDED-0001"
+        score: 17
+        max_score: 27
+        sample_percent: 63
+        question_count: 9
+        correct_core_or_direction: 7
+        method: "Retrospective guided initial-response rating, 0–3 per question; not independent mastery or total-topic understanding."
+        strengths: ["Worker-offline acceptance", "Provider bottleneck and rate limiting", "S3 / presigned download direction", "Frontend status resilience"]
+        review_gaps: ["Redis command versus reconnect limits", "Compose CMD override (2 corrections; local limit exhausted)", "Persistence recovery limitations", "Disk vs RAM and shared artifact storage", "ALB vs queue and worker lifecycle"]
   runtime_evidence:
     required: false
     status: "NOT_ASSESSED"
@@ -527,8 +539,9 @@ active_sprint:
       - "EVT-S04-LEARNING-FORMAT-0001"
       - "EVT-S04-DAY1-PAUSE-0001"
       - "EVT-S04-DAY1-COMPLETE-0001"
+      - "EVT-S04-DAY1-GUIDED-0001"
     next_action: "C starts S04-T03 (Day 2 Redis, BullMQ, workers and backend microarchitecture) at next available session; reconcile remaining calendar and budget with A/learner. Day 1 coverage complete at 120/180 minutes; no replay solely to fill time. Preserve historical gates."
-    event_id: "EVT-S04-DAY1-COMPLETE-0001"
+    event_id: "EVT-S04-DAY1-GUIDED-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -794,6 +807,28 @@ active_sprint:
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S03-DAY4-0001", "interview-lab/reports/S03_DAY4.md"]
 
+    -
+      gap_id: "GAP-S04-COMPOSE-CMD"
+      skill_id: "OPS-01"
+      root_cause: "Could not identify Compose command override of image CMD after prior explanation."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Local same-root correction budget exhausted; no repeated drill this sprint. D/G eligibility for any later independent check."
+      independent_exit_test: "Novel eligible configuration trace only after coordinated review; no same-root repeat in S04."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S04-DAY1-PAUSE-0001", "EVT-S04-DAY1-GUIDED-0001"]
+    -
+      gap_id: "GAP-S04-WORKER-ALB"
+      skill_id: "OPS-03"
+      root_cause: "Conflated long-running queue consumer with one-off container task and proposed HTTP ALB for background work."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One explanation provided; retain for later eligible novel review; no broad repeat course."
+      independent_exit_test: "Identify ingress and background delivery boundaries in a new scenario if eligible."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY1-GUIDED-0001"]
 
 planning_defaults:
   cadence_days: 5
