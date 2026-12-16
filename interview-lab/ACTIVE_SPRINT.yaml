@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 guided format activated; Day 1 paused after 60 learner-confirmed minutes.
+# Current Interview Lab sprint snapshot. S04 Day 1 guided coverage complete; 120 learner-confirmed minutes.
 schema_version: "1.0.0"
-state_version: "0.7.1"
+state_version: "0.7.2"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-DAY1-PAUSE-0001
+last_applied_event_id: EVT-S04-DAY1-COMPLETE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -30,6 +30,7 @@ applied_event_ids:
   - EVT-S03-CLOSE-0001
   - EVT-S04-PLAN-0001
   - EVT-S04-DAY1-PAUSE-0001
+  - EVT-S04-DAY1-COMPLETE-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -43,7 +44,7 @@ active_sprint:
   planned_end_date: "2026-12-18"
   approval_date: "2026-12-14"
   closed_at: null
-  current_day: 1
+  current_day: 2
   project_ref: "AlexTikhon/ai-agent_StoryMe (documented architectural context only; no modification)"
   business_context: "Illustrative commercial AI content generation: accept a long-running document/book generation request, process it asynchronously with deterministic mock work in supplied examples, expose progress and result, and reason about retry, deployment and failures."
   objective: "Explain one bounded background workflow from API through queue/worker to client status and conceptual AWS infrastructure, with annotated supplied code and realistic alternatives."
@@ -174,7 +175,7 @@ active_sprint:
       expected_output: "Saturday independent conceptual review; no mandatory coding; duration to agree."
   time_budget:
     planned_minutes: 900
-    actual_logged_minutes: 60
+    actual_logged_minutes: 120
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -185,6 +186,11 @@ active_sprint:
         minutes: 60
         task_id: "S04-T02"
         event_id: "EVT-S04-DAY1-PAUSE-0001"
+      - date: "2026-12-16"
+        domain: null
+        minutes: 60
+        task_id: "S04-T02"
+        event_id: "EVT-S04-DAY1-COMPLETE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
   daily_plan:
@@ -209,7 +215,7 @@ active_sprint:
         architecture_and_failure_reasoning: 30
         guided_questions: 15
       expected_output: "Annotated API/worker/container request path and decision record."
-      status: "IN_PROGRESS"
+      status: "COMPLETED"
     -
       day: 2
       date: "2026-12-15"
@@ -316,9 +322,9 @@ active_sprint:
       dependency_ids:
         - "S04-T01"
       planned_minutes: 180
-      actual_minutes: 60
-      status: "IN_PROGRESS"
-      evidence_refs: ["EVT-S04-DAY1-PAUSE-0001"]
+      actual_minutes: 120
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S04-DAY1-PAUSE-0001", "EVT-S04-DAY1-COMPLETE-0001"]
     -
       task_id: "S04-T03"
       owner_role: "C"
@@ -435,16 +441,16 @@ active_sprint:
       evidence_refs: []
   guided_coverage:
     planned_days: 5
-    completed_days: 0
+    completed_days: 1
     planned_minutes: 900
-    actual_minutes: 60
+    actual_minutes: 120
     independent_weekday_checks: 0
     day_1_checkpoint:
-      completed_blocks: [1, 2]
-      partial_block: 3
-      status: PAUSED
-      resume_date: "2026-12-15"
-      coverage_ref: "EVT-S04-DAY1-PAUSE-0001"
+      completed_blocks: [1, 2, 3, 4, 5]
+      partial_block: null
+      status: COMPLETED
+      completed_date: "2026-12-16"
+      coverage_ref: "EVT-S04-DAY1-COMPLETE-0001"
       actual_block_minutes: null
   runtime_evidence:
     required: false
@@ -487,7 +493,7 @@ active_sprint:
       reason: "Begin approved Day 1"
       requested_action: "Recover current plan; guide Docker and background-processing architecture using one workflow; record actual time and guided coverage, no independent grading."
       exit_criteria: "Annotated request/container path, alternatives and limitations; meaningful checkpoint."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       handoff_id: "S04-H02"
       source_role: "A"
@@ -515,13 +521,14 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S04-T01"
+    completed_task_id: "S04-T02"
     evidence_refs:
       - "EVT-S04-PLAN-0001"
       - "EVT-S04-LEARNING-FORMAT-0001"
       - "EVT-S04-DAY1-PAUSE-0001"
-    next_action: "Resume Day 1 Block 3 on Dec 15 at pending Redis producer versus worker connection question; complete API/worker entrypoints, multi-stage Dockerfile, Compose, then Blocks 4–5. Reconcile remaining schedule; no day completion yet."
-    event_id: "EVT-S04-DAY1-PAUSE-0001"
+      - "EVT-S04-DAY1-COMPLETE-0001"
+    next_action: "C starts S04-T03 (Day 2 Redis, BullMQ, workers and backend microarchitecture) at next available session; reconcile remaining calendar and budget with A/learner. Day 1 coverage complete at 120/180 minutes; no replay solely to fill time. Preserve historical gates."
+    event_id: "EVT-S04-DAY1-COMPLETE-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
