@@ -1,10 +1,10 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.46`  
+**Snapshot version:** `0.1.47`  
 **Status:** `SPRINT_IN_PROGRESS` — S04 guided Day 1 coverage complete; Day 2 pending
-**Last verified checkpoint:** S04 Day 1 Blocks 1–5 covered (learner-confirmed); 120 total minutes, no independent checks
-**Last event applied:** `EVT-S04-DAY1-COMPLETE-0001` (sequence 40)
-**Log checkpoint:** line 40; inspect only subsequent lines for pending events during recovery.  
+**Last verified checkpoint:** S04 Day 1 Blocks 1–5 complete; 120 total minutes, interactive guided sample 17/27, no independent checks
+**Last event applied:** `EVT-S04-DAY1-GUIDED-0001` (sequence 41)
+**Log checkpoint:** line 41; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `S04` — IN_PROGRESS, Dec 14–18; 900 planned minutes, 120 confirmed; independent review Dec 19 outside budget
 **Next action:** C starts S04-T03 (Day 2 — Redis, BullMQ, workers and backend microarchitecture) next available session; reconcile remaining schedule with A/learner; preserve historical gates.
 
@@ -66,7 +66,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
 | Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
 | S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 40 events, latest EVT-S04-DAY1-COMPLETE-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 41 events, latest EVT-S04-DAY1-GUIDED-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -106,6 +106,7 @@ These are planning decisions, **not evidence of technical mastery**.
 - **S04:** Guided conceptual workflow activated under section 14; 900 minutes planned, 1/5 guided days completed, 120 confirmed minutes, 0/6 acceptance pending Saturday review. No executable delivery required; no app changes or paid cloud. S03-H02 and all prior blockers retained.
 - **S04 Day 1 partial checkpoint:** 60 learner-confirmed minutes on Dec 14 (earlier 30 included); Blocks 1–2 guided coverage complete, Block 3 partial. Per-block/domain time unknown. No runtime, independent checks or canonical changes. Historical confirmed minimum increases to 1585 minutes; Wipro estimate separate. Primary documentation verification and StoryMe comparison pending. Resume Dec 15 without restarting; 120 minutes against Day 1 budget remain, schedule not yet revised. Event EVT-S04-DAY1-PAUSE-0001.
 - **S04 Day 1 completion:** On Dec 16 learner confirmed another 60 minutes and coverage of all remaining Blocks 3–5 using supplied offline guide (no tests, code writing or runtime). Day 1 total 120/180 minutes, all five blocks covered; 60 minutes under planned budget. Primary technical docs and StoryMe README/case study consulted during guide preparation; supplied examples hypothetical and not executed. No new correction attempts, independent evidence or canonical changes. Confirmed historical minimum 1645 minutes (Wipro estimate separate); sprint 120/900 minutes, 780 minutes against original budget. Event EVT-S04-DAY1-COMPLETE-0001.
+- **S04 Day 1 interactive review:** Learner clarified the Dec 16 60 minutes already logged in event 40 were for this interactive continuation, not a second additional session. PDF superseded as study modality. Retrospective guided sample: 17/27 (63%, 9 initial responses, 7/9 correct core/direction; equal 0–3 rubric, not mastery or readiness). Strengths: queue acceptance, provider bottleneck, S3/presigned URLs, frontend error/status distinction. Gaps: Compose command override (2 corrections, local limit exhausted), ALB vs worker lifecycle, Redis persistence/reconnect nuances. All five blocks covered; 120/900 actual minutes unchanged; no independent evidence, runtime or canonical changes. Event EVT-S04-DAY1-GUIDED-0001.
 - **Next action:** C starts Day 2 S04-T03; reconcile dates and budget (original plan unchanged). D review Dec 19 separate, duration to agree.
 
 ## 6. Safety and update rules
