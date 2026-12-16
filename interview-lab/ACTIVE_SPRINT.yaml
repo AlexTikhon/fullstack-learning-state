@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 Day 1 guided coverage complete; 120 learner-confirmed minutes.
+# Current Interview Lab sprint snapshot. S04 Days 1–2 guided coverage complete; 240 learner-confirmed minutes.
 schema_version: "1.0.0"
-state_version: "0.7.3"
+state_version: "0.7.4"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-DAY1-GUIDED-0001
+last_applied_event_id: EVT-S04-DAY2-COMPLETE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -32,6 +32,7 @@ applied_event_ids:
   - EVT-S04-DAY1-PAUSE-0001
   - EVT-S04-DAY1-COMPLETE-0001
   - EVT-S04-DAY1-GUIDED-0001
+  - EVT-S04-DAY2-COMPLETE-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -45,7 +46,7 @@ active_sprint:
   planned_end_date: "2026-12-18"
   approval_date: "2026-12-14"
   closed_at: null
-  current_day: 2
+  current_day: 3
   project_ref: "AlexTikhon/ai-agent_StoryMe (documented architectural context only; no modification)"
   business_context: "Illustrative commercial AI content generation: accept a long-running document/book generation request, process it asynchronously with deterministic mock work in supplied examples, expose progress and result, and reason about retry, deployment and failures."
   objective: "Explain one bounded background workflow from API through queue/worker to client status and conceptual AWS infrastructure, with annotated supplied code and realistic alternatives."
@@ -176,7 +177,7 @@ active_sprint:
       expected_output: "Saturday independent conceptual review; no mandatory coding; duration to agree."
   time_budget:
     planned_minutes: 900
-    actual_logged_minutes: 120
+    actual_logged_minutes: 240
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -192,6 +193,11 @@ active_sprint:
         minutes: 60
         task_id: "S04-T02"
         event_id: "EVT-S04-DAY1-COMPLETE-0001"
+      - date: "2026-12-16"
+        domain: null
+        minutes: 120
+        task_id: "S04-T03"
+        event_id: "EVT-S04-DAY2-COMPLETE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
   daily_plan:
@@ -238,7 +244,7 @@ active_sprint:
         architecture_and_failure_reasoning: 30
         guided_questions: 15
       expected_output: "Annotated queue and worker flow, retry policy and limitations."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 3
       date: "2026-12-16"
@@ -333,9 +339,9 @@ active_sprint:
       dependency_ids:
         - "S04-T02"
       planned_minutes: 180
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 120
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S04-DAY2-COMPLETE-0001"]
     -
       task_id: "S04-T04"
       owner_role: "C"
@@ -442,9 +448,9 @@ active_sprint:
       evidence_refs: []
   guided_coverage:
     planned_days: 5
-    completed_days: 1
+    completed_days: 2
     planned_minutes: 900
-    actual_minutes: 120
+    actual_minutes: 240
     independent_weekday_checks: 0
     day_1_checkpoint:
       completed_blocks: [1, 2, 3, 4, 5]
@@ -464,6 +470,30 @@ active_sprint:
         method: "Retrospective guided initial-response rating, 0–3 per question; not independent mastery or total-topic understanding."
         strengths: ["Worker-offline acceptance", "Provider bottleneck and rate limiting", "S3 / presigned download direction", "Frontend status resilience"]
         review_gaps: ["Redis command versus reconnect limits", "Compose CMD override (2 corrections; local limit exhausted)", "Persistence recovery limitations", "Disk vs RAM and shared artifact storage", "ALB vs queue and worker lifecycle"]
+    day_2_checkpoint:
+      completed_blocks: [1, 2, 3, 4, 5]
+      status: COMPLETED
+      completed_date: "2026-12-16"
+      coverage_ref: "EVT-S04-DAY2-COMPLETE-0001"
+      actual_minutes: 120
+      actual_block_minutes: null
+      main_round_minutes: 60
+      advanced_round_minutes: 60
+      guided_review:
+        evidence_ref: "EVT-S04-DAY2-COMPLETE-0001"
+        main_score: 20
+        main_max_score: 24
+        main_percent: 83
+        advanced_score: 6
+        advanced_max_score: 15
+        advanced_percent: 40
+        score: 26
+        max_score: 39
+        sample_percent: 67
+        topic_groups: 13
+        method: "Retrospective guided initial-response rating, 0–3 per topic group; not independent mastery; difficulty differs between rounds."
+        strengths: ["Retry classification and amplification", "Job ID retention", "Completion vs progress", "Checkpoint recovery", "External provider idempotency", "Reference-based payload selection"]
+        review_gaps: ["SQL HAVING average vs total", "Window functions (2 corrections; local limit exhausted)", "Timestamp range boundary", "Mass failed-job retry (2 explanations; local limit exhausted)", "Immutable snapshot vs latest data", "Concrete architectural evolution metrics"]
   runtime_evidence:
     required: false
     status: "NOT_ASSESSED"
@@ -533,15 +563,16 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S04-T02"
+    completed_task_id: "S04-T03"
     evidence_refs:
       - "EVT-S04-PLAN-0001"
       - "EVT-S04-LEARNING-FORMAT-0001"
       - "EVT-S04-DAY1-PAUSE-0001"
       - "EVT-S04-DAY1-COMPLETE-0001"
       - "EVT-S04-DAY1-GUIDED-0001"
-    next_action: "C starts S04-T03 (Day 2 Redis, BullMQ, workers and backend microarchitecture) at next available session; reconcile remaining calendar and budget with A/learner. Day 1 coverage complete at 120/180 minutes; no replay solely to fill time. Preserve historical gates."
-    event_id: "EVT-S04-DAY1-GUIDED-0001"
+      - "EVT-S04-DAY2-COMPLETE-0001"
+    next_action: "C starts S04-T04 (Day 3 AWS and deployment architecture) at next agreed session; reconcile remaining dates and budget with A/learner. Days 1–2 covered at 240/900 minutes total. Preserve historical gates and local correction limits."
+    event_id: "EVT-S04-DAY2-COMPLETE-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -829,6 +860,50 @@ active_sprint:
       independent_exit_test: "Identify ingress and background delivery boundaries in a new scenario if eligible."
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S04-DAY1-GUIDED-0001"]
+    -
+      gap_id: "GAP-S04-WINDOW-FUNCTIONS"
+      skill_id: "DB-02"
+      root_cause: "Did not distinguish aggregate collapse from window preservation; incorrect PARTITION BY result after first explanation."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "No further same-root correction this sprint; schedule separately eligible future review."
+      independent_exit_test: "Novel relevant scenario only when separately eligible; no current independent pass."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S04-DAY2-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-MASS-RETRY"
+      skill_id: "BE-06"
+      root_cause: "Did not identify risks of bulk replay of terminal failed jobs or distinguish failed from waiting; repeated identical message excluded from scoring."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Two explanations conservatively counted; no additional same-root drill this sprint; eligible future review only."
+      independent_exit_test: "Novel relevant scenario only when separately eligible; no current independent pass."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S04-DAY2-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-INPUT-SNAPSHOT"
+      skill_id: "BE-06"
+      root_cause: "Recognized identifiers and snapshot but suggested latest input instead of original operation-specific version."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "Retain for later eligible novel review; no blocked DB transaction or committed-state exercise."
+      independent_exit_test: "Novel relevant scenario only when separately eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY2-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-EVOLUTION-METRICS"
+      skill_id: "ARCH-01"
+      root_cause: "Correct demand-driven decision but did not identify concrete triggers beyond users, requests and logs."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One explanation given; consider eligible novel review without repeating historical architecture exits."
+      independent_exit_test: "Novel relevant scenario only when separately eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY2-COMPLETE-0001"]
 
 planning_defaults:
   cadence_days: 5
