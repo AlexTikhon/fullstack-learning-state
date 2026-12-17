@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 Days 1–2 guided coverage complete; 240 learner-confirmed minutes.
+# Current Interview Lab sprint snapshot. S04 Days 1–3 guided coverage complete; 360 learner-confirmed minutes.
 schema_version: "1.0.0"
-state_version: "0.7.4"
+state_version: "0.7.5"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-DAY2-COMPLETE-0001
+last_applied_event_id: EVT-S04-DAY3-COMPLETE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -33,6 +33,7 @@ applied_event_ids:
   - EVT-S04-DAY1-COMPLETE-0001
   - EVT-S04-DAY1-GUIDED-0001
   - EVT-S04-DAY2-COMPLETE-0001
+  - EVT-S04-DAY3-COMPLETE-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -46,7 +47,7 @@ active_sprint:
   planned_end_date: "2026-12-18"
   approval_date: "2026-12-14"
   closed_at: null
-  current_day: 3
+  current_day: 4
   project_ref: "AlexTikhon/ai-agent_StoryMe (documented architectural context only; no modification)"
   business_context: "Illustrative commercial AI content generation: accept a long-running document/book generation request, process it asynchronously with deterministic mock work in supplied examples, expose progress and result, and reason about retry, deployment and failures."
   objective: "Explain one bounded background workflow from API through queue/worker to client status and conceptual AWS infrastructure, with annotated supplied code and realistic alternatives."
@@ -177,7 +178,7 @@ active_sprint:
       expected_output: "Saturday independent conceptual review; no mandatory coding; duration to agree."
   time_budget:
     planned_minutes: 900
-    actual_logged_minutes: 240
+    actual_logged_minutes: 360
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -198,6 +199,11 @@ active_sprint:
         minutes: 120
         task_id: "S04-T03"
         event_id: "EVT-S04-DAY2-COMPLETE-0001"
+      - date: "2026-12-17"
+        domain: null
+        minutes: 120
+        task_id: "S04-T04"
+        event_id: "EVT-S04-DAY3-COMPLETE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
   daily_plan:
@@ -266,7 +272,7 @@ active_sprint:
         architecture_and_failure_reasoning: 30
         guided_questions: 15
       expected_output: "Conceptual local-to-AWS deployment map and trade-off record."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 4
       date: "2026-12-17"
@@ -349,9 +355,9 @@ active_sprint:
       dependency_ids:
         - "S04-T03"
       planned_minutes: 180
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 120
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S04-DAY3-COMPLETE-0001"]
     -
       task_id: "S04-T05"
       owner_role: "C"
@@ -448,9 +454,9 @@ active_sprint:
       evidence_refs: []
   guided_coverage:
     planned_days: 5
-    completed_days: 2
+    completed_days: 3
     planned_minutes: 900
-    actual_minutes: 240
+    actual_minutes: 360
     independent_weekday_checks: 0
     day_1_checkpoint:
       completed_blocks: [1, 2, 3, 4, 5]
@@ -494,6 +500,22 @@ active_sprint:
         method: "Retrospective guided initial-response rating, 0–3 per topic group; not independent mastery; difficulty differs between rounds."
         strengths: ["Retry classification and amplification", "Job ID retention", "Completion vs progress", "Checkpoint recovery", "External provider idempotency", "Reference-based payload selection"]
         review_gaps: ["SQL HAVING average vs total", "Window functions (2 corrections; local limit exhausted)", "Timestamp range boundary", "Mass failed-job retry (2 explanations; local limit exhausted)", "Immutable snapshot vs latest data", "Concrete architectural evolution metrics"]
+    day_3_checkpoint:
+      completed_blocks: [1, 2, 3, 4, 5]
+      status: COMPLETED
+      completed_date: "2026-12-17"
+      coverage_ref: "EVT-S04-DAY3-COMPLETE-0001"
+      actual_minutes: 120
+      actual_block_minutes: null
+      guided_review:
+        evidence_ref: "EVT-S04-DAY3-COMPLETE-0001"
+        score: 24
+        max_score: 36
+        sample_percent: 67
+        topic_groups: 12
+        method: "Retrospective guided scenario rating, 0–3 per topic group; not independent mastery."
+        strengths: ["Fargate versus EC2", "Task Role for application AWS access", "Independent worker scaling direction", "Secret rotation", "Deployment port mismatch", "Database bottleneck and read replica direction"]
+        review_gaps: ["Index selectivity and leading-column distinction", "Query frequency-weighted prioritization", "Provider-aware scaling", "Queue versus compute independence and measurable migration triggers", "Measure before indexing and replica lag"]
   runtime_evidence:
     required: false
     status: "NOT_ASSESSED"
@@ -563,7 +585,7 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S04-T03"
+    completed_task_id: "S04-T04"
     evidence_refs:
       - "EVT-S04-PLAN-0001"
       - "EVT-S04-LEARNING-FORMAT-0001"
@@ -571,8 +593,9 @@ active_sprint:
       - "EVT-S04-DAY1-COMPLETE-0001"
       - "EVT-S04-DAY1-GUIDED-0001"
       - "EVT-S04-DAY2-COMPLETE-0001"
-    next_action: "C starts S04-T04 (Day 3 AWS and deployment architecture) at next agreed session; reconcile remaining dates and budget with A/learner. Days 1–2 covered at 240/900 minutes total. Preserve historical gates and local correction limits."
-    event_id: "EVT-S04-DAY2-COMPLETE-0001"
+      - "EVT-S04-DAY3-COMPLETE-0001"
+    next_action: "C starts S04-T05 (Day 4 production reliability and full-stack integration) at next agreed session; reconcile remaining dates and budget with A/learner. Days 1–3 covered at 360/900 minutes total. Preserve historical gates and local correction limits."
+    event_id: "EVT-S04-DAY3-COMPLETE-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -896,14 +919,48 @@ active_sprint:
     -
       gap_id: "GAP-S04-EVOLUTION-METRICS"
       skill_id: "ARCH-01"
-      root_cause: "Correct demand-driven decision but did not identify concrete triggers beyond users, requests and logs."
+      root_cause: "Correct demand-driven decision but did not identify concrete triggers beyond users, requests and logs. Day 3 conflated compute/queue choices and subscription growth with queue migration criteria."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Second local correction conservatively counted; no additional same-root drill this sprint. Review only when separately eligible."
+      independent_exit_test: "Novel relevant scenario only when separately eligible; no current independent pass."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S04-DAY2-COMPLETE-0001", "EVT-S04-DAY3-COMPLETE-0001"]
+
+    -
+      gap_id: "GAP-S04-INDEX-SELECTIVITY"
+      skill_id: "DB-02"
+      root_cause: "Initially reversed selectivity preference for B-tree use; later recognized smaller matching fraction. Leading-column rationale supplied separately."
       attempts: 1
       blocking: false
       owner_role: "C"
-      next_action: "One explanation given; consider eligible novel review without repeating historical architecture exits."
-      independent_exit_test: "Novel relevant scenario only when separately eligible; no current independent pass."
+      next_action: "Retain for separately eligible novel read-only review; no broad SQL repetition."
+      independent_exit_test: "Novel selective query and estimated plan interpretation when eligible."
       status: "DIAGNOSED"
-      evidence_refs: ["EVT-S04-DAY2-COMPLETE-0001"]
+      evidence_refs: ["EVT-S04-DAY3-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-QUERY-PRIORITY"
+      skill_id: "DB-02"
+      root_cause: "Prioritized slow single query over much higher-frequency aggregate workload; mentor distinguished summed elapsed time from CPU."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "Review only in eligible novel performance context; avoid same-root repeat."
+      independent_exit_test: "Prioritize a novel query workload using frequency, elapsed time, resource use and business impact."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY3-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-PROVIDER-AWARE-SCALING"
+      skill_id: "OPS-03"
+      root_cause: "Initially proposed fivefold worker expansion despite provider quota at 95%; identified quota constraint before feedback without explicit corrected decision."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One feedback provided; retain for eligible novel review, not independent evidence."
+      independent_exit_test: "Choose scaling and admission controls under external quota constraints in eligible novel scenario."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY3-COMPLETE-0001"]
 
 planning_defaults:
   cadence_days: 5
