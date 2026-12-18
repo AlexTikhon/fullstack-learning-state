@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 Days 1–3 guided coverage complete; 360 learner-confirmed minutes.
+# Current Interview Lab sprint snapshot. S04 Days 1–4 guided coverage complete; 450 learner-confirmed minutes.
 schema_version: "1.0.0"
-state_version: "0.7.5"
+state_version: "0.7.6"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-DAY3-COMPLETE-0001
+last_applied_event_id: EVT-S04-DAY4-COMPLETE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -34,6 +34,7 @@ applied_event_ids:
   - EVT-S04-DAY1-GUIDED-0001
   - EVT-S04-DAY2-COMPLETE-0001
   - EVT-S04-DAY3-COMPLETE-0001
+  - EVT-S04-DAY4-COMPLETE-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -47,7 +48,7 @@ active_sprint:
   planned_end_date: "2026-12-18"
   approval_date: "2026-12-14"
   closed_at: null
-  current_day: 4
+  current_day: 5
   project_ref: "AlexTikhon/ai-agent_StoryMe (documented architectural context only; no modification)"
   business_context: "Illustrative commercial AI content generation: accept a long-running document/book generation request, process it asynchronously with deterministic mock work in supplied examples, expose progress and result, and reason about retry, deployment and failures."
   objective: "Explain one bounded background workflow from API through queue/worker to client status and conceptual AWS infrastructure, with annotated supplied code and realistic alternatives."
@@ -178,7 +179,7 @@ active_sprint:
       expected_output: "Saturday independent conceptual review; no mandatory coding; duration to agree."
   time_budget:
     planned_minutes: 900
-    actual_logged_minutes: 360
+    actual_logged_minutes: 450
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -204,6 +205,11 @@ active_sprint:
         minutes: 120
         task_id: "S04-T04"
         event_id: "EVT-S04-DAY3-COMPLETE-0001"
+      - date: "2026-12-18"
+        domain: null
+        minutes: 90
+        task_id: "S04-T05"
+        event_id: "EVT-S04-DAY4-COMPLETE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
   daily_plan:
@@ -294,7 +300,7 @@ active_sprint:
         architecture_and_failure_reasoning: 30
         guided_questions: 15
       expected_output: "Status integration and failure/observability walkthrough."
-      status: "PENDING"
+      status: "COMPLETED"
     -
       day: 5
       date: "2026-12-18"
@@ -365,9 +371,9 @@ active_sprint:
       dependency_ids:
         - "S04-T04"
       planned_minutes: 180
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 90
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
     -
       task_id: "S04-T06"
       owner_role: "C"
@@ -454,9 +460,9 @@ active_sprint:
       evidence_refs: []
   guided_coverage:
     planned_days: 5
-    completed_days: 3
+    completed_days: 4
     planned_minutes: 900
-    actual_minutes: 360
+    actual_minutes: 450
     independent_weekday_checks: 0
     day_1_checkpoint:
       completed_blocks: [1, 2, 3, 4, 5]
@@ -516,6 +522,30 @@ active_sprint:
         method: "Retrospective guided scenario rating, 0–3 per topic group; not independent mastery."
         strengths: ["Fargate versus EC2", "Task Role for application AWS access", "Independent worker scaling direction", "Secret rotation", "Deployment port mismatch", "Database bottleneck and read replica direction"]
         review_gaps: ["Index selectivity and leading-column distinction", "Query frequency-weighted prioritization", "Provider-aware scaling", "Queue versus compute independence and measurable migration triggers", "Measure before indexing and replica lag"]
+    day_4_checkpoint:
+      completed_blocks: [1, 2, 3, 4, 5]
+      status: COMPLETED
+      completed_date: "2026-12-18"
+      coverage_ref: "EVT-S04-DAY4-COMPLETE-0001"
+      actual_minutes: 90
+      actual_block_minutes: null
+      main_round_minutes: 60
+      advanced_round_minutes: 30
+      guided_review:
+        evidence_ref: "EVT-S04-DAY4-COMPLETE-0001"
+        main_score: 22
+        main_max_score: 36
+        main_percent: 61
+        advanced_score: 7
+        advanced_max_score: 18
+        advanced_percent: 39
+        score: 29
+        max_score: 54
+        sample_percent: 54
+        topic_groups: 18
+        method: "Retrospective guided 0–3 rating per topic group; unequal difficulty; not independent mastery."
+        strengths: ["Pagination strategy selection", "Graceful degradation", "SSE selection and reconnect snapshot", "Admission control"]
+        review_gaps: ["Offset shifts and cursor lookahead", "Composite cursor with ties", "P95 interpretation", "Local versus distributed breaker", "Polling rate arithmetic", "Run correlation ID", "AI testing strategy", "Queue throughput interpretation", "Version-aware merge (2 corrections; local limit exhausted)", "Terminal success-rate denominator"]
   runtime_evidence:
     required: false
     status: "NOT_ASSESSED"
@@ -585,7 +615,7 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S04-T04"
+    completed_task_id: "S04-T05"
     evidence_refs:
       - "EVT-S04-PLAN-0001"
       - "EVT-S04-LEARNING-FORMAT-0001"
@@ -594,8 +624,9 @@ active_sprint:
       - "EVT-S04-DAY1-GUIDED-0001"
       - "EVT-S04-DAY2-COMPLETE-0001"
       - "EVT-S04-DAY3-COMPLETE-0001"
-    next_action: "C starts S04-T05 (Day 4 production reliability and full-stack integration) at next agreed session; reconcile remaining dates and budget with A/learner. Days 1–3 covered at 360/900 minutes total. Preserve historical gates and local correction limits."
-    event_id: "EVT-S04-DAY3-COMPLETE-0001"
+      - "EVT-S04-DAY4-COMPLETE-0001"
+    next_action: "C starts S04-T06 (Day 5 integrated architecture and code walkthrough) at next agreed session; reconcile remaining dates and budget with A/learner including separate D review. Days 1–4 covered at 450/900 minutes total. Preserve historical gates and local correction limits."
+    event_id: "EVT-S04-DAY4-COMPLETE-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -961,6 +992,106 @@ active_sprint:
       independent_exit_test: "Choose scaling and admission controls under external quota constraints in eligible novel scenario."
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S04-DAY3-COMPLETE-0001"]
+
+    -
+      gap_id: "GAP-S04-OFFSET-SHIFT"
+      skill_id: "DB-02"
+      root_cause: "Chose unchanged second page after inserts shifted OFFSET; one explanation."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-CURSOR-LOOKAHEAD"
+      skill_id: "DB-02"
+      root_cause: "Unknown limit+1 purpose; explained hasNextPage."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-COMPOSITE-CURSOR"
+      skill_id: "DB-02"
+      root_cause: "Chose composite query correctly but missed exact results when timestamp tied."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-PERCENTILES"
+      skill_id: "DB-02"
+      root_cause: "Confused percentile and arithmetic mean; worked distribution supplied."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-DISTRIBUTED-BREAKER"
+      skill_id: "ARCH-01"
+      root_cause: "Conflated actual local breaker scope with desired shared policy; distinguished rate limiter."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-LOG-CORRELATION"
+      skill_id: "OPS-05"
+      root_cause: "Selected bookId/jobId rather than runId for entire generation attempt; distinguished identifiers from metrics."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-AI-TEST-STRATEGY"
+      skill_id: "BE-07"
+      root_cause: "Recognized excess provider calls but incomplete mock and separate provider test rationale; supplied illustrative strategy, no blocked DB test."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-STATE-VERSION"
+      skill_id: "FE-03"
+      root_cause: "Missed per-run monotonic version then accepted stale same-run update after explanation; two corrections, local limit exhausted."
+      attempts: 2
+      blocking: false
+      owner_role: "C"
+      next_action: "Local correction budget exhausted; no more same-root drills in S04. Review only when separately eligible."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "BLOCKED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-SUCCESS-RATE"
+      skill_id: "OPS-05"
+      root_cause: "Unknown terminal denominator; explained accepted versus terminal population."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain for separately eligible novel review without reopening historical gates."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
 
 planning_defaults:
   cadence_days: 5
