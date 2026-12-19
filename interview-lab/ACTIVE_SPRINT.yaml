@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 Days 1–5 guided coverage complete; 480 learner-confirmed minutes; independent review pending.
+# Current Interview Lab sprint snapshot. S04 Days 1–5 guided coverage complete; 480 core minutes; 90 frontend minutes pending A classification; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.7.7"
+state_version: "0.7.8"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-DAY5-COMPLETE-0001
+last_applied_event_id: EVT-S04-FE-DAY6-GUIDED-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -36,6 +36,7 @@ applied_event_ids:
   - EVT-S04-DAY3-COMPLETE-0001
   - EVT-S04-DAY4-COMPLETE-0001
   - EVT-S04-DAY5-COMPLETE-0001
+  - EVT-S04-FE-DAY6-GUIDED-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -218,6 +219,35 @@ active_sprint:
         event_id: "EVT-S04-DAY5-COMPLETE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
+  frontend_study_pending_classification:
+    status: "PENDING_ARCHITECT_RECONCILIATION"
+    handoff_id: "S04-H03"
+    requested_planned_minutes: 240
+    requested_dates: ["2026-12-19", "2026-12-20"]
+    actual_logged_minutes: 90
+    excluded_from_original_core_budget: true
+    sessions:
+      - informal_day: 6
+        date: "2026-12-19"
+        role: "B"
+        planned_minutes: 120
+        actual_minutes: 90
+        confirmed_by: "LEARNER"
+        completed_guided_blocks: [1, 2, 3, 4]
+        partial_guided_blocks: [5]
+        topics: ["Advanced React rendering and concurrency", "Hooks, state, closures and Zustand", "Advanced TypeScript and runtime validation", "TanStack Query and server state", "Guided architecture walkthrough"]
+        status: "SESSION_ENDED_FINAL_QUESTION_DEFERRED"
+        guided_score: null
+        independent_checks: 0
+        evidence_ref: "EVT-S04-FE-DAY6-GUIDED-0001"
+    guided_observations:
+      - "FE-01/FE-05: correct virtualization, backend filtering and referential equality reasoning; transition priority vs total render work required explanation (one correction)."
+      - "FE-01: correct functional updater; exact stale closure result required correction (one)."
+      - "FE-01/FE-03: Context splitting correctly identified; shared-store ownership needed explanation and requested detailed Zustand clarification (two explanations conservatively counted; no additional same-root correction this sprint); later correctly identified selector-based B-only re-render."
+      - "FE-04: correct field allowlist, runtime validation direction and guided narrowing transfer; initial union narrowing and exact generic return types required clarification."
+      - "FE-03: prefix invalidation and detail cache exclusion correct; staleTime/gcTime timeline confused seconds/minutes; one correction, follow-up unanswered. Optimistic updates covered, not assessed."
+    deferred_question: "Final guided dashboard architecture scenario, learner-requested after second frontend day (Dec 20)."
+    next_action: "A reconcile scope/classification and B assignment; requested second frontend session then deferred question. D review separately pending; no application changes or canonical updates."
   daily_plan:
     -
       day: 1
@@ -627,7 +657,7 @@ active_sprint:
       destination_role_or_project: "A"
       subject_id: "S04"
       reason: "Learner requested two additional frontend study days following original core study close; Dec 19 and 20, 120 minutes each, React/Next.js/TypeScript/frontend architecture."
-      requested_action: "Agree scope and classification (extension or supplementary learning), assign B, preserve original weekday budget and reconcile separate pending D review date/duration. Evidence EVT-S04-DAY5-COMPLETE-0001. No actual extension minutes yet."
+      requested_action: "Agree scope and classification (extension or supplementary learning), assign B, preserve original weekday budget and reconcile separate pending D review date/duration. Evidence EVT-S04-DAY5-COMPLETE-0001 and EVT-S04-FE-DAY6-GUIDED-0001. Learner confirmed 90 frontend minutes on Dec 19, recorded separately pending A classification; final guided architecture question deferred to after second frontend session."
       exit_criteria: "A records approved bounded frontend plan and B handoff; D review remains separate and independently assessed; preserve historical gates."
       status: "PENDING"
   metrics:
@@ -659,8 +689,9 @@ active_sprint:
       - "EVT-S04-DAY3-COMPLETE-0001"
       - "EVT-S04-DAY4-COMPLETE-0001"
       - "EVT-S04-DAY5-COMPLETE-0001"
-    next_action: "C core guided learning complete (5/5 days, 480/900 confirmed minutes). A reconcile learner-requested frontend Days 6–7 (Dec 19–20, 120 minutes each) with B and separate pending D review S04-T07. Original baseline unchanged; no acceptance or canonical promotion."
-    event_id: "EVT-S04-DAY5-COMPLETE-0001"
+      - "EVT-S04-FE-DAY6-GUIDED-0001"
+    next_action: "Core guided study complete (480/900). First requested FE session ended, 90 minutes separately confirmed; A reconcile classification/B assignment and D review schedule. Requested Dec 20 Next.js/frontend architecture session then deferred final guided architecture question. Original baseline unchanged; no acceptance or canonical promotion."
+    event_id: "EVT-S04-FE-DAY6-GUIDED-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
