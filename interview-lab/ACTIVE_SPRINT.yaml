@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 Days 1–4 guided coverage complete; 450 learner-confirmed minutes.
+# Current Interview Lab sprint snapshot. S04 Days 1–5 guided coverage complete; 480 learner-confirmed minutes; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.7.6"
+state_version: "0.7.7"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-DAY4-COMPLETE-0001
+last_applied_event_id: EVT-S04-DAY5-COMPLETE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -35,6 +35,7 @@ applied_event_ids:
   - EVT-S04-DAY2-COMPLETE-0001
   - EVT-S04-DAY3-COMPLETE-0001
   - EVT-S04-DAY4-COMPLETE-0001
+  - EVT-S04-DAY5-COMPLETE-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -179,7 +180,7 @@ active_sprint:
       expected_output: "Saturday independent conceptual review; no mandatory coding; duration to agree."
   time_budget:
     planned_minutes: 900
-    actual_logged_minutes: 450
+    actual_logged_minutes: 480
     actual_by_domain_minutes:
       frontend: null
       backend: null
@@ -210,6 +211,11 @@ active_sprint:
         minutes: 90
         task_id: "S04-T05"
         event_id: "EVT-S04-DAY4-COMPLETE-0001"
+      - date: "2026-12-19"
+        domain: null
+        minutes: 30
+        task_id: "S04-T06"
+        event_id: "EVT-S04-DAY5-COMPLETE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
   daily_plan:
@@ -322,7 +328,7 @@ active_sprint:
         architecture_and_failure_reasoning: 30
         guided_questions: 15
       expected_output: "One integrated annotated design and learning-coverage summary."
-      status: "PENDING"
+      status: "COMPLETED"
   tasks:
     -
       task_id: "S04-T01"
@@ -381,9 +387,9 @@ active_sprint:
       dependency_ids:
         - "S04-T05"
       planned_minutes: 180
-      actual_minutes: null
-      status: "PENDING"
-      evidence_refs: []
+      actual_minutes: 30
+      status: "COMPLETED"
+      evidence_refs: ["EVT-S04-DAY5-COMPLETE-0001"]
     -
       task_id: "S04-T07"
       owner_role: "D"
@@ -460,9 +466,9 @@ active_sprint:
       evidence_refs: []
   guided_coverage:
     planned_days: 5
-    completed_days: 4
+    completed_days: 5
     planned_minutes: 900
-    actual_minutes: 450
+    actual_minutes: 480
     independent_weekday_checks: 0
     day_1_checkpoint:
       completed_blocks: [1, 2, 3, 4, 5]
@@ -546,6 +552,24 @@ active_sprint:
         method: "Retrospective guided 0–3 rating per topic group; unequal difficulty; not independent mastery."
         strengths: ["Pagination strategy selection", "Graceful degradation", "SSE selection and reconnect snapshot", "Admission control"]
         review_gaps: ["Offset shifts and cursor lookahead", "Composite cursor with ties", "P95 interpretation", "Local versus distributed breaker", "Polling rate arithmetic", "Run correlation ID", "AI testing strategy", "Queue throughput interpretation", "Version-aware merge (2 corrections; local limit exhausted)", "Terminal success-rate denominator"]
+    day_5_checkpoint:
+      completed_blocks: [1, 2, 3, 4, 5]
+      status: COMPLETED
+      completed_date: "2026-12-19"
+      coverage_ref: "EVT-S04-DAY5-COMPLETE-0001"
+      actual_minutes: 30
+      actual_block_minutes: null
+      guided_review:
+        evidence_ref: "EVT-S04-DAY5-COMPLETE-0001"
+        score: 13
+        max_score: 18
+        sample_percent: 72
+        topic_groups: 6
+        method: "Retrospective 0–3 guided rating; abbreviated coverage, not independent mastery."
+        strengths: ["Database aggregation", "Preserve published result", "Worker decomposition direction", "Vertical scaling on OOM"]
+        review_gaps: ["Cost versus time aggregation", "Publication versus idempotency", "Stage dependency versus parallel work", "Worker-first backward-compatible deployment"]
+    core_learning_phase_status: COMPLETED
+    core_learning_completed_date: "2026-12-19"
   runtime_evidence:
     required: false
     status: "NOT_ASSESSED"
@@ -597,6 +621,15 @@ active_sprint:
       requested_action: "After weekday completion, agree duration and assess eligible novel scenarios, preserve gates."
       exit_criteria: "Report criterion scores/status, assistance, evidence and actual review minutes separately."
       status: "PENDING"
+    -
+      handoff_id: "S04-H03"
+      source_role: "C"
+      destination_role_or_project: "A"
+      subject_id: "S04"
+      reason: "Learner requested two additional frontend study days following original core study close; Dec 19 and 20, 120 minutes each, React/Next.js/TypeScript/frontend architecture."
+      requested_action: "Agree scope and classification (extension or supplementary learning), assign B, preserve original weekday budget and reconcile separate pending D review date/duration. Evidence EVT-S04-DAY5-COMPLETE-0001. No actual extension minutes yet."
+      exit_criteria: "A records approved bounded frontend plan and B handoff; D review remains separate and independently assessed; preserve historical gates."
+      status: "PENDING"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
@@ -615,7 +648,7 @@ active_sprint:
       status: "NOT_REQUIRED"
       event_ids: []
   last_checkpoint:
-    completed_task_id: "S04-T05"
+    completed_task_id: "S04-T06"
     evidence_refs:
       - "EVT-S04-PLAN-0001"
       - "EVT-S04-LEARNING-FORMAT-0001"
@@ -625,8 +658,9 @@ active_sprint:
       - "EVT-S04-DAY2-COMPLETE-0001"
       - "EVT-S04-DAY3-COMPLETE-0001"
       - "EVT-S04-DAY4-COMPLETE-0001"
-    next_action: "C starts S04-T06 (Day 5 integrated architecture and code walkthrough) at next agreed session; reconcile remaining dates and budget with A/learner including separate D review. Days 1–4 covered at 450/900 minutes total. Preserve historical gates and local correction limits."
-    event_id: "EVT-S04-DAY4-COMPLETE-0001"
+      - "EVT-S04-DAY5-COMPLETE-0001"
+    next_action: "C core guided learning complete (5/5 days, 480/900 confirmed minutes). A reconcile learner-requested frontend Days 6–7 (Dec 19–20, 120 minutes each) with B and separate pending D review S04-T07. Original baseline unchanged; no acceptance or canonical promotion."
+    event_id: "EVT-S04-DAY5-COMPLETE-0001"
   open_gaps:
     -
       gap_id: "GAP-P1-DB01"
@@ -1092,6 +1126,51 @@ active_sprint:
       independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
       status: "DIAGNOSED"
       evidence_refs: ["EVT-S04-DAY4-COMPLETE-0001"]
+
+    -
+      gap_id: "GAP-S04-REPORT-COST"
+      skill_id: "DB-02"
+      root_cause: "Correct group counts but read SUM(cost_usd) as time rather than cost."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain only for separately eligible novel review; historical gates unchanged."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY5-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-PUBLISHED-VS-IDEMPOTENCY"
+      skill_id: "BE-06"
+      root_cause: "Correct keep previous artifact on failed new run; conflated this with duplicate-operation idempotency."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain only for separately eligible novel review; historical gates unchanged."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY5-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-STAGE-DEPENDENCIES"
+      skill_id: "ARCH-01"
+      root_cause: "Recognized separation and isolation but presumed sequential dependent stages get faster automatically."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain only for separately eligible novel review; historical gates unchanged."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY5-COMPLETE-0001"]
+    -
+      gap_id: "GAP-S04-QUEUE-COMPATIBILITY"
+      skill_id: "OPS-03"
+      root_cause: "Proposed staged expansion but did not establish consumer-first compatibility for existing queued payloads."
+      attempts: 1
+      blocking: false
+      owner_role: "C"
+      next_action: "One guided feedback; retain only for separately eligible novel review; historical gates unchanged."
+      independent_exit_test: "Novel scoped scenario when independently eligible; no current independent pass."
+      status: "DIAGNOSED"
+      evidence_refs: ["EVT-S04-DAY5-COMPLETE-0001"]
 
 planning_defaults:
   cadence_days: 5
