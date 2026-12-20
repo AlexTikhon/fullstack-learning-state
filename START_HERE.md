@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.53`  
-**Status:** `SPRINT_IN_PROGRESS` — S04 original five-day guided learning complete; independent acceptance pending; both requested frontend study sessions ended and recorded separately pending A classification
-**Last verified checkpoint:** Requested frontend Day 7 session ended after 90 confirmed minutes, four guided blocks covered; final integrated question NOT_RUN at learner stop request. 180 frontend minutes separate, 480 core unchanged, no independent checks
-**Last event applied:** `EVT-S04-FE-DAY7-GUIDED-0001` (sequence 47)
-**Log checkpoint:** line 47; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.54`  
+**Status:** `SPRINT_IN_PROGRESS` — S04 original five-day guided learning complete; independent acceptance pending; both requested frontend sessions and separate React Round 2 Day 1 ended pending A classification
+**Last verified checkpoint:** Separate React Advanced Day 1 Round 2 ended; blocks 3–5 directly covered, earlier blocks not directly recovered; additional useRef upload example supplied. Actual duration unreported; 180 confirmed frontend minutes and 480 core unchanged; no independent checks
+**Last event applied:** `EVT-S04-FE-REACT-R2-DAY1-0001` (sequence 48)
+**Log checkpoint:** line 48; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** `S04` — IN_PROGRESS, Dec 14–18; 900 originally planned minutes, 480 core confirmed; core study completed Dec 19; 180 FE minutes separate pending A classification; independent review pending (originally Dec 19)
-**Next action:** A reconcile both recorded frontend sessions and separate D review schedule. Final integrated guided question NOT_RUN; no automatic continuation. Original core budget and all gates preserved.
+**Next action:** A reconcile frontend supplementary sessions including React Round 2 Day 1 (actual duration unknown) and separate D review schedule. Final integrated guided question NOT_RUN; no automatic continuation. Original core budget and all gates preserved.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -66,7 +66,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
 | Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
 | S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 47 events, latest EVT-S04-FE-DAY7-GUIDED-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 48 events, latest EVT-S04-FE-REACT-R2-DAY1-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -114,7 +114,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Frontend extension requested:** Learner requests Dec 19 and Dec 20, informally Days 6–7, 120 minutes each, React, Next.js, TypeScript and frontend architecture. Handoff S04-H03 C→A to agree bounded scope/classification and B handoff, reconcile independent D review date and duration. 180 frontend minutes (90 each Dec 19 and Dec 20) separately recorded pending A classification; original five-day baseline unchanged.
 - **Requested frontend Day 6 (Dec 19):** 90 learner-confirmed minutes (120 planned); four guided blocks completed, architecture walkthrough covered and final guided architecture question deferred by learner until after the second frontend day. React rendering/Fiber/concurrency, hooks/closures/Context/Zustand, advanced TypeScript and runtime validation, TanStack Query/cache/optimistic updates, dashboard architecture. Strengths in virtualization, memo references, functional updaters, Context splitting, TypeScript field allowlist, runtime validation and prefix invalidation; gaps in transition priority, exact closure result, shared-state ownership (two explanations conservatively counted), concrete generic types, narrowing and cache freshness timeline. No numeric score, runtime, independent evidence or canonical changes. Official React, Zustand, TypeScript and TanStack references consulted; Fiber internal model illustrative. Historical gates, including S04 state-version blocker, unchanged. Original S04 baseline 480/900; separate FE 90/240 requested, combined confirmed study 570 minutes related to S04 but classification pending. Historical confirmed minimum 2095 minutes; Wipro estimate separate. Event EVT-S04-FE-DAY6-GUIDED-0001.
 - **Requested frontend Day 7 (Dec 20):** 90 learner-confirmed minutes (120 planned), four guided blocks completed: Next.js rendering/RSC/hydration, App Router/streaming/caching, FSD and modular architecture, Microfrontends/Module Federation. Final integrated guided question presented but learner stopped before answering (NOT_RUN, no score). Strengths: Client Component SSR, browser API access, parallel fetching direction, cache invalidation, client handler placement, isolated remote failure and modular monolith choice. Gaps: hydration versus refresh, streaming boundary placement, FSD layer responsibilities and dependency direction (two corrections, local limit exhausted), React singleton migration. Official documentation consulted; no runtime, application changes, independent checks or canonical updates. Both requested FE days ended, 180/240 confirmed minutes separate pending A classification, 660 minutes combined with 480/900 core; historical confirmed minimum 2185 minutes, Wipro estimate separate. Historical gates preserved. Event EVT-S04-FE-DAY7-GUIDED-0001.
-- **Next action:** A reconciles both recorded frontend sessions and separate D review S04-T07. Final guided question NOT_RUN, no automatic continuation. Core delivery/acceptance still pending.
+- **Separate React Advanced Day 1, Round 2 (Dec 20):** Learner ended guided session; 120 minutes planned, actual minutes unknown. Blocks 3–5 directly covered (component patterns, React 19 Actions/form/optimistic hooks, RTL/MSW/testing/debugging); Blocks 1–2 preceding interruption not directly recovered. Supplied extra useRef XHR upload manager example. Strengths in Action/client distinction, optimistic rollback, performance prioritization and unstable effect dependency; gaps in component pattern explanation, form status scope, RTL queries/MSW boundary and stale closure reasoning. No independent checks, runtime or canonical changes. Confirmed totals unchanged. Event EVT-S04-FE-REACT-R2-DAY1-0001.
+- **Next action:** A reconciles all recorded frontend supplementary sessions and separate D review S04-T07. Final guided question NOT_RUN, no automatic continuation. Core delivery/acceptance still pending.
 
 ## 6. Safety and update rules
 
