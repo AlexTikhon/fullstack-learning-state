@@ -1,9 +1,9 @@
 # Current Interview Lab sprint snapshot. S04 Days 1–5 guided coverage complete; 480 core minutes; 180 frontend minutes pending A classification; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.7.9"
+state_version: "0.7.10"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-FE-DAY7-GUIDED-0001
+last_applied_event_id: EVT-S04-FE-REACT-R2-DAY1-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -38,6 +38,7 @@ applied_event_ids:
   - EVT-S04-DAY5-COMPLETE-0001
   - EVT-S04-FE-DAY6-GUIDED-0001
   - EVT-S04-FE-DAY7-GUIDED-0001
+  - EVT-S04-FE-REACT-R2-DAY1-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -266,6 +267,25 @@ active_sprint:
       - "FE-01/FE-05/ARCH-01: React shared singleton version migration unknown; mentor supplied coordinated and isolated options. Correct ErrorBoundary and Suspense isolation and modular monolith choice."
     deferred_question: "Final integrated dashboard architecture scenario presented on Dec 20; learner stopped before answering. NOT_RUN, no score."
     next_action: "Both requested FE sessions ended. A reconcile classification and 180 confirmed minutes; D review separately pending. No new application changes, independent evidence or canonical updates."
+  supplementary_react_round2_day1:
+    status: "SESSION_ENDED_PENDING_ARCHITECT_RECONCILIATION"
+    date: "2026-12-20"
+    role: "B"
+    planned_minutes: 120
+    actual_minutes: null
+    excluded_from_original_core_budget: true
+    directly_covered_blocks: [3, 4, 5]
+    preceding_blocks_reported_not_recovered: [1, 2]
+    topics: ["useLayoutEffect, useImperativeHandle, StrictMode (planned; prior discussion not recovered)", "Portals, event propagation, accessibility (planned; prior discussion not recovered)", "Compound, controlled/uncontrolled and headless components", "React 19 Actions, useActionState, useFormStatus, useOptimistic", "RTL, integration testing, MSW, React DevTools and debugging", "Supplied useRef file upload example"]
+    guided_observations:
+      - "FE-01: component patterns required explanations and supplied implementation; no independent exit."
+      - "FE-01/FE-03: client/server Action distinction, correct useOptimistic rollback; parent form scope explained and correct shared pending status after self-correction; cache versus local UI partially reasoned."
+      - "FE-06: first exposure to RTL and MSW; queryBy absence and HTTP-boundary mocking required explanation; async findBy and later retry scenario correct in guided checks."
+      - "FE-05/FE-01: correct profiler prioritization and unstable effect dependency diagnosis; stale closure answer partial, functional update supplied. Prior gates preserved."
+    guided_score: null
+    independent_checks: 0
+    evidence_ref: "EVT-S04-FE-REACT-R2-DAY1-0001"
+    next_action: "Learner ended session. A classify separately; actual duration unreported. D review still pending."
   daily_plan:
     -
       day: 1
@@ -709,8 +729,9 @@ active_sprint:
       - "EVT-S04-DAY5-COMPLETE-0001"
       - "EVT-S04-FE-DAY6-GUIDED-0001"
       - "EVT-S04-FE-DAY7-GUIDED-0001"
-    next_action: "Core guided study complete (480/900); both requested frontend sessions ended (180 minutes separately confirmed); final integrated guided question NOT_RUN. A reconcile classification and separate D review schedule. Original baseline unchanged; no acceptance or canonical promotion."
-    event_id: "EVT-S04-FE-DAY7-GUIDED-0001"
+      - "EVT-S04-FE-REACT-R2-DAY1-0001"
+    next_action: "Core guided study complete (480/900); both requested frontend sessions ended (180 separately confirmed minutes). Additional React Advanced Round 2 Day 1 ended; actual minutes unknown. A reconcile classification and separate D review schedule. Original baseline and deferred final integrated question unchanged; no acceptance or canonical promotion."
+    event_id: "EVT-S04-FE-REACT-R2-DAY1-0001"
   open_gaps:
     -
       gap_id: "GAP-S04-FE-FSD-DEPENDENCIES"
