@@ -1,9 +1,9 @@
 # Current Interview Lab sprint snapshot. S04 Days 1–5 guided coverage complete; 480 core minutes; 180 frontend minutes pending A classification; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.7.10"
+state_version: "0.7.11"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-FE-REACT-R2-DAY1-0001
+last_applied_event_id: EVT-S04-FE-NEXT-R2-DAY2-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -39,6 +39,7 @@ applied_event_ids:
   - EVT-S04-FE-DAY6-GUIDED-0001
   - EVT-S04-FE-DAY7-GUIDED-0001
   - EVT-S04-FE-REACT-R2-DAY1-0001
+  - EVT-S04-FE-NEXT-R2-DAY2-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -286,6 +287,40 @@ active_sprint:
     independent_checks: 0
     evidence_ref: "EVT-S04-FE-REACT-R2-DAY1-0001"
     next_action: "Learner ended session. A classify separately; actual duration unreported. D review still pending."
+  supplementary_next_round2_day2:
+    status: "SESSION_ENDED_PENDING_ARCHITECT_RECONCILIATION"
+    date: "2026-12-21"
+    role: "B"
+    planned_minutes: 120
+    actual_minutes: 90
+    confirmed_by: "LEARNER"
+    excluded_from_original_core_budget: true
+    completed_thematic_blocks: [1, 2, 3, 4, 5]
+    coverage_limit: "Standalone testing subsection not covered; deployment/debugging and runtime configuration covered."
+    topics: ["Server Actions vs Route Handlers, server-only, direct DAL, BFF", "Parallel/intercepting routes and URL state", "Proxy, authorization, cookies and refresh rotation/single flight", "Cache Components, tag invalidation and shared cache", "Deployment/runtime selection, build/runtime env and Docker"]
+    guided_review:
+      method: "Retrospective guided sample, 22 learner responses; 0–2 each, not independent mastery or readiness."
+      correct_core: 8
+      partial: 6
+      incorrect_or_unknown: 8
+      score: 22
+      max_score: 44
+      blocks:
+        - {block: 1, score: 5, max_score: 12}
+        - {block: 2, score: 5, max_score: 8}
+        - {block: 3, score: 3, max_score: 10}
+        - {block: 4, score: 5, max_score: 6}
+        - {block: 5, score: 4, max_score: 8}
+    guided_observations:
+      - "Direct DAL and server-only/use server distinction improved; external webhook choice and BFF rationale required explanation."
+      - "Correct slot loading and fallback reasoning; URL-backed modal benefits explained; correct URL-state choice."
+      - "Correct server-side authorization; session-scoped refresh isolation and count incorrect after explanation; local correction limit exhausted, no further same-root drill."
+      - "Correct updateTag and broad invalidation impact; targeted user tag supplied; correct shared cache choice."
+      - "Correct Node.js runtime selection; NEXT_PUBLIC build-time and same-image runtime configuration required two corrections conservatively counted; local limit exhausted."
+    independent_checks: 0
+    runtime_execution: false
+    evidence_ref: "EVT-S04-FE-NEXT-R2-DAY2-0001"
+    next_action: "A classify supplementary session and 90 confirmed minutes; previous Round 2 Day 1 duration unknown; D review pending. Confirmed frontend total 270 minutes outside original core baseline."
   daily_plan:
     -
       day: 1
@@ -730,8 +765,9 @@ active_sprint:
       - "EVT-S04-FE-DAY6-GUIDED-0001"
       - "EVT-S04-FE-DAY7-GUIDED-0001"
       - "EVT-S04-FE-REACT-R2-DAY1-0001"
-    next_action: "Core guided study complete (480/900); both requested frontend sessions ended (180 separately confirmed minutes). Additional React Advanced Round 2 Day 1 ended; actual minutes unknown. A reconcile classification and separate D review schedule. Original baseline and deferred final integrated question unchanged; no acceptance or canonical promotion."
-    event_id: "EVT-S04-FE-REACT-R2-DAY1-0001"
+      - "EVT-S04-FE-NEXT-R2-DAY2-0001"
+    next_action: "Core guided study complete (480/900); supplementary frontend study 270 confirmed minutes (180 prior plus 90 Next.js Day 2); React Round 2 Day 1 duration unknown. A reconcile classification and separate D review schedule. Original baseline and deferred final integrated question unchanged; no acceptance or canonical promotion."
+    event_id: "EVT-S04-FE-NEXT-R2-DAY2-0001"
   open_gaps:
     -
       gap_id: "GAP-S04-FE-FSD-DEPENDENCIES"
