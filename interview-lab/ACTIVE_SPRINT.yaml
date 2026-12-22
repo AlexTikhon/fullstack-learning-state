@@ -1,9 +1,9 @@
 # Current Interview Lab sprint snapshot. S04 core guided coverage complete; 480 core minutes; 270 supplementary FE and 180 separate e-commerce minutes reconciled outside core; independent review omitted; learner paused.
 schema_version: "1.0.0"
-state_version: "0.7.14"
+state_version: "0.7.15"
 owner: INTERVIEW_LAB_ARCHITECT
 status: CLOSED
-last_applied_event_id: EVT-S04-CLOSE-0001
+last_applied_event_id: EVT-S04-GRECON-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -43,6 +43,7 @@ applied_event_ids:
   - EVT-S04-ECOMMERCE-LAB-0001
   - EVT-S04-RECONCILE-0001
   - EVT-S04-CLOSE-0001
+  - EVT-S04-GRECON-0001
 learning_status: PAUSED_BY_LEARNER
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
@@ -845,9 +846,9 @@ active_sprint:
       destination_role_or_project: "G"
       subject_id: "S04"
       reason: "Closure evidence package; no independent checks or proposed skill updates."
-      requested_action: "When learner resumes, review closure report and retained gaps; no automatic study or canonical promotion."
+      requested_action: "G reconciled closure and planning priorities in EVT-S04-GRECON-0001; no new eligible independent evidence or registry changes. Learning remains paused."
       exit_criteria: "G validates eligible evidence only; preserve all historical blockers and correction counts."
-      status: "PENDING"
+      status: "COMPLETED"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
@@ -867,8 +868,8 @@ active_sprint:
     next_sprint_recommendation: "PAUSED_BY_LEARNER; S05 not authorized; no automatic start."
     report_ref: "interview-lab/reports/S04.md"
     sync_to_global:
-      status: "PENDING"
-      event_ids: ["EVT-S04-CLOSE-0001", "EVT-S04-RECONCILE-0001"]
+      status: "APPLIED"
+      event_ids: ["EVT-S04-CLOSE-0001", "EVT-S04-RECONCILE-0001", "EVT-S04-GRECON-0001"]
   last_checkpoint:
     completed_task_id: "S04-T06"
     evidence_refs:
@@ -889,8 +890,9 @@ active_sprint:
       - "EVT-S04-RECONCILE-0001"
       - "EVT-S04-CLOSE-0001"
       - "interview-lab/reports/S04.md"
-    next_action: "S04 CLOSED at learner request; D review NOT_RUN and all six criteria deferred, delivery NOT_DELIVERED. Learning PAUSED; await explicit learner resumption. G handoff pending, no automatic action. S05 not authorized."
-    event_id: "EVT-S04-CLOSE-0001"
+      - "EVT-S04-GRECON-0001"
+    next_action: "S04 CLOSED; G handoff reconciled administratively; D review NOT_RUN, all six criteria deferred, delivery NOT_DELIVERED. Learning PAUSED_BY_LEARNER; await explicit learner resumption. S05 not authorized."
+    event_id: "EVT-S04-GRECON-0001"
   open_gaps:
     -
       gap_id: "GAP-S04-FE-FSD-DEPENDENCIES"
