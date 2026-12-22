@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 core guided coverage complete; 480 core minutes; 270 supplementary FE and 180 separate e-commerce minutes pending A classification; independent review pending.
+# Current Interview Lab sprint snapshot. S04 core guided coverage complete; 480 core minutes; 270 supplementary FE and 180 separate e-commerce minutes reconciled outside core; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.7.12"
+state_version: "0.7.13"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-ECOMMERCE-LAB-0001
+last_applied_event_id: EVT-S04-RECONCILE-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -41,6 +41,7 @@ applied_event_ids:
   - EVT-S04-FE-REACT-R2-DAY1-0001
   - EVT-S04-FE-NEXT-R2-DAY2-0001
   - EVT-S04-ECOMMERCE-LAB-0001
+  - EVT-S04-RECONCILE-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -223,8 +224,8 @@ active_sprint:
         event_id: "EVT-S04-DAY5-COMPLETE-0001"
     saturday_review_planned_minutes: null
     saturday_review_actual_minutes: null
-  frontend_study_pending_classification:
-    status: "PENDING_ARCHITECT_RECONCILIATION"
+  supplementary_frontend_days_6_7:
+    status: "RECONCILED_SUPPLEMENTARY_GUIDED_STUDY"
     handoff_id: "S04-H03"
     requested_planned_minutes: 240
     requested_dates: ["2026-12-19", "2026-12-20"]
@@ -268,9 +269,9 @@ active_sprint:
       - "FE-01/ARCH-01: FSD public API recognized but same-layer and upward dependencies incorrect; two corrections, local limit exhausted. Entity versus feature responsibilities also required clarification."
       - "FE-01/FE-05/ARCH-01: React shared singleton version migration unknown; mentor supplied coordinated and isolated options. Correct ErrorBoundary and Suspense isolation and modular monolith choice."
     deferred_question: "Final integrated dashboard architecture scenario presented on Dec 20; learner stopped before answering. NOT_RUN, no score."
-    next_action: "Both requested FE sessions ended. A reconcile classification and 180 confirmed minutes; D review separately pending. No new application changes, independent evidence or canonical updates."
+    next_action: "Classified by A as supplementary guided frontend study outside core (180 confirmed minutes); final integrated question remains NOT_RUN, no new study assigned. D review separately pending."
   supplementary_react_round2_day1:
-    status: "SESSION_ENDED_PENDING_ARCHITECT_RECONCILIATION"
+    status: "RECONCILED_SUPPLEMENTARY_GUIDED_STUDY"
     date: "2026-12-20"
     role: "B"
     planned_minutes: 120
@@ -287,9 +288,9 @@ active_sprint:
     guided_score: null
     independent_checks: 0
     evidence_ref: "EVT-S04-FE-REACT-R2-DAY1-0001"
-    next_action: "Learner ended session. A classify separately; actual duration unreported. D review still pending."
+    next_action: "Classified separately as supplementary guided frontend study; actual duration remains unreported and excluded from confirmed totals. D review still pending."
   supplementary_next_round2_day2:
-    status: "SESSION_ENDED_PENDING_ARCHITECT_RECONCILIATION"
+    status: "RECONCILED_SUPPLEMENTARY_GUIDED_STUDY"
     date: "2026-12-21"
     role: "B"
     planned_minutes: 120
@@ -321,9 +322,9 @@ active_sprint:
     independent_checks: 0
     runtime_execution: false
     evidence_ref: "EVT-S04-FE-NEXT-R2-DAY2-0001"
-    next_action: "A classify supplementary session and 90 confirmed minutes; previous Round 2 Day 1 duration unknown; D review pending. Confirmed frontend total 270 minutes outside original core baseline."
+    next_action: "Classified by A as supplementary guided frontend study (90 confirmed minutes); Round 2 Day 1 duration unknown. Confirmed frontend total 270 minutes outside original core baseline. D review pending."
   supplementary_ecommerce_lab:
-    status: "SESSION_ENDED_PENDING_ARCHITECT_RECONCILIATION"
+    status: "RECONCILED_SUPPLEMENTARY_GUIDED_STUDY"
     title: "E-commerce Full-Stack Architecture Lab"
     dates: ["2026-12-21", "2026-12-22"]
     role: "B"
@@ -383,7 +384,39 @@ active_sprint:
     canonical_changes: []
     evidence_ref: "EVT-S04-ECOMMERCE-LAB-0001"
     historical_gates: "All previously recorded correction limits and BLOCKED gates preserved. Some concepts were revisited as guided cross-layer context, including presigned URL and shared store; no fresh independent exit or reset of earlier attempts. No further same-root drills until eligible; DB-01 migration discussion illustrative only, no gated pilot/committed-state experiment."
-    next_action: "A reconcile supplementary classification and separately pending D review S04-T07; S05 remains not started at learner request. Preserve core acceptance and previous gates."
+    next_action: "Classified by A as separate supplementary guided cross-layer architecture study outside core (180 minutes). D review S04-T07 separately pending; S05 not authorized."
+  supplementary_reconciliation:
+    event_id: "EVT-S04-RECONCILE-0001"
+    classification: "SUPPLEMENTARY_GUIDED_STUDY_OUTSIDE_ORIGINAL_CORE"
+    core_actual_minutes: 480
+    core_planned_minutes: 900
+    core_unused_budget_minutes: 420
+    frontend_confirmed_minutes: 270
+    ecommerce_confirmed_minutes: 180
+    combined_confirmed_related_minutes: 930
+    historical_confirmed_minimum_minutes: 2455
+    additional_minutes_added: 0
+    react_round2_day1_actual_minutes: null
+    final_integrated_fe_question: "NOT_RUN"
+    actual_by_domain_minutes: null
+    priority_gaps:
+      - "PostgreSQL and SQL: eligible read-only DB-02 only; historical DB gates unchanged."
+      - "Docker and container lifecycle."
+      - "CI/CD practical implementation (not assessed)."
+      - "AWS infrastructure."
+      - "Distributed state and backward-compatible database migrations; conceptual discussion only, historical gates unchanged."
+    independent_review:
+      task_id: "S04-T07"
+      handoff_id: "S04-H02"
+      original_date: "2026-12-19"
+      status: "PENDING_RESCHEDULE"
+      agreed_date: null
+      agreed_minutes: null
+      suggested_minutes_range: [60, 90]
+      suggestion_requires_learner_agreement: true
+      actual_minutes: null
+      scope: "Existing AC01-AC06 only; unseen eligible conceptual/code-reading checks, no initial hints, 8/10 per criterion and no critical error; scoped L2 maximum. Defer gated roots. Supplementary observations inform planning, not additional acceptance criteria."
+    s05_status: "NOT_AUTHORIZED"
   daily_plan:
     -
       day: 1
@@ -559,7 +592,7 @@ active_sprint:
     -
       task_id: "S04-T07"
       owner_role: "D"
-      description: "Independent Saturday conceptual review Dec 19; outside weekday budget"
+      description: "Independent conceptual review originally planned Dec 19; pending reschedule and learner agreement on duration; outside core budget"
       dependency_ids:
         - "S04-T06"
       planned_minutes: null
@@ -784,7 +817,7 @@ active_sprint:
       destination_role_or_project: "D"
       subject_id: "S04-T07"
       reason: "Saturday independent review"
-      requested_action: "After weekday completion, agree duration and assess eligible novel scenarios, preserve gates."
+      requested_action: "Agree new date and duration with learner (60–90 minutes proposed, not agreed). Assess original AC01–AC06 in eligible unseen scenarios, no initial hints; defer blocked roots without correction or retest. Record actual review minutes outside core."
       exit_criteria: "Report criterion scores/status, assistance, evidence and actual review minutes separately."
       status: "PENDING"
     -
@@ -794,8 +827,8 @@ active_sprint:
       subject_id: "S04"
       reason: "Learner requested two additional frontend study days following original core study close; Dec 19 and 20, 120 minutes each, React/Next.js/TypeScript/frontend architecture."
       requested_action: "Agree scope and classification (extension or supplementary learning), assign B, preserve original weekday budget and reconcile separate pending D review date/duration. Evidence EVT-S04-DAY5-COMPLETE-0001, EVT-S04-FE-DAY6-GUIDED-0001 and EVT-S04-FE-DAY7-GUIDED-0001. Learner confirmed 90 frontend minutes on each Dec 19 and Dec 20 (180 total), separately recorded pending A classification. Final guided architecture question NOT_RUN at learner stop request."
-      exit_criteria: "A records approved bounded frontend plan and B handoff; D review remains separate and independently assessed; preserve historical gates."
-      status: "PENDING"
+      exit_criteria: "A classification recorded retrospectively for already-ended B sessions; original scope, time and gates preserved. No new delivery or B assignment authorized. D review remains independently pending."
+      status: "COMPLETED"
   metrics:
     acceptance_criteria_total: 6
     acceptance_criteria_passed: 0
@@ -803,7 +836,7 @@ active_sprint:
     critical_criteria_failed: 0
     independent_checks_completed: 0
     verified_skill_changes: []
-  exit_condition: "Close weekday learning coverage separately on Dec 18; independent conceptual acceptance on Dec 19 after D review. COMPLETE only all six criteria pass; otherwise PARTIAL/NOT_DELIVERED as appropriate; unassessed/deferred remain unpassed. No retroactive implementation evidence or automatic canonical changes. A closes, G validates eligible evidence."
+  exit_condition: "Core guided learning completed Dec 19; unused budget does not require make-up. Separate D review originally Dec 19 remains pending reschedule. A closes after recorded D outcome or explicit learner-approved omission. COMPLETE only all six criteria pass; otherwise PARTIAL/NOT_DELIVERED as appropriate; unassessed/deferred remain unpassed. No retroactive implementation evidence or automatic canonical changes. A closes, G validates eligible evidence. S05 requires explicit learner approval."
   review:
     delivery_outcome: null
     independent_mock_result: null
@@ -830,8 +863,9 @@ active_sprint:
       - "EVT-S04-FE-REACT-R2-DAY1-0001"
       - "EVT-S04-FE-NEXT-R2-DAY2-0001"
       - "EVT-S04-ECOMMERCE-LAB-0001"
-    next_action: "Core guided study complete (480/900); supplementary frontend study 270 confirmed minutes; separate e-commerce architecture lab completed, 180/240 confirmed minutes Dec 21–22. Combined related study 930 minutes; React Round 2 Day 1 duration unknown. A reconcile classification and separate D review. Learner defers S05; original acceptance, gates and deferred final integrated question unchanged."
-    event_id: "EVT-S04-ECOMMERCE-LAB-0001"
+      - "EVT-S04-RECONCILE-0001"
+    next_action: "A reconciliation complete. Agree D review date/duration with learner, then D assesses original six criteria. Core 480/900; confirmed related study 930 minutes; no added time. FE final question NOT_RUN; React Round 2 Day 1 minutes unknown. S05 not authorized."
+    event_id: "EVT-S04-RECONCILE-0001"
   open_gaps:
     -
       gap_id: "GAP-S04-FE-FSD-DEPENDENCIES"
