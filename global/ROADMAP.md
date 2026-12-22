@@ -1,10 +1,10 @@
 # Global Learning Roadmap
 
-**Version:** 0.1.2  
+**Version:** 0.1.3  
 **Owner:** Global Learning  
-**Status:** PROVISIONAL — initial baseline recorded; first sprint not yet selected  
+**Status:** PAUSED_BY_LEARNER — S04 closed and reconciled; S05 not authorized  
 **Primary target:** Senior Full-Stack Engineer  
-**Current phase:** P1 — initial baseline recorded; awaiting Architect-approved sprint planning
+**Current phase:** P1 baseline recorded; S01–S04 learning history retained; no evidence-gated phase advancement asserted.
 
 This roadmap determines what to learn and why. It is not the active sprint backlog, a fixed-duration course, or a claim about the learner's current proficiency.
 
@@ -125,7 +125,7 @@ Use the formulas in OPERATING_RULES.md. Never combine setup progress, feature co
 - When targets or weights change, version the inventory and record the rationale; previous percentages must be interpretable against their original denominator.
 - Stop expanding the roadmap when the next actionable sprint is clear. New topics are added only for a justified interview requirement, business risk, prerequisite or agreed career direction.
 
-## 9. Current state and next action
+## 9. Historical checkpoint after S02
 
 Source: EVT-S02-CLOSE-0001, EVT-S02-GVALID-0001, interview-lab/reports/S02.md.
 
@@ -172,3 +172,21 @@ No S04 is active yet. Learner approved methodology and daily budget, not an exac
 ## 12. S04 guided-week adjustment — 2026-12-14
 
 Source: EVT-S04-LEARNING-FORMAT-0001. Supersedes the S04 executable deliverable and weekday assessment plan in section 11; other roadmap topics remain candidates. Dec 14–18: 900 minutes guided study, no learner-written code, assigned books/videos or formal independent weekday checks. Dec 19: separate comprehensive independent review with D, duration not yet agreed. Candidate deliverable: one explained AI content-generation workflow (StoryMe-like example, not a claim about actual implementation), with annotated supplied code, deployment alternatives and failure reasoning. No application changes or actual deployment required. Daily SQL 30 minutes, eligible DB-02 scope only. Proposed sequence: Day 1 architecture and Docker; Day 2 queue/worker and backend microarchitecture; Day 3 AWS/deployment and Compose code reading; Day 4 failure scenarios and frontend status integration; Day 5 integrated walkthrough, best practices and guided clarification. A confirms bounded scope, specific conceptual criteria and role assignments before activation. Preserve all existing blockers and evidence; no L3+ claims from code reading or guided answers. Saturday review does not retroactively establish implementation evidence.
+
+## 13. S04 closure reconciliation — 2026-12-22
+
+Source: S04-H04, EVT-S04-CLOSE-0001, EVT-S04-RECONCILE-0001, EVT-S04-ECOMMERCE-LAB-0001, [S04 closure report](../interview-lab/reports/S04.md). G reconciliation: EVT-S04-GRECON-0001 (sequence 53). This section supersedes earlier prospective December scheduling and S04 review dates; they remain historical planning records.
+
+S04 CLOSED at learner request. Guided core completed 5/5 days, 480/900 confirmed minutes; supplementary frontend 270 and separate e-commerce architecture lab 180 minutes outside core. Total confirmed related study 930 minutes; historical confirmed minimum 2455 minutes, Wipro estimate separate. React Round 2 Day 1 duration and actual domain allocation remain unknown. No additional minutes credited. Formal independent review OMITTED_BY_LEARNER / NOT_RUN; 0/6 accepted, all six unassessed (four critical), zero independently failed, delivery NOT_DELIVERED. No runtime, actual deployment or independent implementation evidence. No canonical registry changes: coverage 79%, target verified progress 0%, readiness UNKNOWN. Prior scoped levels, historical gaps and correction counts unchanged. Guided observations used for future planning only; no assessment or competency promotion.
+
+Remaining planning priorities (not an assigned sprint or exercise):
+
+- PostgreSQL/SQL: eligible read-only DB-02 scope only; no gate reopening.
+- Docker/container lifecycle, networking, layers and readiness.
+- Practical CI/CD and workflow execution (not independently assessed).
+- AWS infrastructure and lifecycle.
+- Distributed state and backward-compatible database migrations (conceptual observations only; prior DB gates unchanged).
+
+Preserve all historical and S04 local blocker IDs, statuses, correction budgets and independent evidence requirements in the retained closed sprint snapshot and historical reports. S03-H02 unresolved: no DB-01 pilot repeat, no reopening DB-03 visibility, DB-04, BE-07 committed-state or other blocked roots without a separate eligible G decision. No new correction attempts or eligibility decision in this reconciliation. The original guided format and long-term 25/50/25 allocation remain unchanged, and no career-vector changes are made.
+
+**Next permitted action:** wait for explicit learner resumption. No new exercises, assessments or S05 planning/activation authorized. Archive the closed active snapshot before replacing it in any future approved sprint.
