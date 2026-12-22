@@ -1,9 +1,9 @@
-# Current Interview Lab sprint snapshot. S04 Days 1–5 guided coverage complete; 480 core minutes; 180 frontend minutes pending A classification; independent review pending.
+# Current Interview Lab sprint snapshot. S04 core guided coverage complete; 480 core minutes; 270 supplementary FE and 180 separate e-commerce minutes pending A classification; independent review pending.
 schema_version: "1.0.0"
-state_version: "0.7.11"
+state_version: "0.7.12"
 owner: INTERVIEW_LAB_ARCHITECT
 status: IN_PROGRESS
-last_applied_event_id: EVT-S04-FE-NEXT-R2-DAY2-0001
+last_applied_event_id: EVT-S04-ECOMMERCE-LAB-0001
 applied_event_ids:
   - EVT-BOOTSTRAP-0002
   - EVT-SPRINT-0001
@@ -40,6 +40,7 @@ applied_event_ids:
   - EVT-S04-FE-DAY7-GUIDED-0001
   - EVT-S04-FE-REACT-R2-DAY1-0001
   - EVT-S04-FE-NEXT-R2-DAY2-0001
+  - EVT-S04-ECOMMERCE-LAB-0001
 previous_sprint_id: S03
 previous_sprint_archive: interview-lab/reports/S03_STATE.yaml
 
@@ -321,6 +322,68 @@ active_sprint:
     runtime_execution: false
     evidence_ref: "EVT-S04-FE-NEXT-R2-DAY2-0001"
     next_action: "A classify supplementary session and 90 confirmed minutes; previous Round 2 Day 1 duration unknown; D review pending. Confirmed frontend total 270 minutes outside original core baseline."
+  supplementary_ecommerce_lab:
+    status: "SESSION_ENDED_PENDING_ARCHITECT_RECONCILIATION"
+    title: "E-commerce Full-Stack Architecture Lab"
+    dates: ["2026-12-21", "2026-12-22"]
+    role: "B"
+    planned_minutes: 240
+    actual_minutes: 180
+    confirmed_by: "LEARNER"
+    excluded_from_original_core_budget: true
+    time_entries:
+      - {date: "2026-12-21", minutes: 120}
+      - {date: "2026-12-22", minutes: 60}
+    actual_per_module_minutes: null
+    completed_thematic_blocks: [1, 2, 3, 4, 5, 6]
+    modules:
+      - block: 1
+        title: "E-commerce system design"
+        planned_minutes: 35
+        skill_ids: ["ARCH-01","ARCH-02","BE-03"]
+        topics: ["Small-team modular monolith, one PostgreSQL database, module boundaries and future growth; product-detail orchestration across catalog/inventory/reviews; Promise.all and optional review failure/degradation; server-side filtering/sorting/limits."]
+        guided_observations: ["Chose modular monolith, orchestration service, optional review degradation and DB-side filtering; no independent implementation or evolution gate reopened."]
+      - block: 2
+        title: "PostgreSQL and SQL"
+        planned_minutes: 30
+        skill_ids: ["DB-02"]
+        topics: ["Products/variants JOIN cardinality, logical query order, WHERE, SELECT, GROUP BY, MIN, COUNT, HAVING, ORDER BY; composite product_id/size index, index write/storage overhead, read-heavy versus write-heavy workloads."]
+        guided_observations: ["JOIN/filter/grouping reasoning required guidance; HAVING example correct, composite index partial, index overhead unknown before explanation then write-heavy example correct. Learner explicitly identified SQL as weakest area. Read-only illustrative queries; no database execution."]
+      - block: 3
+        title: "NestJS backend"
+        planned_minutes: 45
+        skill_ids: ["BE-02","BE-03","BE-04","BE-07","DB-02","FE-03"]
+        topics: ["DI/DIP, repository abstractions and injection; DTO runtime validation and friendly errors; offset/count versus cursor pagination, limit+1/hasNextPage, infinite scroll; query/cache key parameters; HTTP 404 versus 503 and NestJS exceptions; integration tests against real test DB versus mocks."]
+        guided_observations: ["Good DI/repository rationale, validation direction, cache-key distinction, HTTP 503 and test boundary; cursor/count mechanics required explanation. No committed-state test or blocked DB experiment executed."]
+      - block: 4
+        title: "React and Next.js"
+        planned_minutes: 40
+        skill_ids: ["FE-01","FE-02","FE-03","ARCH-01"]
+        topics: ["Server versus Client Components, static/dynamic rendering, SSR and hydration, product filters/cards/details and click handlers; TanStack Query server prefetch/hydration with matching query keys; guest cart merge, backend source of truth and clear-only-after-confirmation; Zustand, Redux Toolkit and Pinia; in-memory store, JS heap/stack, subscriptions, garbage collection, refresh/initialization, localStorage/persistence, login restoration."]
+        guided_observations: ["Rendering terminology mixed; correct query-key direction and clear guest cart only after merge succeeds; guest cart synchronization and memory/persistence ownership clarified on request."]
+      - block: 5
+        title: "Docker and containerization"
+        planned_minutes: 40
+        skill_ids: ["OPS-01","OPS-03","ARCH-02","BE-05","FE-02"]
+        topics: ["Compose networking, internal DNS, localhost versus service hostname, port publishing; Next.js BFF Route Handler for browser-to-private NestJS; multi-stage Node/Nest image, TypeScript to JavaScript, build/dev versus runtime dependencies; layer cache and COPY order; volumes versus backup/replication, EC2 and RDS; startup order, pg_isready, health checks, readiness/liveness, reconnect/idempotency; .env versus env_file/environment/ENV, image metadata, .dockerignore, Secrets Manager and ECS runtime injection, ECR and IAM."]
+        guided_observations: ["Initially missed container namespace, then correct server-side versus browser reachability. Multi-stage, layer cache, volume/backup, RDS and readiness required explanation; correct insufficiency of health checks alone. Recalled .env and AWS secret service, supplied distinctions."]
+      - block: 6
+        title: "GitHub Actions, CI/CD, testing and AWS"
+        planned_minutes: 50
+        skill_ids: ["OPS-02","OPS-03","OPS-05","QA-01","BE-06","BE-07","ARCH-02","DB-01","BE-05"]
+        topics: ["CI versus continuous delivery/deployment; PR checks, staging approval, smoke/E2E; workflows, triggers, jobs/steps/runners, needs, parallel jobs; PostgreSQL service container, test migrations and integration tests; ECR, version tags, commit SHA/digest, rollback; EC2/ECS/Fargate, ALB, VPC public/private subnets, RDS, IAM, CloudWatch, WAF; health-based routing and replacement/auto scaling; stateless backend, Redis/ElastiCache distributed rate limiter; S3 object storage, CloudFront CDN, presigned upload/download URL, direct upload, CORS and validation; rolling, blue-green, canary; expand/contract schema changes, synchronization/backfill, rollback compatibility."]
+        guided_observations: ["Correct investigate integration failure instead of ignoring, parallel 9-minute answer, versioning/rollback direction, ALB plus ECS replacement (rate limiting nuance corrected), private Map and potential 400 requests across four tasks. Unknown Redis shared limiter and local file failure answer; presigned URL replay/share authorization initially incorrect; expand/contract and migration rollback taught on request. No CI, S3, cloud deployment, migration, or test run."]
+    priority_gaps: ["SQL join/aggregation/index reasoning","Container lifecycle, layer cache and runtime networking","CI service container networking and practical workflow execution","Distributed state, S3/presigned URL bearer authorization, backward-compatible migration"]
+    guided_score: null
+    independent_checks: 0
+    runtime_execution: false
+    application_modifications: false
+    ci_runs: 0
+    cloud_provisioning: false
+    canonical_changes: []
+    evidence_ref: "EVT-S04-ECOMMERCE-LAB-0001"
+    historical_gates: "All previously recorded correction limits and BLOCKED gates preserved. Some concepts were revisited as guided cross-layer context, including presigned URL and shared store; no fresh independent exit or reset of earlier attempts. No further same-root drills until eligible; DB-01 migration discussion illustrative only, no gated pilot/committed-state experiment."
+    next_action: "A reconcile supplementary classification and separately pending D review S04-T07; S05 remains not started at learner request. Preserve core acceptance and previous gates."
   daily_plan:
     -
       day: 1
@@ -766,8 +829,9 @@ active_sprint:
       - "EVT-S04-FE-DAY7-GUIDED-0001"
       - "EVT-S04-FE-REACT-R2-DAY1-0001"
       - "EVT-S04-FE-NEXT-R2-DAY2-0001"
-    next_action: "Core guided study complete (480/900); supplementary frontend study 270 confirmed minutes (180 prior plus 90 Next.js Day 2); React Round 2 Day 1 duration unknown. A reconcile classification and separate D review schedule. Original baseline and deferred final integrated question unchanged; no acceptance or canonical promotion."
-    event_id: "EVT-S04-FE-NEXT-R2-DAY2-0001"
+      - "EVT-S04-ECOMMERCE-LAB-0001"
+    next_action: "Core guided study complete (480/900); supplementary frontend study 270 confirmed minutes; separate e-commerce architecture lab completed, 180/240 confirmed minutes Dec 21–22. Combined related study 930 minutes; React Round 2 Day 1 duration unknown. A reconcile classification and separate D review. Learner defers S05; original acceptance, gates and deferred final integrated question unchanged."
+    event_id: "EVT-S04-ECOMMERCE-LAB-0001"
   open_gaps:
     -
       gap_id: "GAP-S04-FE-FSD-DEPENDENCIES"
