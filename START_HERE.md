@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.59`  
-**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED, guided learning completed, delivery NOT_DELIVERED; independent review omitted; S05 not authorized
-**Last verified checkpoint:** S04-H04 administratively reconciled by G; 480/900 core + 270 FE + 180 e-commerce = 930 confirmed related minutes; all six acceptance criteria unassessed, D review NOT_RUN; registry unchanged; pause
-**Last event applied:** `EVT-S04-GRECON-0001` (sequence 53)
-**Log checkpoint:** line 53; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.60`  
+**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED, independent review omitted; separate learner-authorized Round 2 completed; S05 not authorized
+**Last verified checkpoint:** separate E-commerce Lab Round 2 complete, 120/180 minutes, 6/6 guided modules. S04 closure totals and registry unchanged; D review NOT_RUN; S05 not authorized
+**Last event applied:** `EVT-ECOMMERCE-LAB-R2-0001` (sequence 54)
+**Log checkpoint:** line 54; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** None in progress. Last sprint `S04` CLOSED Dec 22; core 480/900 minutes, supplementary 450 minutes, 930 related confirmed minutes; formal independent review NOT_RUN.
-**Next action:** Pause. S04-H04 reconciliation applied. Await explicit learner resumption; no new exercises, assessments or S05 planning/activation. Preserve every blocker and correction count.
+**Next action:** Round 2 completed. Await explicit learner authorization for further study; no S05 planning/activation or independent reassessment of gated roots. Preserve every historical blocker and correction count.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -43,7 +43,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Skills and evidence | [global/SKILLS_REGISTRY.yaml](global/SKILLS_REGISTRY.yaml) | VERIFIED — G S02 VALIDATED; prior scoped levels retained |
 | Long-term learning roadmap | [global/ROADMAP.md](global/ROADMAP.md) | VERIFIED — S04 G RECONCILED / PAUSED_BY_LEARNER |
 | Career directions | [global/CAREER_VECTORS.md](global/CAREER_VECTORS.md) | VERIFIED — PROVISIONAL FRONTEND-LED TRANSITION RECOMMENDATION |
-| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S04 CLOSED; H04 APPLIED; retained until next approved sprint |
+| Active sprint | [interview-lab/ACTIVE_SPRINT.yaml](interview-lab/ACTIVE_SPRINT.yaml) | VERIFIED — S04 CLOSED; H04 APPLIED; separate post-S04 Round 2 checkpoint recorded |
 | S04 closure | [interview-lab/reports/S04.md](interview-lab/reports/S04.md) | VERIFIED — CLOSED; NOT_DELIVERED; learning paused |
 | Archived S03 snapshot | [interview-lab/reports/S03_STATE.yaml](interview-lab/reports/S03_STATE.yaml) | VERIFIED — closed, learning completed; acceptance unverified |
 | Archived S02 snapshot | [interview-lab/reports/S02_STATE.yaml](interview-lab/reports/S02_STATE.yaml) | VERIFIED — closed NOT_DELIVERED; G validation event 26 |
@@ -67,7 +67,7 @@ These are planning decisions, **not evidence of technical mastery**.
 | Supplementary Next.js study | [Next.js report](interview-lab/reports/NEXTJS_2026-12-12.md) | VERIFIED RECORD — 90 confirmed minutes; final conceptual 37/50 |
 | Comprehensive backend diagnostic | [Dec 13 report](interview-lab/reports/BACKEND_DIAGNOSTIC_2026-12-13.md) | VERIFIED RECORD — 60 confirmed minutes, 175/290, no formal sprint acceptance or canonical promotion |
 | S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 53 events, latest EVT-S04-GRECON-0001 |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 54 events, latest EVT-ECOMMERCE-LAB-R2-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -122,7 +122,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Remaining priorities (planning only):** PostgreSQL/SQL, Docker/container lifecycle, practical CI/CD, AWS infrastructure, distributed state and backward-compatible database migrations. Read-only eligible DB-02 only; historical DB/committed-state gates and pilot restriction unchanged.
 - **S04 closure (Dec 22):** learner requested closure and pause. Core guided learning COMPLETED, 5/5 days, 480/900 minutes. Supplementary FE 270, e-commerce 180, combined confirmed related study 930; no additional time. Formal D review S04-T07 / S04-H02 OMITTED_BY_LEARNER, NOT_RUN; six criteria DEFERRED / not assessed (four critical), 0/6 accepted, zero independent failures/checks, delivery NOT_DELIVERED. No canonical promotion. G handoff S04-H04 was pending at closure; all blockers and correction counts unchanged. [Closure report](interview-lab/reports/S04.md). Event EVT-S04-CLOSE-0001.
 - **G reconciliation (Dec 22):** S04-H04 completed administratively, source EVT-S04-CLOSE-0001 and EVT-S04-RECONCILE-0001; event EVT-S04-GRECON-0001. Roadmap planning priorities updated; registry unchanged (79% coverage, 0% verified target progress, readiness UNKNOWN). No independent evidence, time, corrections, gate clearance or competency promotion added. All blockers preserved; closed state retained.
-- **Next action:** PAUSED_BY_LEARNER. Wait for explicit learner resumption; no new learning, review or S05 planning/activation.
+- **Post-S04 E-commerce Full-Stack Architecture Lab, Round 2 (Dec 23):** learner explicitly authorized separate guided continuation after S04 closure, all six modules covered, 120 learner-confirmed minutes of 180 planned; actual per-module time unknown. Product search/read models/freshness; read-only SQL EXISTS/NOT EXISTS, CTE, subqueries, NULL and FTS; NestJS request lifecycle; RHF/Zod, Server Actions security, accessibility, URL filters; Docker mounts, resource limits, logs, shutdown, build context; OIDC, cache/artifacts, IAM, NAT, CloudWatch, Terraform vs Kubernetes. Strengths: NestJS lifecycle, React form/URL state, graceful shutdown, NAT and incident diagnosis. Gaps: SQL empty-set and NULL semantics, interceptor mechanics, coercion/ARIA/server input trust, Docker mechanics, OIDC and IaC roles. NOT EXISTS received two feedback cycles; no further same-root drill until eligible. All historical gates and correction counts retained, no runtime, application changes, independent checks or canonical promotions. The two e-commerce rounds total 300 confirmed minutes; 120 new minutes recorded outside any sprint. Historical confirmed minimum 2575 minutes (42h55); Wipro estimate remains separate. S04 immutable closure totals 480 core + 270 FE + 180 Round 1 = 930, 0/6 acceptance, D NOT_RUN; S05 not authorized. Event EVT-ECOMMERCE-LAB-R2-0001.
+- **Next action:** PAUSED_BY_LEARNER after separate Round 2 completion. Await explicit further learning authorization; no S05 planning/activation, formal review or gate reopening.
 
 ## 6. Safety and update rules
 
