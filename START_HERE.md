@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.62`  
-**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED; standalone Dec 24 Global Independent Review coordinated, ready for D, not started; S05 not authorized
-**Last verified checkpoint:** A coordinated GIR-20261224 under G plan; learner-requested 180 minutes, 16 unseen groups, D handoff ready; all historical levels and blockers unchanged; review not started
-**Last event applied:** `EVT-GIR-20261224-COORD-0001` (sequence 56)
-**Log checkpoint:** line 56; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.63`  
+**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED; shortened standalone Dec 24 Global Independent Review COMPLETED; G evidence validation pending; S05 not authorized
+**Last verified checkpoint:** D completed learner-shortened GIR-20261224: 30 actual minutes, 9 scored / 10 questions, 1 UNKNOWN, 3 retention-only; no scoped pass, all historical levels and blockers unchanged
+**Last event applied:** `EVT-GIR-20261224-COMPLETE-0001` (sequence 57)
+**Log checkpoint:** line 57; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** None in progress. Last sprint `S04` CLOSED Dec 22; core 480/900 minutes, supplementary 450 minutes, 930 related confirmed minutes; formal independent review NOT_RUN.
-**Next action:** D recovers G plan and A contract, checks availability and starts GIR-20261224 only at explicit learner request on Dec 24. No gated-root reassessment. Learning otherwise paused; S05 not authorized.
+**Next action:** Learner transfers D handoffs GIR-20261224-H04 to G (validate eligible evidence) and GIR-20261224-H05 to A (administrative completion). Learning paused; no gated-root reassessment, no S05.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -69,7 +69,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | S03 closure | [interview-lab/reports/S03.md](interview-lab/reports/S03.md) | VERIFIED — 5/5 study days; 0/6 acceptance |
 | Global independent review plan | [GIR-20261224](global/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_PLAN.md) | VERIFIED — G scope defined; A coordinated, not started |
 | GIR A coordination contract | [interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md) | VERIFIED — READY_FOR_D; NOT_STARTED |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 56 events, latest EVT-GIR-20261224-COORD-0001 |
+| GIR D completion and monthly retrospective | [review report](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24.md) | VERIFIED — completed shortened scope, G validation pending |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 57 events, latest EVT-GIR-20261224-COMPLETE-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -127,7 +128,7 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Post-S04 E-commerce Full-Stack Architecture Lab, Round 2 (Dec 23):** learner explicitly authorized separate guided continuation after S04 closure, all six modules covered, 120 learner-confirmed minutes of 180 planned; actual per-module time unknown. Product search/read models/freshness; read-only SQL EXISTS/NOT EXISTS, CTE, subqueries, NULL and FTS; NestJS request lifecycle; RHF/Zod, Server Actions security, accessibility, URL filters; Docker mounts, resource limits, logs, shutdown, build context; OIDC, cache/artifacts, IAM, NAT, CloudWatch, Terraform vs Kubernetes. Strengths: NestJS lifecycle, React form/URL state, graceful shutdown, NAT and incident diagnosis. Gaps: SQL empty-set and NULL semantics, interceptor mechanics, coercion/ARIA/server input trust, Docker mechanics, OIDC and IaC roles. NOT EXISTS received two feedback cycles; no further same-root drill until eligible. All historical gates and correction counts retained, no runtime, application changes, independent checks or canonical promotions. The two e-commerce rounds total 300 confirmed minutes; 120 new minutes recorded outside any sprint. Historical confirmed minimum 2575 minutes (42h55); Wipro estimate remains separate. S04 immutable closure totals 480 core + 270 FE + 180 Round 1 = 930, 0/6 acceptance, D NOT_RUN; S05 not authorized. Event EVT-ECOMMERCE-LAB-R2-0001.
 - **Global Independent Review (Dec 24, requested):** G defined standalone GIR-20261224 contract on Dec 23; proposed 180 minutes subject to learner confirmation, sixteen unseen scenario groups, 25/50/25 domain mix. Eligibility: non-exhausted/new scopes only; S03-H02, all blocked/exhausted roots and R2 NOT EXISTS remain deferred. No registry update, new assessment results or time credited. A/D handoffs GIR-20261224-H01/H02 in verified [review plan](global/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_PLAN.md); event EVT-GIR-20261224-PLAN-0001.
 - **GIR coordination (Dec 23):** A finalized 180-minute learner-requested standalone review with 16 independent scenario groups (4 FE / 8 BE-DB / 4 architecture-platform-QA), 30 minutes SQL inside BE, short break and summary. Optional Kubernetes only after core coverage if time permits. [A contract](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md), GIR-20261224-H03 A→D, source EVT-GIR-20261224-COORD-0001. D prepares exact unseen prompts and begins only at explicit learner request Dec 24 after availability check. No actual review, time, score, competency or sprint change. Learning otherwise paused; S05 not authorized.
-- **Next action:** await learner confirmation/start of standalone review. Learning otherwise PAUSED_BY_LEARNER; no S05 planning/activation or gate reopening.
+- **GIR completion (Dec 24):** Learner excluded FE, reduced GIR budget from 180 to 60 minutes and confirmed 30 actual minutes. Ten questions, nine scored, one UNKNOWN, zero scoped passes; raw BE/DB mean 5.17 (6/6), CI/CD 4 (1/2), AWS 5.75 (2/2). Subsequent overlap audit: Streams, NAT, IAM retention-only, not novel transfer; eligible BE/DB 4.9 (5/5), CI/CD 4 (1/2), no novel AWS score. Critical tenant isolation criterion unconfirmed. No full-plan aggregate, runtime, standalone testing/system design or K8s assessment. Historical confirmed minimum 2605 minutes (43h25), Wipro estimate separate. Readiness NOT_ESTABLISHED; registry unchanged. [D report](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24.md); event EVT-GIR-20261224-COMPLETE-0001. H04 to G and H05 to A pending manual transfer. Learning PAUSED_BY_LEARNER; no S05 planning/activation or gate reopening.
 
 ## 6. Safety and update rules
 
