@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.63`  
-**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED; shortened standalone Dec 24 Global Independent Review COMPLETED; G evidence validation pending; S05 not authorized
-**Last verified checkpoint:** D completed learner-shortened GIR-20261224: 30 actual minutes, 9 scored / 10 questions, 1 UNKNOWN, 3 retention-only; no scoped pass, all historical levels and blockers unchanged
-**Last event applied:** `EVT-GIR-20261224-COMPLETE-0001` (sequence 57)
-**Log checkpoint:** line 57; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.64`  
+**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED; standalone Twitter Architecture Lab paused after 180/720 minutes; Dec 24 GIR G evidence validation pending; S05 not authorized
+**Last verified checkpoint:** Twitter Architecture Lab checkpoint 1: 180 learner-confirmed cumulative minutes, Blocks 1–2 guided coverage complete, Block 3 partial through WebSocket backpressure; Browser Rendering Pipeline NOT_STARTED. Historical confirmed minimum 2785 minutes (46h25). No independent check or competency change.
+**Last event applied:** `EVT-TWITTER-LAB-20261227-PAUSE-0001` (sequence 58)
+**Log checkpoint:** line 58; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** None in progress. Last sprint `S04` CLOSED Dec 22; core 480/900 minutes, supplementary 450 minutes, 930 related confirmed minutes; formal independent review NOT_RUN.
-**Next action:** Learner transfers D handoffs GIR-20261224-H04 to G (validate eligible evidence) and GIR-20261224-H05 to A (administrative completion). Learning paused; no gated-root reassessment, no S05.
+**Next action:** On learner instruction Dec 28, resume standalone Twitter Lab at Block 3 Guide Question 12 — Browser Rendering Pipeline (Style, Layout, Paint, Composite); 540 planned lab minutes remain. GIR-20261224-H04 to G (evidence validation) and H05 to A (administrative completion) remain pending manual transfer. Learning paused; no gated-root reassessment, no S05.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -70,7 +70,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Global independent review plan | [GIR-20261224](global/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_PLAN.md) | VERIFIED — G scope defined; A coordinated, not started |
 | GIR A coordination contract | [interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md) | VERIFIED — READY_FOR_D; NOT_STARTED |
 | GIR D completion and monthly retrospective | [review report](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24.md) | VERIFIED — completed shortened scope, G validation pending |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 57 events, latest EVT-GIR-20261224-COMPLETE-0001 |
+| Twitter Architecture Lab checkpoint 1 | [report](interview-lab/reports/TWITTER_ARCHITECTURE_LAB_2026-12-27.md) | VERIFIED — 180/720 min; Blocks 1–2 covered, Block 3 partial; resume Browser Rendering Pipeline |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 58 events, latest EVT-TWITTER-LAB-20261227-PAUSE-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -129,6 +130,8 @@ These are planning decisions, **not evidence of technical mastery**.
 - **Global Independent Review (Dec 24, requested):** G defined standalone GIR-20261224 contract on Dec 23; proposed 180 minutes subject to learner confirmation, sixteen unseen scenario groups, 25/50/25 domain mix. Eligibility: non-exhausted/new scopes only; S03-H02, all blocked/exhausted roots and R2 NOT EXISTS remain deferred. No registry update, new assessment results or time credited. A/D handoffs GIR-20261224-H01/H02 in verified [review plan](global/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_PLAN.md); event EVT-GIR-20261224-PLAN-0001.
 - **GIR coordination (Dec 23):** A finalized 180-minute learner-requested standalone review with 16 independent scenario groups (4 FE / 8 BE-DB / 4 architecture-platform-QA), 30 minutes SQL inside BE, short break and summary. Optional Kubernetes only after core coverage if time permits. [A contract](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md), GIR-20261224-H03 A→D, source EVT-GIR-20261224-COORD-0001. D prepares exact unseen prompts and begins only at explicit learner request Dec 24 after availability check. No actual review, time, score, competency or sprint change. Learning otherwise paused; S05 not authorized.
 - **GIR completion (Dec 24):** Learner excluded FE, reduced GIR budget from 180 to 60 minutes and confirmed 30 actual minutes. Ten questions, nine scored, one UNKNOWN, zero scoped passes; raw BE/DB mean 5.17 (6/6), CI/CD 4 (1/2), AWS 5.75 (2/2). Subsequent overlap audit: Streams, NAT, IAM retention-only, not novel transfer; eligible BE/DB 4.9 (5/5), CI/CD 4 (1/2), no novel AWS score. Critical tenant isolation criterion unconfirmed. No full-plan aggregate, runtime, standalone testing/system design or K8s assessment. Historical confirmed minimum 2605 minutes (43h25), Wipro estimate separate. Readiness NOT_ESTABLISHED; registry unchanged. [D report](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24.md); event EVT-GIR-20261224-COMPLETE-0001. H04 to G and H05 to A pending manual transfer. Learning PAUSED_BY_LEARNER; no S05 planning/activation or gate reopening.
+
+- **Standalone Twitter/X Full-Stack Architecture Lab (Dec 25–27):** learner doubled original 360-minute program to 720 minutes and confirmed 180 minutes cumulative (per-date/domain/block split unknown). Blocks 1–2 guided coverage complete, Block 3 partial through Guide Question 11, section 3.42 (WebSocket backpressure). Covered system design and cloud/DB scaling, consistency, HA, CDN, fan-out, Redis/cache/reliability, React/Next.js and frontend architecture, GraphQL/validation/design patterns, infinite scroll/virtualization and real-time transport/recovery. All topics and guided observations recorded in [checkpoint report](interview-lab/reports/TWITTER_ARCHITECTURE_LAB_2026-12-27.md). Browser Rendering Pipeline (Block 3 Guide Question 12) was presented only, NOT_STARTED; resume Dec 28 on learner instruction. Remaining planned budget 540 minutes; historical confirmed minimum 2785 minutes (46h25), Wipro estimate separate. No runtime, app change, independent verification, new competency or acceptance update. All historical blockers and GIR handoffs remain unchanged; S05 not authorized. Event EVT-TWITTER-LAB-20261227-PAUSE-0001.
 
 ## 6. Safety and update rules
 
