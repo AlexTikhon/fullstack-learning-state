@@ -1,4 +1,6 @@
-# Twitter / X Full-Stack Architecture Lab — checkpoint 1
+# Twitter / X Full-Stack Architecture Lab — checkpoints 1–2
+
+> Current status: see checkpoint 2 (§5 onward). Sections 1–4 preserve the historical checkpoint 1.
 
 **Lab ID:** TWITTER-LAB-20261225  
 **Checkpoint:** 2026-12-27, learner-confirmed pause  
@@ -87,3 +89,47 @@ Historical blockers, correction counts, eligibility restrictions (including GIR 
 Compare CSS `left: 100px`, `transform: translateX(100px)`, and `width: 500px`; explain Style → Layout/Reflow → Paint → Composite, why transform/opacity often permit compositor-only animation, conditions and exceptions, layout thrashing and practical measurement. Then continue remaining Block 3 topics (browser performance, memory, multi-tab/real-time as needed, browser security and testing) and dedicated Blocks 4–10; avoid duplicated coverage and preserve historical gates.
 
 No actual time for later work recorded. S05 remains NOT_AUTHORIZED.
+
+## 5. Checkpoint 2 — 2026-12-28
+
+**Event:** EVT-TWITTER-LAB-20261228-PAUSE-0001 (sequence 59)  
+**Source:** snapshot 0.1.64, sequence 58  
+**Status:** PAUSED_BY_LEARNER  
+**Classification:** POST_S04_SUPPLEMENTARY_GUIDED_STUDY_OUTSIDE_ANY_SPRINT
+
+Learner resumed at Browser Rendering Pipeline and explicitly confirmed another 60 minutes at this checkpoint. The date/domain/block split of the continuation is unknown.
+
+- Additional confirmed time: 60 minutes.
+- Cumulative lab time: 240/720 minutes (4h of 12h; 33.3% of time budget).
+- Remaining planned time: 480 minutes (8h).
+- Historical confirmed minimum: 2845 minutes (47h25); Wipro estimate remains separate.
+- Blocks 1–2 previously covered; further browser-performance, security and offline topics covered; subsequent questions explored overlapping topics from backend reliability, PostgreSQL, Redis and Timeline (Blocks 4–7). No full additional dedicated block completion inferred. Dedicated cloud, CI/CD, testing and observability follow-up remains.
+- Q15 Event Loop explicitly skipped by learner ("next - I know it"); no independent assessment.
+- Q41 Transactional Outbox presented only, NOT_STARTED.
+
+## 6. Topics covered since checkpoint 1 (guided exposure)
+
+| Guide question | Covered topics |
+| --- | --- |
+| 12–14 | Browser rendering Style, Layout/Reflow, Paint, Composite; transform/opacity vs geometry changes; frame budget; forced synchronous layout, layout thrashing, read/write batching, requestAnimationFrame; React useEffect vs useLayoutEffect and dropdown measurement. |
+| 15 | Event Loop skipped on learner instruction; no new evidence. |
+| 16–18 | JS/browser memory leaks, listener identity and cleanup, heap snapshots/retainers; shallow/deep copying and structural sharing; browser storage (cookies, IndexedDB and local storage). |
+| 19–21 | Cookie security (HttpOnly, Secure, SameSite), XSS/CSRF, same-origin vs same-site, CORS/preflight/credentials; CSP directives, nonce/hash and clickjacking protection. |
+| 22 | Core Web Vitals LCP/INP/CLS, TTFB, FCP, TBT, FID distinction, FPS; main-thread vs server latency, layout stability, production measurement and DevTools. |
+| 23–24 | Service Worker vs Web Worker; lifecycle, fetch interception, Cache First/Network First/SWR/Network Only, offline outbox in IndexedDB and Background Sync limitations; stable idempotency key and unique constraint, repeated POST, race condition and HTTP idempotence. |
+| 25–28 | Retry Storm, exponential backoff and jitter, bounded retries/Retry-After; Circuit Breaker CLOSED/OPEN/HALF_OPEN, fallback and graceful degradation; Bulkhead, isolated connection pools and workers, bounded concurrency; rate limiting, load shedding, backpressure and autoscaling. |
+| 29–30 | Fixed Window, Sliding Window Log/Counter, Token Bucket, Leaky Bucket and burst traffic; distributed rate limiting with Redis, GET/INCR race, atomic increment and expiration, Lua/EVAL, Pipeline vs MULTI/EXEC vs WATCH; no rollback guarantee. |
+| 31 | Distributed locks: SET NX EX, lease expiry, unique ownership token and compare-and-delete, renewal/watchdog, fencing tokens validated at resource, Redlock quorum and limits. |
+| 32–34 | Lost Update, atomic SQL update/Prisma increment, pessimistic SELECT FOR UPDATE, optimistic version checking/409; ACID, dirty/non-repeatable/phantom reads, PostgreSQL isolation and MVCC snapshots, VACUUM/AUTOVACUUM, dead tuples/table bloat, long-running transactions, ANALYZE. |
+| 35–36 | PostgreSQL query planner, B-Tree/composite/covering/partial indexes, sequential/index/index-only/bitmap heap scans, EXPLAIN vs EXPLAIN ANALYZE BUFFERS, selectivity and write cost, leftmost prefix, equality/range conditions, other index types. |
+| 37 | Offset vs keyset pagination, concurrent inserts/deletes, stable composite cursor, opaque cursor, SQL index and TanStack useInfiniteQuery/IntersectionObserver/virtualization. |
+| 38–39 | Partitioning vs sharding, partition pruning, range/list/hash strategies, shard key trade-offs, scatter-gather, modulo remapping vs consistent hash ring, virtual nodes, Redis Cluster hash slots distinction. |
+| 40 | Fan-out on Read/Write, materialized read model, write amplification, celebrity problem, hybrid fan-out, BullMQ workers, Redis ZSET timeline, bounded timeline size, merge/ranking/deduplication/authorization. |
+
+All above are guided conceptual exposure and revisits of some previously introduced topics. Most answers were supplied by the guide following learner requests for explanation; no numeric score, independent competence, runtime execution or delivery evidence is claimed. Historical blocker/correction limits and eligibility remain unchanged (including prior DB-03/DB-04 and BE-07 restrictions; conceptual exposure does not reopen or clear them). MDN and web.dev documentation selectively checked for CSP and Core Web Vitals; other examples illustrative, not executed or verified against current X production architecture. No code changes, deployments or new sprint.
+
+## 7. Exact next action
+
+Resume only on learner instruction at **Guide Question 41 — Transactional Outbox / Dual Write Problem**, presented but not yet explained: PostgreSQL saves a tweet, then NestJS crashes before adding the BullMQ fan-out job. Discuss atomic persistence of tweet + outbox event, relay, retries/idempotent consumers, CDC/Debezium and failure boundaries. Continue remaining backend/distributed systems, media, cloud, CI/CD, security and testing/observability topics without unnecessary repeats.
+
+S04 remains CLOSED; S05 NOT_AUTHORIZED. Canonical competency registry unchanged; GIR-20261224-H04 and H05 remain pending manual transfer. 
