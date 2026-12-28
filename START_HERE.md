@@ -1,12 +1,12 @@
 # START HERE — Full-Stack Learning State
 
-**Snapshot version:** `0.1.64`  
-**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED; standalone Twitter Architecture Lab paused after 180/720 minutes; Dec 24 GIR G evidence validation pending; S05 not authorized
-**Last verified checkpoint:** Twitter Architecture Lab checkpoint 1: 180 learner-confirmed cumulative minutes, Blocks 1–2 guided coverage complete, Block 3 partial through WebSocket backpressure; Browser Rendering Pipeline NOT_STARTED. Historical confirmed minimum 2785 minutes (46h25). No independent check or competency change.
-**Last event applied:** `EVT-TWITTER-LAB-20261227-PAUSE-0001` (sequence 58)
-**Log checkpoint:** line 58; inspect only subsequent lines for pending events during recovery.  
+**Snapshot version:** `0.1.65`  
+**Status:** `PAUSED_BY_LEARNER` — S04 CLOSED; standalone Twitter Architecture Lab paused after 240/720 minutes; Dec 24 GIR G evidence validation pending; S05 not authorized
+**Last verified checkpoint:** Twitter Architecture Lab checkpoint 2: 240 learner-confirmed cumulative minutes; resumed Browser Rendering Pipeline and continued through Guide Question 40 (Hybrid Fan-out), Q15 skipped. Q41 Transactional Outbox presented only, NOT_STARTED. Historical confirmed minimum 2845 minutes (47h25). No independent check or competency change.
+**Last event applied:** `EVT-TWITTER-LAB-20261228-PAUSE-0001` (sequence 59)
+**Log checkpoint:** line 59; inspect only subsequent lines for pending events during recovery.  
 **Active sprint:** None in progress. Last sprint `S04` CLOSED Dec 22; core 480/900 minutes, supplementary 450 minutes, 930 related confirmed minutes; formal independent review NOT_RUN.
-**Next action:** On learner instruction Dec 28, resume standalone Twitter Lab at Block 3 Guide Question 12 — Browser Rendering Pipeline (Style, Layout, Paint, Composite); 540 planned lab minutes remain. GIR-20261224-H04 to G (evidence validation) and H05 to A (administrative completion) remain pending manual transfer. Learning paused; no gated-root reassessment, no S05.
+**Next action:** On learner instruction, resume standalone Twitter Lab at Guide Question 41 — Transactional Outbox / Dual Write Problem; 480 planned lab minutes remain. GIR-20261224-H04 to G (evidence validation) and H05 to A (administrative completion) remain pending manual transfer. Learning paused; no gated-root reassessment, no S05.
 
 > This is the **entry point**, not a complete learning history. Read the relevant files linked below only when they exist. Do not treat a planned path as an existing file.
 
@@ -70,8 +70,8 @@ These are planning decisions, **not evidence of technical mastery**.
 | Global independent review plan | [GIR-20261224](global/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_PLAN.md) | VERIFIED — G scope defined; A coordinated, not started |
 | GIR A coordination contract | [interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24_CONTRACT.md) | VERIFIED — READY_FOR_D; NOT_STARTED |
 | GIR D completion and monthly retrospective | [review report](interview-lab/reports/GLOBAL_INDEPENDENT_REVIEW_2026-12-24.md) | VERIFIED — completed shortened scope, G validation pending |
-| Twitter Architecture Lab checkpoint 1 | [report](interview-lab/reports/TWITTER_ARCHITECTURE_LAB_2026-12-27.md) | VERIFIED — 180/720 min; Blocks 1–2 covered, Block 3 partial; resume Browser Rendering Pipeline |
-| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 58 events, latest EVT-TWITTER-LAB-20261227-PAUSE-0001 |
+| Twitter Architecture Lab checkpoints 1–2 | [report](interview-lab/reports/TWITTER_ARCHITECTURE_LAB_2026-12-27.md) | VERIFIED — 240/720 min; latest Q40 Hybrid Fan-out; resume Q41 Transactional Outbox |
+| Event history | [logs/events.jsonl](logs/events.jsonl) | VERIFIED — 59 events, latest EVT-TWITTER-LAB-20261228-PAUSE-0001 |
 
 **Rule:** update this index only after a corresponding GitHub write has succeeded **and** the file has been read back.
 
@@ -149,3 +149,5 @@ These are planning decisions, **not evidence of technical mastery**.
 ## 7. Latest format override (2026-12-14)
 
 EVT-S04-LEARNING-FORMAT-0001: five guided weekdays (900 minutes), SQL 30 min/day, theory/code reading/best practices/architecture/clarifications; no assigned books/videos, learner-written code or formal independent weekday assessment. Saturday Dec 19 review separate, duration unknown. This overrides earlier S04 executable scope proposals and 50/30/10/10 activity allocation for the current format. A confirmed scope and activated S04 in event 38. No new evidence, levels, or blocker clearance. See Operating Rules section 14 and Roadmap section 12.
+
+- **Standalone Twitter/X Lab checkpoint 2 (Dec 28):** additional 60 learner-confirmed minutes, cumulative 240/720 minutes (33.3% time only), 480 remaining. Historical confirmed minimum 2845 minutes (47h25), Wipro estimate separate. Guide Questions 12–14 and 16–40 covered: browser rendering, memory, browser security, Core Web Vitals, Service Worker/offline, idempotency, reliability patterns, Redis atomicity/locking/rate limits, PostgreSQL concurrency/MVCC/VACUUM/indexes/pagination, partitioning/sharding/consistent hashing and hybrid fan-out. Q15 skipped by learner; Q41 Transactional Outbox presented only, NOT_STARTED. Earlier checkpoint preserved as history in [report](interview-lab/reports/TWITTER_ARCHITECTURE_LAB_2026-12-27.md), §§5–7 current. No exact per-domain/date split, additional full block completion, independent assessment, runtime, canonical promotion or acceptance change. All prior gates and GIR handoffs retained; S04 closed, S05 not authorized. PAUSED_BY_LEARNER. Event EVT-TWITTER-LAB-20261228-PAUSE-0001.
